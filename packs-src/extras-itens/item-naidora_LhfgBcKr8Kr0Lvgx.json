@@ -1,0 +1,69 @@
+{
+  "name": "Naidora",
+  "type": "race",
+  "img": "icons/svg/wing.svg",
+  "system": {
+    "description": {
+      "value": "<p>Devotos: Hyninn, Kallyadranoch e Nimb. Longevidade x5.</p>",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #6 (pág. 16)",
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": -1,
+      "int": 0,
+      "sab": 0,
+      "car": 1
+    },
+    "atributosDinamicos": {
+      "value": [],
+      "description": ""
+    },
+    "grants": [
+      {
+        "title": "",
+        "desc": "",
+        "type": "multi",
+        "choices": [
+          {
+            "uuid": "Compendium.duelo-de-dragoes-t20.extras-itens.Item.OUBwXdnYcLxQlNnV"
+          },
+          {
+            "uuid": "Compendium.duelo-de-dragoes-t20.extras-itens.Item.xKW3x9KsQuKf0ElT"
+          },
+          {
+            "uuid": "Compendium.duelo-de-dragoes-t20.extras-itens.Item.ELYCRPklZlIuR0Hm"
+          }
+        ]
+      }
+    ],
+    "automationtags": [],
+    "skills": []
+  },
+  "effects": [],
+  "folder": "7X8s51fbLtByHwiU",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 300000,
+  "_id": "LhfgBcKr8Kr0Lvgx",
+  "_key": "!items!LhfgBcKr8Kr0Lvgx"
+}

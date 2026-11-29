@@ -1,0 +1,96 @@
+# Duelo de Dragões (Revista Tormenta20) para Foundry VTT
+
+![Foundry v13 | v14](https://img.shields.io/badge/foundry-v13%20%7C%20v14-green)
+
+Módulo para o sistema [Tormenta20](https://gitlab.com/vizael/Tormenta20/) no [Foundry Virtual Tabletop](https://foundryvtt.com/) com o material de apoio da campanha **Duelo de Dragões**, publicada na Revista Tormenta20: atores (NPCs e criaturas), tokens, cenas (mapas) e handouts, organizados por aventura.
+
+## Instalação
+
+1. Na tela inicial do Foundry, abra **Add-on Modules** e clique em **Install Module**.
+2. Cole a URL do manifesto no campo **Manifest URL**:
+
+   ```
+   https://github.com/keitan-lend/duelo-de-dragoes-t20/releases/latest/download/module.json
+   ```
+
+3. Clique em **Install**, abra o seu mundo de Tormenta20 e ative o módulo em **Manage Modules**.
+
+Instalação manual: baixe o `module.zip` da [última release](https://github.com/keitan-lend/duelo-de-dragoes-t20/releases/latest) e descompacte em `Data/modules/duelo-de-dragoes-t20/`.
+
+## Compatibilidade
+
+- Foundry VTT: v13 (mínimo) e v14 (verificado).
+- Sistema: Tormenta20 1.67.
+
+## O que tem aqui
+
+O módulo traz dois compêndios, agrupados na pasta **Duelo de Dragões** da barra de compêndios:
+
+| Compêndio | Tipo | Conteúdo |
+|---|---|---|
+| Duelo de Dragões | Adventure | uma entrada por aventura, com atores, cenas e handouts |
+| Extras: Raças, Distinções, Poderes, Itens, Magias e Parceiros | Item | o que as revistas trazem para os jogadores usarem |
+
+### Como fica depois de importar uma aventura
+
+As pastas do Foundry são separadas por tipo de documento, então a mesma árvore aparece em cada aba:
+
+- **Atores:** Duelo de Dragões / 01 - Inverno Inesperado / *(fichas)*
+- **Cenas:** Duelo de Dragões / 01 - Inverno Inesperado / *(mapas)*
+- **Diários:** Duelo de Dragões / 01 - Inverno Inesperado / *(handouts)*
+
+Os tokens ficam nos arquivos do módulo (`assets/aventura-NN/tokens/`) e são usados pelas fichas.
+
+### Extras para quem mestra outras aventuras
+
+Os Extras são compêndios independentes das aventuras. Para usar só eles, abra o compêndio, arraste o que quiser para a ficha ou use **Importar tudo**, e não importe nenhuma aventura. Subpastas: Raças, Distinções, Poderes, Itens, Magias e Parceiros.
+
+### Aventuras
+
+| # | Aventura | Situação |
+|---|---|---|
+| 01 | Inverno Inesperado | em revisão |
+| 02 | Uma Chama na Escarcha | em revisão |
+| 03 | Maldição Álgida | em revisão |
+| 04 | Resposta Fria | em revisão |
+| 05 | Víbora Enjaulada | em revisão |
+| 06 | Promessas Sopradas na Brisa | em revisão |
+| 07 | Sombra do Deus Dragão | em revisão |
+| 08 | Águas Turvas | em revisão |
+| 09 | O Último Sorriso | em revisão |
+| 10 | Castelo Escarlate | em revisão |
+| 11 | Bruma Ardente | em desenvolvimento |
+| 12 | A Casa Oculta | em desenvolvimento |
+| 13 | Ninho Cálido | em desenvolvimento |
+| 14 | Contos de Durtras | em desenvolvimento |
+| 15 | Fortaleza Sanguinária | em desenvolvimento |
+| 16 | Coroa de Fogo | em desenvolvimento |
+| 17 | O Rei, a Rainha e o Intruso | em desenvolvimento |
+| 18 | Das Nuvens para o Mar | em desenvolvimento |
+| 19 | As Trevas Jazem Além da Floresta | em desenvolvimento |
+| 20 | Duelo de Dragões | em desenvolvimento |
+
+## O que NÃO tem aqui
+
+O texto das aventuras. Este módulo é só o apoio de VTT: **é necessário ter as revistas** para mestrar a campanha. Considere apoiar a [Jambô Editora](https://jamboeditora.com.br/), e é preciso ter o Livro Básico de Tormenta20.
+
+<!-- Ajuste este parágrafo conforme a comunicação da Jambô sobre o uso de mapas, tokens e handouts. -->
+Mapas, tokens e handouts são usados conforme autorização da Jambô Editora. Este é um projeto independente de fãs, não afiliado à Jambô nem à equipe do sistema Tormenta20 para Foundry.
+
+## Créditos
+
+Continuação do módulo [Revista-T20-Duelo-de-Dragoes](https://github.com/mobguilherme/Revista-T20-Duelo-de-Dragoes), de mobguilherme, que cobriu as aventuras 01 a 10.
+
+## Desenvolvimento
+
+```bash
+npm install
+npm run pack      # packs-src/  ->  packs/   (compila o compêndio)
+npm run unpack    # packs/      ->  packs-src/   (extrai depois de editar no Foundry)
+python scripts/convert-images.py "<pasta das revistas>" --out assets
+```
+
+- `packs-src/` guarda o compêndio em JSON, para o Git mostrar o que mudou.
+- `assets/` guarda tokens, handouts e mapas em WebP.
+- `originais/` é para o material das revistas (PDFs etc.) e está no `.gitignore`: **não deve ir para o Git**.
+- Para publicar: `git tag v0.1.0 && git push --tags`. O GitHub Actions compila o compêndio e cria a release com `module.json` e `module.zip`.

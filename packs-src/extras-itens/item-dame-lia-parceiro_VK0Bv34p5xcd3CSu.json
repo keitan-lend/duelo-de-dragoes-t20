@@ -1,0 +1,66 @@
+{
+  "name": "Dame Lia (Parceiro)",
+  "type": "poder",
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Parceira especial; o nível depende da aventura (revistas 5 a 10).</p>",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #6 (pág. 20)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "folder": "96ipbNClShVP4wY4",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 400000,
+  "_id": "VK0Bv34p5xcd3CSu",
+  "_key": "!items!VK0Bv34p5xcd3CSu"
+}

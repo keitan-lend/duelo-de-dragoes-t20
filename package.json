@@ -1,0 +1,12 @@
+{
+  "name": "duelo-de-dragoes-t20",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pack": "node scripts/build-packs.mjs",
+    "unpack": "node scripts/extract-packs.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "latest"
+  }
+}

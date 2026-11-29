@@ -1,0 +1,23 @@
+{
+  "_key": "!folders!muO6RvvBfOHZ1Fzf",
+  "type": "Item",
+  "folder": null,
+  "name": "Distinções",
+  "color": "#6b0606",
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.015",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_id": "muO6RvvBfOHZ1Fzf",
+  "sort": 200000
+}
