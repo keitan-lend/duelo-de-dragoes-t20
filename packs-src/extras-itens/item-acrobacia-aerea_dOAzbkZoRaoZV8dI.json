@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "<p><strong>Pré-requisitos:</strong> treinado em Acrobacia, Investida Cerúlea.</p>",
+      "value": "<p>Manobras impossíveis podem ser feitas quando guiadas pelas asas de um coração puro.</p><hr /><p>Enquanto estiver em uma montaria voadora, você ignora a penalidade de armadura em Acrobacia e, se estiver de armadura pesada, recebe +1 na Defesa. Para cada outro poder de cavaleiro cerúleo que possuir, este bônus aumenta em +1. Você não pode usar esse poder se estiver sob efeito de uma condição de movimento. <em>Pré-requisitos:</em> treinado em Acrobacia, Investida Cerúlea.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #6 (pág. 17)",

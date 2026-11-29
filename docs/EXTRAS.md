@@ -2,7 +2,7 @@
 
 Levantamento a partir dos PDFs das revistas 1 a 10. Legenda: [ ] a fazer, [~] estrutura criada (falta descrição e conferência no Foundry), [x] pronto.
 
-Destino: compêndio **Extras: Raças, Distinções, Poderes, Itens, Magias e Parceiros** (tipo Item; uma subpasta por tipo). Veja `FORMATO-T20.md` para saber como o sistema guarda cada coisa. Todos os itens criados trazem nome, tipo, custo/preço, página de origem e dados de regra, **sem a descrição** (colar do PDF no Foundry).
+Destino: compêndio **Extras: Raças, Distinções, Poderes, Itens, Magias e Parceiros** (tipo Item; uma subpasta por tipo). Veja `FORMATO-T20.md` para saber como o sistema guarda cada coisa. Todos os itens trazem nome, tipo, custo/preço e página de origem. **Descrição preenchida (texto de regras do PDF):** Naidora (3 poderes raciais) e Cavaleiros Cerúleos (marca + 5 poderes). Efeitos criados em Sentidos Élficos, Asas Emplumadas e Investida Cerúlea (veja `EFEITOS.md`). Os demais ainda estão sem descrição e sem efeitos.
 
 ## Raças
 - [~] #6 p. 15–16: **Naidora** (1 raça + 3 poderes raciais).

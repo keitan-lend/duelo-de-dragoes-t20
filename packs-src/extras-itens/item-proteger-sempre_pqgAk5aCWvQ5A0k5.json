@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "<p><strong>Pré-requisitos:</strong> treinado em Reflexos, Investida Cerúlea.</p>",
+      "value": "<p>Sua presença impede os vis de alcançar os mais indefesos.</p><hr /><p>Quando você encerra seu turno adjacente a um ou mais aliados, esses aliados recebem +2 na Defesa e em Reflexos. Se um desses aliados for alvo de um efeito, você pode gastar 2 PM para trocar de lugar com ele e se tornar o alvo. Se fizer isso, você recebe RD 5 e +2 nos testes de resistência contra o efeito. A RD aumenta em +5 e o bônus em resistência aumenta em +1 para cada dois outros poderes de cavaleiro cerúleo que você possuir. Você não pode usar esse poder se estiver sob efeito de uma condição de movimento. <em>Pré-requisitos:</em> treinado em Reflexos, Investida Cerúlea.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #6 (pág. 17)",

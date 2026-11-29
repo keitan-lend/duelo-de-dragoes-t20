@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "<p><strong>Pré-requisitos:</strong> Acrobacia Aérea.</p>",
+      "value": "<p>Para um cavaleiro cerúleo, o céu é tudo acima do chão.</p><hr /><p>Quando faz um ataque corpo a corpo, você pode fazer um teste de Acrobacia (CD igual à Defesa do alvo, +5 para cada outra vez que tiver usado este poder neste turno); você recebe +2 neste teste se estiver em uma montaria voadora. Se passar, seu ataque conta como uma investida para todos os efeitos (mas você não precisa percorrer uma distância mínima). Se falhar, você perde 1 PM devido ao esforço. <em>Pré-requisitos:</em> Acrobacia Aérea.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #6 (pág. 17)",

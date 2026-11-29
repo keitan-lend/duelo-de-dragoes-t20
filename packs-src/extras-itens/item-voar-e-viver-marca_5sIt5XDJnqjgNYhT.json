@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "",
+      "value": "<p>A liberdade dos cavaleiros cerúleos dá asas às suas montarias.</p><hr /><p>Se estiver montado, você pode gastar 1 PM para que sua montaria ganhe asas mágicas até o fim da cena. Uma montaria com essas asas fornece deslocamento de voo 12m (além de seus demais benefícios). Caso ela já forneça esse tipo de deslocamento, em vez disso seu deslocamento de voo aumenta em +6m. Além disso, se já não seguia o Código de Honra (Tormenta20, p. 53), passa a segui-lo.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #6 (pág. 16)",

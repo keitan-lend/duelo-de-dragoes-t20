@@ -87,7 +87,7 @@ Continuação do módulo [Revista-T20-Duelo-de-Dragoes](https://github.com/mobgu
 npm install
 npm run pack      # packs-src/  ->  packs/   (compila o compêndio)
 npm run unpack    # packs/      ->  packs-src/   (extrai depois de editar no Foundry)
-python scripts/convert-images.py "<pasta das revistas>" --out assets
+python scripts/convert-images.py originais --out assets [--only 11] [--dry-run]
 ```
 
 - `packs-src/` guarda o compêndio em JSON, para o Git mostrar o que mudou.

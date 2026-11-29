@@ -1,0 +1,1983 @@
+[
+  {
+    "aventura": 1,
+    "tipo": "mapas",
+    "nome": "esgoto",
+    "arquivo": "assets/aventura-01/mapas/esgoto.webp",
+    "origem": "RT20 1 -esgoto_final.jpg"
+  },
+  {
+    "aventura": 1,
+    "tipo": "mapas",
+    "nome": "estrada-neve",
+    "arquivo": "assets/aventura-01/mapas/estrada-neve.webp",
+    "origem": "RT20 1 - estrada_neve_final.jpg"
+  },
+  {
+    "aventura": 1,
+    "tipo": "mapas",
+    "nome": "torre",
+    "arquivo": "assets/aventura-01/mapas/torre.webp",
+    "origem": "RT20 1 - torre_final.jpg"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "doce",
+    "arquivo": "assets/aventura-01/tokens/doce.webp",
+    "origem": "RT20 1 - Doce.png"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "glop-de-gelo",
+    "arquivo": "assets/aventura-01/tokens/glop-de-gelo.webp",
+    "origem": "RT20 1 - Glop de Gelo.png"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-frio-inferior",
+    "arquivo": "assets/aventura-01/tokens/kallyagrai-do-frio-inferior.webp",
+    "origem": "RT20 1 - Kallyagrai do Frio Inferior.png"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "nicanor",
+    "arquivo": "assets/aventura-01/tokens/nicanor.webp",
+    "origem": "RT20 1 - Nicanor.png"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "orendir",
+    "arquivo": "assets/aventura-01/tokens/orendir.webp",
+    "origem": "RT20 1 - Orendir.png"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "safira",
+    "arquivo": "assets/aventura-01/tokens/safira.webp",
+    "origem": "RT20 1 - Safira.png"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "saqueador-das-uivantes",
+    "arquivo": "assets/aventura-01/tokens/saqueador-das-uivantes.webp",
+    "origem": "RT20 1 - Saqueador das Uivantes.png"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "saqueadora-das-uivantes",
+    "arquivo": "assets/aventura-01/tokens/saqueadora-das-uivantes.webp",
+    "origem": "RT20 1 - Saqueadora das Uivantes.png"
+  },
+  {
+    "aventura": 1,
+    "tipo": "tokens",
+    "nome": "zaldrin",
+    "arquivo": "assets/aventura-01/tokens/zaldrin.webp",
+    "origem": "RT20 1 - Zaldrin.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "handouts",
+    "nome": "cultista-de-kallyadranoch",
+    "arquivo": "assets/aventura-02/handouts/cultista-de-kallyadranoch.webp",
+    "origem": "RT20 2 - Cultista de Kallyadranoch.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "handouts",
+    "nome": "jogo-da-concha",
+    "arquivo": "assets/aventura-02/handouts/jogo-da-concha.webp",
+    "origem": "RT20 2 - Jogo da Concha.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "handouts",
+    "nome": "lobo-branco",
+    "arquivo": "assets/aventura-02/handouts/lobo-branco.webp",
+    "origem": "RT20 2 - Lobo branco.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "handouts",
+    "nome": "thalassa",
+    "arquivo": "assets/aventura-02/handouts/thalassa.webp",
+    "origem": "RT20 2 - Thalassa.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "handouts",
+    "nome": "vila-abandonada",
+    "arquivo": "assets/aventura-02/handouts/vila-abandonada.webp",
+    "origem": "RT20 2 - Vila abandonada.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "mapas",
+    "nome": "caverna",
+    "arquivo": "assets/aventura-02/mapas/caverna.webp",
+    "origem": "RT20 2 - Caverna sem grid B.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "mapas",
+    "nome": "floresta",
+    "arquivo": "assets/aventura-02/mapas/floresta.webp",
+    "origem": "RT20 2 - Floresta sem grid.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "mapas",
+    "nome": "tundra",
+    "arquivo": "assets/aventura-02/mapas/tundra.webp",
+    "origem": "RT20 2 - Tundra sem grid.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "capanga",
+    "arquivo": "assets/aventura-02/tokens/capanga.webp",
+    "origem": "RT20 2 - Capanga.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "carcaju",
+    "arquivo": "assets/aventura-02/tokens/carcaju.webp",
+    "origem": "RT20 2 - Carcaju.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "cultista",
+    "arquivo": "assets/aventura-02/tokens/cultista.webp",
+    "origem": "RT20 2 - Cultista.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "golem-de-nor",
+    "arquivo": "assets/aventura-02/tokens/golem-de-nor.webp",
+    "origem": "RT20 2 - Golem de Nor.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "lobo-branco",
+    "arquivo": "assets/aventura-02/tokens/lobo-branco.webp",
+    "origem": "RT20 2 - Lobo Branco.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "nicanor",
+    "arquivo": "assets/aventura-02/tokens/nicanor.webp",
+    "origem": "RT20 2 - Nicanor.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "orendir",
+    "arquivo": "assets/aventura-02/tokens/orendir.webp",
+    "origem": "RT20 2 - Orendir.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "safira",
+    "arquivo": "assets/aventura-02/tokens/safira.webp",
+    "origem": "RT20 2 - Safira.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "thalassa",
+    "arquivo": "assets/aventura-02/tokens/thalassa.webp",
+    "origem": "RT20 2 - Thalassa.png"
+  },
+  {
+    "aventura": 2,
+    "tipo": "tokens",
+    "nome": "zaldrin",
+    "arquivo": "assets/aventura-02/tokens/zaldrin.webp",
+    "origem": "RT20 2 - Zaldrin.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "handouts",
+    "nome": "cerise",
+    "arquivo": "assets/aventura-03/handouts/cerise.webp",
+    "origem": "RT20 3 - Cerise.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "handouts",
+    "nome": "hip",
+    "arquivo": "assets/aventura-03/handouts/hip.webp",
+    "origem": "RT20 3 - Hip.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "handouts",
+    "nome": "kallyagrai-do-frio",
+    "arquivo": "assets/aventura-03/handouts/kallyagrai-do-frio.webp",
+    "origem": "RT20 3 - Kallyagrai do Frio.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "handouts",
+    "nome": "nita",
+    "arquivo": "assets/aventura-03/handouts/nita.webp",
+    "origem": "RT20 3 - Nita.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "handouts",
+    "nome": "terra-dos-pequenos",
+    "arquivo": "assets/aventura-03/handouts/terra-dos-pequenos.webp",
+    "origem": "RT20 3 - Terra dos Pequenos.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "handouts",
+    "nome": "trobo",
+    "arquivo": "assets/aventura-03/handouts/trobo.webp",
+    "origem": "RT20 3 - Trobo.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "mapas",
+    "nome": "acampamento",
+    "arquivo": "assets/aventura-03/mapas/acampamento.webp",
+    "origem": "RT20 3 - Acampamento sem grid.jpg"
+  },
+  {
+    "aventura": 3,
+    "tipo": "mapas",
+    "nome": "emboscada",
+    "arquivo": "assets/aventura-03/mapas/emboscada.webp",
+    "origem": "RT20 3 - Emboscada sem grid.jpg"
+  },
+  {
+    "aventura": 3,
+    "tipo": "mapas",
+    "nome": "gruta",
+    "arquivo": "assets/aventura-03/mapas/gruta.webp",
+    "origem": "RT20 3 - Gruta sem grid.jpg"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "carcaju",
+    "arquivo": "assets/aventura-03/tokens/carcaju.webp",
+    "origem": "RT20 3 - Carcaju.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "cerise",
+    "arquivo": "assets/aventura-03/tokens/cerise.webp",
+    "origem": "RT20 3 - Cerise.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "hip",
+    "arquivo": "assets/aventura-03/tokens/hip.webp",
+    "origem": "RT20 3 - Hip.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-frio-inferior",
+    "arquivo": "assets/aventura-03/tokens/kallyagrai-do-frio-inferior.webp",
+    "origem": "RT20 3 - Kallyagrai do Frio Inferior.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-frio-superior",
+    "arquivo": "assets/aventura-03/tokens/kallyagrai-do-frio-superior.webp",
+    "origem": "RT20 3 - Kallyagrai do Frio Superior.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "kobold",
+    "arquivo": "assets/aventura-03/tokens/kobold.webp",
+    "origem": "RT20 3 - Kobold.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "nicanor",
+    "arquivo": "assets/aventura-03/tokens/nicanor.webp",
+    "origem": "RT20 3 - Nicanor.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "nita",
+    "arquivo": "assets/aventura-03/tokens/nita.webp",
+    "origem": "RT20 3 - Nita.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "orendir",
+    "arquivo": "assets/aventura-03/tokens/orendir.webp",
+    "origem": "RT20 3 - Orendir.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "safira",
+    "arquivo": "assets/aventura-03/tokens/safira.webp",
+    "origem": "RT20 3 - Safira.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "trobo",
+    "arquivo": "assets/aventura-03/tokens/trobo.webp",
+    "origem": "RT20 3 - Trobo.png"
+  },
+  {
+    "aventura": 3,
+    "tipo": "tokens",
+    "nome": "zaldrin",
+    "arquivo": "assets/aventura-03/tokens/zaldrin.webp",
+    "origem": "RT20 3 - Zaldrin.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "handouts",
+    "nome": "aperelho-de-mana",
+    "arquivo": "assets/aventura-04/handouts/aperelho-de-mana.webp",
+    "origem": "RT20 4 - Aperelho de mana.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "handouts",
+    "nome": "borr",
+    "arquivo": "assets/aventura-04/handouts/borr.webp",
+    "origem": "RT20 4 - Borr.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "handouts",
+    "nome": "frisiano",
+    "arquivo": "assets/aventura-04/handouts/frisiano.webp",
+    "origem": "RT20 4 - Frisiano.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "handouts",
+    "nome": "minotauro-adolescente",
+    "arquivo": "assets/aventura-04/handouts/minotauro-adolescente.webp",
+    "origem": "RT20 4 - Minotauro adolescente.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "handouts",
+    "nome": "minotauro-da-manada",
+    "arquivo": "assets/aventura-04/handouts/minotauro-da-manada.webp",
+    "origem": "RT20 4 - Minotauro da Manada.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "handouts",
+    "nome": "serpe-branca",
+    "arquivo": "assets/aventura-04/handouts/serpe-branca.webp",
+    "origem": "RT20 4 - Serpe branca.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "mapas",
+    "nome": "acampamento",
+    "arquivo": "assets/aventura-04/mapas/acampamento.webp",
+    "origem": "RT20 4 - Acampamento sem grid.jpg"
+  },
+  {
+    "aventura": 4,
+    "tipo": "mapas",
+    "nome": "montanha",
+    "arquivo": "assets/aventura-04/mapas/montanha.webp",
+    "origem": "RT20 4 - Montanha sem grid.jpg"
+  },
+  {
+    "aventura": 4,
+    "tipo": "mapas",
+    "nome": "tundra",
+    "arquivo": "assets/aventura-04/mapas/tundra.webp",
+    "origem": "RT20 4 - Tundra sem grid.jpg"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "aparelho-de-mana",
+    "arquivo": "assets/aventura-04/tokens/aparelho-de-mana.webp",
+    "origem": "RT20 4 - Aparelho de Mana.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "borr",
+    "arquivo": "assets/aventura-04/tokens/borr.webp",
+    "origem": "RT20 4 - Borr.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "frisiano",
+    "arquivo": "assets/aventura-04/tokens/frisiano.webp",
+    "origem": "RT20 4 - Frisiano.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "minotauro-adolescente",
+    "arquivo": "assets/aventura-04/tokens/minotauro-adolescente.webp",
+    "origem": "RT20 4 - Minotauro Adolescente.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "minotauro-da-manada",
+    "arquivo": "assets/aventura-04/tokens/minotauro-da-manada.webp",
+    "origem": "RT20 4 - Minotauro da Manada.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "nicanor",
+    "arquivo": "assets/aventura-04/tokens/nicanor.webp",
+    "origem": "RT20 4 - Nicanor.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "orendir",
+    "arquivo": "assets/aventura-04/tokens/orendir.webp",
+    "origem": "RT20 4 - Orendir.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "safira",
+    "arquivo": "assets/aventura-04/tokens/safira.webp",
+    "origem": "RT20 4 - Safira.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "serpe-branca",
+    "arquivo": "assets/aventura-04/tokens/serpe-branca.webp",
+    "origem": "RT20 4 - Serpe Branca.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "zaldrin",
+    "arquivo": "assets/aventura-04/tokens/zaldrin.webp",
+    "origem": "RT20 4 - Zaldrin.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "zumbi",
+    "arquivo": "assets/aventura-04/tokens/zumbi.webp",
+    "origem": "RT20 4 - Zumbi.png"
+  },
+  {
+    "aventura": 4,
+    "tipo": "tokens",
+    "nome": "zumbi-turba",
+    "arquivo": "assets/aventura-04/tokens/zumbi-turba.webp",
+    "origem": "RT20 4 - Zumbi Turba.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "handouts",
+    "nome": "arcano-de-guerra",
+    "arquivo": "assets/aventura-05/handouts/arcano-de-guerra.webp",
+    "origem": "RT20 5 - Arcano de Guerra.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "handouts",
+    "nome": "dame-lia",
+    "arquivo": "assets/aventura-05/handouts/dame-lia.webp",
+    "origem": "Rt20 5 - Dame Lia.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "handouts",
+    "nome": "durgalinn-tranca-castanha",
+    "arquivo": "assets/aventura-05/handouts/durgalinn-tranca-castanha.webp",
+    "origem": "RT20 5 - Durgalinn Trança-Castanha.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "handouts",
+    "nome": "garganta-do-troll",
+    "arquivo": "assets/aventura-05/handouts/garganta-do-troll.webp",
+    "origem": "RT20 5 - Garganta do Troll.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "handouts",
+    "nome": "ogra",
+    "arquivo": "assets/aventura-05/handouts/ogra.webp",
+    "origem": "RT20 5 - Ogra.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "handouts",
+    "nome": "purista",
+    "arquivo": "assets/aventura-05/handouts/purista.webp",
+    "origem": "RT20 5 - Purista.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "handouts",
+    "nome": "vista-de-villent",
+    "arquivo": "assets/aventura-05/handouts/vista-de-villent.webp",
+    "origem": "RT20 5 - Vista de Villent.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "mapas",
+    "nome": "acampamento",
+    "arquivo": "assets/aventura-05/mapas/acampamento.webp",
+    "origem": "RT20 5 - Acampamento sem grid.jpg"
+  },
+  {
+    "aventura": 5,
+    "tipo": "mapas",
+    "nome": "garganta-do-troll",
+    "arquivo": "assets/aventura-05/mapas/garganta-do-troll.webp",
+    "origem": "RT20 5 - Garganta do Troll sem grid.jpg"
+  },
+  {
+    "aventura": 5,
+    "tipo": "mapas",
+    "nome": "trilha",
+    "arquivo": "assets/aventura-05/mapas/trilha.webp",
+    "origem": "RT20 5 - Trilha sem grid.jpg"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "arcano-de-guerra-adepto",
+    "arquivo": "assets/aventura-05/tokens/arcano-de-guerra-adepto.webp",
+    "origem": "RT20 5 - Arcano de Guerra Adepto.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "corcel-de-comando",
+    "arquivo": "assets/aventura-05/tokens/corcel-de-comando.webp",
+    "origem": "RT20 5 - Corcel de Comando.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "dame-lia",
+    "arquivo": "assets/aventura-05/tokens/dame-lia.webp",
+    "origem": "RT20 5 - Dame Lia.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "durgalinn-tranca-castanha",
+    "arquivo": "assets/aventura-05/tokens/durgalinn-tranca-castanha.webp",
+    "origem": "RT20 5 - Durgalinn Trança-Castanha.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "mineiro-bebado",
+    "arquivo": "assets/aventura-05/tokens/mineiro-bebado.webp",
+    "origem": "RT20 5 - Mineiro Bêbado.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "ogra-escravizada",
+    "arquivo": "assets/aventura-05/tokens/ogra-escravizada.webp",
+    "origem": "RT20 5 - Ogra Escravizada.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "recruta-purista",
+    "arquivo": "assets/aventura-05/tokens/recruta-purista.webp",
+    "origem": "RT20 5 - Recruta Purista.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "sargento-purista",
+    "arquivo": "assets/aventura-05/tokens/sargento-purista.webp",
+    "origem": "RT20 5 - Sargento Purista.png"
+  },
+  {
+    "aventura": 5,
+    "tipo": "tokens",
+    "nome": "soldado-purista",
+    "arquivo": "assets/aventura-05/tokens/soldado-purista.webp",
+    "origem": "RT20 5 - Soldado Purista.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "handouts",
+    "nome": "castelo-dos-cavaleiros-celestes",
+    "arquivo": "assets/aventura-06/handouts/castelo-dos-cavaleiros-celestes.webp",
+    "origem": "RT20 6 - Castelo dos cavaleiros celestes.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "handouts",
+    "nome": "dennis-stramm",
+    "arquivo": "assets/aventura-06/handouts/dennis-stramm.webp",
+    "origem": "RT20 6 - Dennis Stramm.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "handouts",
+    "nome": "hana",
+    "arquivo": "assets/aventura-06/handouts/hana.webp",
+    "origem": "RT20 6 - Hana.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "handouts",
+    "nome": "serpe",
+    "arquivo": "assets/aventura-06/handouts/serpe.webp",
+    "origem": "RT20 6 - Serpe.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "handouts",
+    "nome": "sir-aegoron",
+    "arquivo": "assets/aventura-06/handouts/sir-aegoron.webp",
+    "origem": "RT20 6 - Sir Aegoron.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "handouts",
+    "nome": "sir-jann-marlinor",
+    "arquivo": "assets/aventura-06/handouts/sir-jann-marlinor.webp",
+    "origem": "RT20 6 - Sir Jann Marlinor.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "mapas",
+    "nome": "salao",
+    "arquivo": "assets/aventura-06/mapas/salao.webp",
+    "origem": "RT20 6 - Salão sem grid.jpg"
+  },
+  {
+    "aventura": 6,
+    "tipo": "mapas",
+    "nome": "terraco",
+    "arquivo": "assets/aventura-06/mapas/terraco.webp",
+    "origem": "RT20 6 - Terraço sem grid.jpg"
+  },
+  {
+    "aventura": 6,
+    "tipo": "mapas",
+    "nome": "trilha-dificil",
+    "arquivo": "assets/aventura-06/mapas/trilha-dificil.webp",
+    "origem": "RT20 6 - Trilha difícil sem grid.jpg"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "cavaleiro-iniciante",
+    "arquivo": "assets/aventura-06/tokens/cavaleiro-iniciante.webp",
+    "origem": "RT20 6 - Cavaleiro Iniciante.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "dame-lia",
+    "arquivo": "assets/aventura-06/tokens/dame-lia.webp",
+    "origem": "RT20 6 - Dame Lia.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "dennis-stramm",
+    "arquivo": "assets/aventura-06/tokens/dennis-stramm.webp",
+    "origem": "RT20 6 - Dennis Stramm.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "hanalendariana",
+    "arquivo": "assets/aventura-06/tokens/hanalendariana.webp",
+    "origem": "RT20 6 - Hanalendariana.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "recruta-purista",
+    "arquivo": "assets/aventura-06/tokens/recruta-purista.webp",
+    "origem": "RT20 6 - Recruta Purista.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "serpe-jovem",
+    "arquivo": "assets/aventura-06/tokens/serpe-jovem.webp",
+    "origem": "RT20 6 - Serpe Jovem.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "sir-aegoron",
+    "arquivo": "assets/aventura-06/tokens/sir-aegoron.webp",
+    "origem": "RT20 6 - Sir Aegoron.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "sir-jann-marlinor",
+    "arquivo": "assets/aventura-06/tokens/sir-jann-marlinor.webp",
+    "origem": "RT20 6 - Sir Jann Marlinor.png"
+  },
+  {
+    "aventura": 6,
+    "tipo": "tokens",
+    "nome": "sir-jann-marlinor-traidor",
+    "arquivo": "assets/aventura-06/tokens/sir-jann-marlinor-traidor.webp",
+    "origem": "RT20 6 - Sir Jann Marlinor TRAIDOR.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "handouts",
+    "nome": "covil",
+    "arquivo": "assets/aventura-07/handouts/covil.webp",
+    "origem": "RT20 7 - Covil.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "handouts",
+    "nome": "cultista-de-kallyadranoch",
+    "arquivo": "assets/aventura-07/handouts/cultista-de-kallyadranoch.webp",
+    "origem": "RT20 7 - Cultista de Kallyadranoch.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "handouts",
+    "nome": "elemental-do-veneno",
+    "arquivo": "assets/aventura-07/handouts/elemental-do-veneno.webp",
+    "origem": "RT20 7 - Elemental do veneno.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "handouts",
+    "nome": "estatueta",
+    "arquivo": "assets/aventura-07/handouts/estatueta.webp",
+    "origem": "RT20 7 - Estatueta.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "handouts",
+    "nome": "kallyagrai-do-veneno",
+    "arquivo": "assets/aventura-07/handouts/kallyagrai-do-veneno.webp",
+    "origem": "RT20 7 - Kallyagrai do veneno.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "handouts",
+    "nome": "uriel",
+    "arquivo": "assets/aventura-07/handouts/uriel.webp",
+    "origem": "RT20 7 - Uriel.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "mapas",
+    "nome": "masmorra-mestre",
+    "arquivo": "assets/aventura-07/mapas/masmorra-mestre.webp",
+    "origem": "RT20 - Masmorra Mestre.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "mapas",
+    "nome": "masmorra-tabletop",
+    "arquivo": "assets/aventura-07/mapas/masmorra-tabletop.webp",
+    "origem": "RT20 - Masmorra Tabletop Grid.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "cavaleiro-iniciante",
+    "arquivo": "assets/aventura-07/tokens/cavaleiro-iniciante.webp",
+    "origem": "RT20 7 - Cavaleiro Iniciante.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "cultista",
+    "arquivo": "assets/aventura-07/tokens/cultista.webp",
+    "origem": "RT20 7 - Cultista.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "dame-lia-2",
+    "arquivo": "assets/aventura-07/tokens/dame-lia-2.webp",
+    "origem": "RT20 7 -Dame Lia 2.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "dennis-stramm",
+    "arquivo": "assets/aventura-07/tokens/dennis-stramm.webp",
+    "origem": "RT20 7 - Dennis Stramm.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "elemental-do-veneno-pequeno",
+    "arquivo": "assets/aventura-07/tokens/elemental-do-veneno-pequeno.webp",
+    "origem": "RT20 7 - Elemental do Veneno Pequeno.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "hanalendariana",
+    "arquivo": "assets/aventura-07/tokens/hanalendariana.webp",
+    "origem": "RT20 7 - Hanalendariana.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-veneno-inferior",
+    "arquivo": "assets/aventura-07/tokens/kallyagrai-do-veneno-inferior.webp",
+    "origem": "RT20 7 -Kallyagrai do veneno inferior.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-veneno-superior",
+    "arquivo": "assets/aventura-07/tokens/kallyagrai-do-veneno-superior.webp",
+    "origem": "RT20 7 - Kallyagrai do veneno superior.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "kobold-corajoso",
+    "arquivo": "assets/aventura-07/tokens/kobold-corajoso.webp",
+    "origem": "RT20 7 - Kobold Corajoso.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "patrulha-kobold",
+    "arquivo": "assets/aventura-07/tokens/patrulha-kobold.webp",
+    "origem": "RT20 7 - Patrulha Kobold.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "patrulheiro-kobold",
+    "arquivo": "assets/aventura-07/tokens/patrulheiro-kobold.webp",
+    "origem": "RT20 7 - Patrulheiro-Kobold.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "serpe",
+    "arquivo": "assets/aventura-07/tokens/serpe.webp",
+    "origem": "RT20 7 - Serpe.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "serpe-jovem",
+    "arquivo": "assets/aventura-07/tokens/serpe-jovem.webp",
+    "origem": "RT20 7 - Serpe Jovem.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "sir-aegoron",
+    "arquivo": "assets/aventura-07/tokens/sir-aegoron.webp",
+    "origem": "RT20 7 - Sir Aegoron.png"
+  },
+  {
+    "aventura": 7,
+    "tipo": "tokens",
+    "nome": "uriel",
+    "arquivo": "assets/aventura-07/tokens/uriel.webp",
+    "origem": "RT20 7 - Uriel.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "handouts",
+    "nome": "acacia",
+    "arquivo": "assets/aventura-08/handouts/acacia.webp",
+    "origem": "RT20 8 - Acácia.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "handouts",
+    "nome": "alvolis",
+    "arquivo": "assets/aventura-08/handouts/alvolis.webp",
+    "origem": "RT20 8 - Alvolis.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "handouts",
+    "nome": "aranzirius",
+    "arquivo": "assets/aventura-08/handouts/aranzirius.webp",
+    "origem": "RT20 8 - Aranzirius.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "handouts",
+    "nome": "aria",
+    "arquivo": "assets/aventura-08/handouts/aria.webp",
+    "origem": "RT20 8 - Ária.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "handouts",
+    "nome": "dame-lia",
+    "arquivo": "assets/aventura-08/handouts/dame-lia.webp",
+    "origem": "RT20 8 - Dame Lia.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "handouts",
+    "nome": "pentalepide",
+    "arquivo": "assets/aventura-08/handouts/pentalepide.webp",
+    "origem": "RT20 8 - Pentalépide.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "handouts",
+    "nome": "tabalinn",
+    "arquivo": "assets/aventura-08/handouts/tabalinn.webp",
+    "origem": "RT20 8 - Tabalinn.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "mapas",
+    "nome": "ceu",
+    "arquivo": "assets/aventura-08/mapas/ceu.webp",
+    "origem": "RT20 8 - Céu sem grid.jpg"
+  },
+  {
+    "aventura": 8,
+    "tipo": "mapas",
+    "nome": "navio",
+    "arquivo": "assets/aventura-08/mapas/navio.webp",
+    "origem": "RT20 8 - Navio sem grid.jpg"
+  },
+  {
+    "aventura": 8,
+    "tipo": "mapas",
+    "nome": "rio",
+    "arquivo": "assets/aventura-08/mapas/rio.webp",
+    "origem": "RT20 8 - Rio sem grid.jpg"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "acacia",
+    "arquivo": "assets/aventura-08/tokens/acacia.webp",
+    "origem": "RT20 8 - Acácia.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "alvolis",
+    "arquivo": "assets/aventura-08/tokens/alvolis.webp",
+    "origem": "RT20 8 - Alvolis.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "aranzirius",
+    "arquivo": "assets/aventura-08/tokens/aranzirius.webp",
+    "origem": "RT20 8 - Aranzirius.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "aria1",
+    "arquivo": "assets/aventura-08/tokens/aria1.webp",
+    "origem": "RT20 8 - Ária1.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "aria2",
+    "arquivo": "assets/aventura-08/tokens/aria2.webp",
+    "origem": "RT20 8 - Ária2.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "barbaro-dos-ermos-purpuras",
+    "arquivo": "assets/aventura-08/tokens/barbaro-dos-ermos-purpuras.webp",
+    "origem": "RT20 8 - Bárbaro dos Ermos Púrpuras.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "capitao-tabalinn",
+    "arquivo": "assets/aventura-08/tokens/capitao-tabalinn.webp",
+    "origem": "RT20 8 - Capitão Tabalinn.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "dame-lia-3",
+    "arquivo": "assets/aventura-08/tokens/dame-lia-3.webp",
+    "origem": "RT20 8 - Dame Lia 3.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "homem-piranha",
+    "arquivo": "assets/aventura-08/tokens/homem-piranha.webp",
+    "origem": "RT20 8 - Homem-Piranha.png"
+  },
+  {
+    "aventura": 8,
+    "tipo": "tokens",
+    "nome": "serpe",
+    "arquivo": "assets/aventura-08/tokens/serpe.webp",
+    "origem": "RT20 8 - Serpe.png"
+  },
+  {
+    "aventura": 9,
+    "tipo": "handouts",
+    "nome": "moggo-navalha",
+    "arquivo": "assets/aventura-09/handouts/moggo-navalha.webp",
+    "origem": "RT20 9 - Moggo Navalha.png"
+  },
+  {
+    "aventura": 9,
+    "tipo": "handouts",
+    "nome": "trina",
+    "arquivo": "assets/aventura-09/handouts/trina.webp",
+    "origem": "RT20 9 - Trina.png"
+  },
+  {
+    "aventura": 9,
+    "tipo": "handouts",
+    "nome": "zakkrad",
+    "arquivo": "assets/aventura-09/handouts/zakkrad.webp",
+    "origem": "RT20 9 - Zakkrad.png"
+  },
+  {
+    "aventura": 9,
+    "tipo": "mapas",
+    "nome": "arena",
+    "arquivo": "assets/aventura-09/mapas/arena.webp",
+    "origem": "RT20 9 - Arena sem grid.jpg"
+  },
+  {
+    "aventura": 9,
+    "tipo": "mapas",
+    "nome": "porto",
+    "arquivo": "assets/aventura-09/mapas/porto.webp",
+    "origem": "RT20 9 - Porto sem grid.jpg"
+  },
+  {
+    "aventura": 9,
+    "tipo": "mapas",
+    "nome": "salao",
+    "arquivo": "assets/aventura-09/mapas/salao.webp",
+    "origem": "RT20 9 - Salão sem grid.jpg"
+  },
+  {
+    "aventura": 9,
+    "tipo": "tokens",
+    "nome": "moggo-navalha",
+    "arquivo": "assets/aventura-09/tokens/moggo-navalha.webp",
+    "origem": "RT20 9 - Moggo Navalha.png"
+  },
+  {
+    "aventura": 9,
+    "tipo": "tokens",
+    "nome": "trina",
+    "arquivo": "assets/aventura-09/tokens/trina.webp",
+    "origem": "RT20 9 - Trina.png"
+  },
+  {
+    "aventura": 9,
+    "tipo": "tokens",
+    "nome": "zakkrad",
+    "arquivo": "assets/aventura-09/tokens/zakkrad.webp",
+    "origem": "RT20 9 - Zakkrad.png"
+  },
+  {
+    "aventura": 9,
+    "tipo": "tokens",
+    "nome": "zakkrad-aliado",
+    "arquivo": "assets/aventura-09/tokens/zakkrad-aliado.webp",
+    "origem": "RT20 9 - Zakkrad (aliado).png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "handouts",
+    "nome": "barao-fariel",
+    "arquivo": "assets/aventura-10/handouts/barao-fariel.webp",
+    "origem": "RT20 10 - Barão Fariel.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "handouts",
+    "nome": "carta-para-o-barao",
+    "arquivo": "assets/aventura-10/handouts/carta-para-o-barao.webp",
+    "origem": "RT20 10 - Carta para o Barão.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "handouts",
+    "nome": "kallyagrai-do-fogo",
+    "arquivo": "assets/aventura-10/handouts/kallyagrai-do-fogo.webp",
+    "origem": "RT20 10 - Kallyagrai do Fogo.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "handouts",
+    "nome": "kann-drazu",
+    "arquivo": "assets/aventura-10/handouts/kann-drazu.webp",
+    "origem": "RT20 10 - Kann_drazu.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "handouts",
+    "nome": "marissa-labareda",
+    "arquivo": "assets/aventura-10/handouts/marissa-labareda.webp",
+    "origem": "RT20 10 - Marissa labareda.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "mapas",
+    "nome": "camara",
+    "arquivo": "assets/aventura-10/mapas/camara.webp",
+    "origem": "RT20 10 - Câmara sem grid.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "mapas",
+    "nome": "praca-de-tyros",
+    "arquivo": "assets/aventura-10/mapas/praca-de-tyros.webp",
+    "origem": "RT20 10 - Praça de Tyros sem grid.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "mapas",
+    "nome": "tuneis",
+    "arquivo": "assets/aventura-10/mapas/tuneis.webp",
+    "origem": "RT20 10 - Túneis sem grid.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "clerigos-de-kallyadranoch",
+    "arquivo": "assets/aventura-10/tokens/clerigos-de-kallyadranoch.webp",
+    "origem": "RT20 10 - Clérigos de Kallyadranoch.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "dame-lia",
+    "arquivo": "assets/aventura-10/tokens/dame-lia.webp",
+    "origem": "RT20 10 - Dame Lia.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "dracomante",
+    "arquivo": "assets/aventura-10/tokens/dracomante.webp",
+    "origem": "RT20 10 - Dracomante.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "duplo-cultista",
+    "arquivo": "assets/aventura-10/tokens/duplo-cultista.webp",
+    "origem": "RT20 10 - Duplo Cultista.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-fogo-inferior",
+    "arquivo": "assets/aventura-10/tokens/kallyagrai-do-fogo-inferior.webp",
+    "origem": "RT20 10 - Kallyagrai do Fogo Inferior.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-fogo-superior",
+    "arquivo": "assets/aventura-10/tokens/kallyagrai-do-fogo-superior.webp",
+    "origem": "RT20 10 - Kallyagrai do Fogo Superior.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "kann-drazu",
+    "arquivo": "assets/aventura-10/tokens/kann-drazu.webp",
+    "origem": "RT20 10 - Kann_drazu.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "mari-labareda",
+    "arquivo": "assets/aventura-10/tokens/mari-labareda.webp",
+    "origem": "RT20 10 - Mari Labareda.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "sorriso",
+    "arquivo": "assets/aventura-10/tokens/sorriso.webp",
+    "origem": "RT20 10 - Sorriso.png"
+  },
+  {
+    "aventura": 10,
+    "tipo": "tokens",
+    "nome": "zarllach-fariell",
+    "arquivo": "assets/aventura-10/tokens/zarllach-fariell.webp",
+    "origem": "RT20 10 - Zarllach Fariell.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "handouts",
+    "nome": "ginete-de-serpe",
+    "arquivo": "assets/aventura-11/handouts/ginete-de-serpe.webp",
+    "origem": "RT20 11 - Ginete de serpe.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "handouts",
+    "nome": "katar",
+    "arquivo": "assets/aventura-11/handouts/katar.webp",
+    "origem": "RT20 11 - Katar.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "handouts",
+    "nome": "rebelde-da-bruma",
+    "arquivo": "assets/aventura-11/handouts/rebelde-da-bruma.webp",
+    "origem": "RT20 11 - Rebelde da bruma.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "handouts",
+    "nome": "trishantyr",
+    "arquivo": "assets/aventura-11/handouts/trishantyr.webp",
+    "origem": "RT20 11 - Trishantyr.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "mapas",
+    "nome": "acampamento",
+    "arquivo": "assets/aventura-11/mapas/acampamento.webp",
+    "origem": "Acampamento_final.jpg"
+  },
+  {
+    "aventura": 11,
+    "tipo": "mapas",
+    "nome": "masmorra",
+    "arquivo": "assets/aventura-11/mapas/masmorra.webp",
+    "origem": "Masmorra_final.jpg"
+  },
+  {
+    "aventura": 11,
+    "tipo": "mapas",
+    "nome": "templo",
+    "arquivo": "assets/aventura-11/mapas/templo.webp",
+    "origem": "Templo_final.jpg"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "bando-de-rebeldes",
+    "arquivo": "assets/aventura-11/tokens/bando-de-rebeldes.webp",
+    "origem": "RT20 11 - Bando de rebeldes.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "cleriga-de-kallyadranoch",
+    "arquivo": "assets/aventura-11/tokens/cleriga-de-kallyadranoch.webp",
+    "origem": "RT20 11 - Clériga de Kallyadranoch.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "ginete-de-serpe",
+    "arquivo": "assets/aventura-11/tokens/ginete-de-serpe.webp",
+    "origem": "RT20 11 - Ginete de serpe (1).png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-fogo-inferior",
+    "arquivo": "assets/aventura-11/tokens/kallyagrai-do-fogo-inferior.webp",
+    "origem": "RT20 11 - Kallyagrai do Fogo Inferior.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-fogo-superior",
+    "arquivo": "assets/aventura-11/tokens/kallyagrai-do-fogo-superior.webp",
+    "origem": "RT20 11 - Kallyagrai do Fogo Superior.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-veneno-superior",
+    "arquivo": "assets/aventura-11/tokens/kallyagrai-do-veneno-superior.webp",
+    "origem": "RT20 11 - Kallyagrai do veneno superior.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "kallyanach-ceifador",
+    "arquivo": "assets/aventura-11/tokens/kallyanach-ceifador.webp",
+    "origem": "RT20 11 - Kallyanach ceifador.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "khirollandra",
+    "arquivo": "assets/aventura-11/tokens/khirollandra.webp",
+    "origem": "RT20 11 - Khirollandra.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "mari-labareda",
+    "arquivo": "assets/aventura-11/tokens/mari-labareda.webp",
+    "origem": "RT20 11 - Mari Labareda.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "rebelde-da-bruma",
+    "arquivo": "assets/aventura-11/tokens/rebelde-da-bruma.webp",
+    "origem": "RT20 11 - Rebelde da bruma (1).png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "revoada-de-serpes",
+    "arquivo": "assets/aventura-11/tokens/revoada-de-serpes.webp",
+    "origem": "RT20 11 - Revoada de serpes.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "stridnix",
+    "arquivo": "assets/aventura-11/tokens/stridnix.webp",
+    "origem": "RT20 11 - Stridnix.png"
+  },
+  {
+    "aventura": 11,
+    "tipo": "tokens",
+    "nome": "trishantyr",
+    "arquivo": "assets/aventura-11/tokens/trishantyr.webp",
+    "origem": "RT20 11 - Trishantyr (1).png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "handouts",
+    "nome": "acucena",
+    "arquivo": "assets/aventura-12/handouts/acucena.webp",
+    "origem": "RT20 12 - Açucena.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "handouts",
+    "nome": "kallyagrai-do-acido",
+    "arquivo": "assets/aventura-12/handouts/kallyagrai-do-acido.webp",
+    "origem": "RT20 12 - Kallyagrai do ácido.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "handouts",
+    "nome": "kallyagrai-do-acido-2",
+    "arquivo": "assets/aventura-12/handouts/kallyagrai-do-acido-2.webp",
+    "origem": "RT20 12 - Kallyagrai do ácido 2.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "handouts",
+    "nome": "opala",
+    "arquivo": "assets/aventura-12/handouts/opala.webp",
+    "origem": "RT20 12 - Opala.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "handouts",
+    "nome": "violeta",
+    "arquivo": "assets/aventura-12/handouts/violeta.webp",
+    "origem": "RT20 12 - Violeta.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "mapas",
+    "nome": "casa",
+    "arquivo": "assets/aventura-12/mapas/casa.webp",
+    "origem": "Casa.jpg"
+  },
+  {
+    "aventura": 12,
+    "tipo": "mapas",
+    "nome": "pantano",
+    "arquivo": "assets/aventura-12/mapas/pantano.webp",
+    "origem": "Pantano.jpg"
+  },
+  {
+    "aventura": 12,
+    "tipo": "mapas",
+    "nome": "plantacao",
+    "arquivo": "assets/aventura-12/mapas/plantacao.webp",
+    "origem": "plantacao.jpg"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "acucena",
+    "arquivo": "assets/aventura-12/tokens/acucena.webp",
+    "origem": "RT20 12 - Açucena.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "acucena-ameaca",
+    "arquivo": "assets/aventura-12/tokens/acucena-ameaca.webp",
+    "origem": "RT20 12 - Açucena (ameaça).png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "cavaleiro-de-kally",
+    "arquivo": "assets/aventura-12/tokens/cavaleiro-de-kally.webp",
+    "origem": "RT20 12 - Cavaleiro de Kally.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "cleriga-de-kally",
+    "arquivo": "assets/aventura-12/tokens/cleriga-de-kally.webp",
+    "origem": "RT20 12 - Clériga de Kally.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-acido-superior",
+    "arquivo": "assets/aventura-12/tokens/kallyagrai-do-acido-superior.webp",
+    "origem": "RT20 12 - Kallyagrai do ácido superior.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-fogo-superior",
+    "arquivo": "assets/aventura-12/tokens/kallyagrai-do-fogo-superior.webp",
+    "origem": "RT20 12 - Kallyagrai do Fogo Superior.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "kallyagrai-do-veneno-superior",
+    "arquivo": "assets/aventura-12/tokens/kallyagrai-do-veneno-superior.webp",
+    "origem": "RT20 12 - Kallyagrai do veneno superior.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "khirollandra",
+    "arquivo": "assets/aventura-12/tokens/khirollandra.webp",
+    "origem": "RT20 12 - Khirollandra.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "mari-labareda",
+    "arquivo": "assets/aventura-12/tokens/mari-labareda.webp",
+    "origem": "RT20 12 - Mari Labareda.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "opala",
+    "arquivo": "assets/aventura-12/tokens/opala.webp",
+    "origem": "RT20 12 - Opala.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "stridnix",
+    "arquivo": "assets/aventura-12/tokens/stridnix.webp",
+    "origem": "RT20 12 - Stridnix.png"
+  },
+  {
+    "aventura": 12,
+    "tipo": "tokens",
+    "nome": "violeta",
+    "arquivo": "assets/aventura-12/tokens/violeta.webp",
+    "origem": "RT20 12 - Violeta.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "handouts",
+    "nome": "hassaram",
+    "arquivo": "assets/aventura-14/handouts/hassaram.webp",
+    "origem": "RT20 14 - Hassaram.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "handouts",
+    "nome": "kazirim",
+    "arquivo": "assets/aventura-14/handouts/kazirim.webp",
+    "origem": "RT20 14 - Kazirim.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "handouts",
+    "nome": "khaltass",
+    "arquivo": "assets/aventura-14/handouts/khaltass.webp",
+    "origem": "RT20 14 - Khaltass.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "handouts",
+    "nome": "sir-daran",
+    "arquivo": "assets/aventura-14/handouts/sir-daran.webp",
+    "origem": "RT20 14 - Sir Daran.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "handouts",
+    "nome": "teluris",
+    "arquivo": "assets/aventura-14/handouts/teluris.webp",
+    "origem": "RT20 14 - Teluris.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "mapas",
+    "nome": "atelie",
+    "arquivo": "assets/aventura-14/mapas/atelie.webp",
+    "origem": "Atelie.jpg"
+  },
+  {
+    "aventura": 14,
+    "tipo": "mapas",
+    "nome": "escritorio",
+    "arquivo": "assets/aventura-14/mapas/escritorio.webp",
+    "origem": "Escritorio.jpg"
+  },
+  {
+    "aventura": 14,
+    "tipo": "mapas",
+    "nome": "museu",
+    "arquivo": "assets/aventura-14/mapas/museu.webp",
+    "origem": "Museu.jpg"
+  },
+  {
+    "aventura": 14,
+    "tipo": "tokens",
+    "nome": "capanga-de-elite",
+    "arquivo": "assets/aventura-14/tokens/capanga-de-elite.webp",
+    "origem": "RT20 14 - Capanga de Elite.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "tokens",
+    "nome": "hassaram",
+    "arquivo": "assets/aventura-14/tokens/hassaram.webp",
+    "origem": "RT20 14 - Hassaram.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "tokens",
+    "nome": "kazirim",
+    "arquivo": "assets/aventura-14/tokens/kazirim.webp",
+    "origem": "RT20 14 - Kazirim.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "tokens",
+    "nome": "khaltass",
+    "arquivo": "assets/aventura-14/tokens/khaltass.webp",
+    "origem": "RT20 14 - Khaltass.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "tokens",
+    "nome": "sir-daran",
+    "arquivo": "assets/aventura-14/tokens/sir-daran.webp",
+    "origem": "RT20 14 - Sir Daran.png"
+  },
+  {
+    "aventura": 14,
+    "tipo": "tokens",
+    "nome": "teluris",
+    "arquivo": "assets/aventura-14/tokens/teluris.webp",
+    "origem": "RT20 14 - Teluris.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "handouts",
+    "nome": "carta-1",
+    "arquivo": "assets/aventura-15/handouts/carta-1.webp",
+    "origem": "Carta 1.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "handouts",
+    "nome": "carta-2",
+    "arquivo": "assets/aventura-15/handouts/carta-2.webp",
+    "origem": "Carta 2.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "handouts",
+    "nome": "carta-3",
+    "arquivo": "assets/aventura-15/handouts/carta-3.webp",
+    "origem": "Carta 3.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "handouts",
+    "nome": "carta-4",
+    "arquivo": "assets/aventura-15/handouts/carta-4.webp",
+    "origem": "Carta 4.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "handouts",
+    "nome": "carta-5",
+    "arquivo": "assets/aventura-15/handouts/carta-5.webp",
+    "origem": "Carta 5.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "handouts",
+    "nome": "carta-6",
+    "arquivo": "assets/aventura-15/handouts/carta-6.webp",
+    "origem": "Carta 6.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "mapas",
+    "nome": "laboratorio",
+    "arquivo": "assets/aventura-15/mapas/laboratorio.webp",
+    "origem": "Laboratório.jpg"
+  },
+  {
+    "aventura": 15,
+    "tipo": "mapas",
+    "nome": "subsolo",
+    "arquivo": "assets/aventura-15/mapas/subsolo.webp",
+    "origem": "Subsolo.jpg"
+  },
+  {
+    "aventura": 15,
+    "tipo": "mapas",
+    "nome": "terreo",
+    "arquivo": "assets/aventura-15/mapas/terreo.webp",
+    "origem": "Térreo.jpg"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "acucena",
+    "arquivo": "assets/aventura-15/tokens/acucena.webp",
+    "origem": "RT20 15 - Açucena.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "cleriga-de-kally",
+    "arquivo": "assets/aventura-15/tokens/cleriga-de-kally.webp",
+    "origem": "RT20 15 - Clériga de Kally.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "dragao-bicefalo",
+    "arquivo": "assets/aventura-15/tokens/dragao-bicefalo.webp",
+    "origem": "RT20 15 - Dragão Bicéfalo.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "golem-de-kallyagrai",
+    "arquivo": "assets/aventura-15/tokens/golem-de-kallyagrai.webp",
+    "origem": "RT20 15 - Golem de Kallyagrai.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "kallyagrai-da-eletricidade",
+    "arquivo": "assets/aventura-15/tokens/kallyagrai-da-eletricidade.webp",
+    "origem": "RT20 15 - Kallyagrai da Eletricidade.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "mari-labareda",
+    "arquivo": "assets/aventura-15/tokens/mari-labareda.webp",
+    "origem": "RT20 15 - Mari Labareda.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "mojo-sarindi",
+    "arquivo": "assets/aventura-15/tokens/mojo-sarindi.webp",
+    "origem": "RT20 15 - Mojo_sarindi.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "necrodraco-galvanizado",
+    "arquivo": "assets/aventura-15/tokens/necrodraco-galvanizado.webp",
+    "origem": "RT20 15 - Necrodraco Galvanizado.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "sir-daran",
+    "arquivo": "assets/aventura-15/tokens/sir-daran.webp",
+    "origem": "RT20 15 - Sir Daran.png"
+  },
+  {
+    "aventura": 15,
+    "tipo": "tokens",
+    "nome": "ullgrivizztan",
+    "arquivo": "assets/aventura-15/tokens/ullgrivizztan.webp",
+    "origem": "RT20 15 - Ullgrivizztan.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "handouts",
+    "nome": "dragao-veneravel-do-gelo",
+    "arquivo": "assets/aventura-17/handouts/dragao-veneravel-do-gelo.webp",
+    "origem": "RT20 17 - Dragão Venerável do Gelo.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "handouts",
+    "nome": "gigante-de-gelo",
+    "arquivo": "assets/aventura-17/handouts/gigante-de-gelo.webp",
+    "origem": "RT20 17 - Gigante de Gelo.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "handouts",
+    "nome": "lyuba",
+    "arquivo": "assets/aventura-17/handouts/lyuba.webp",
+    "origem": "RT20 17 - Lyuba.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "handouts",
+    "nome": "vitruvio",
+    "arquivo": "assets/aventura-17/handouts/vitruvio.webp",
+    "origem": "RT20 17 - Vitrúvio.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "mapas",
+    "nome": "clareira",
+    "arquivo": "assets/aventura-17/mapas/clareira.webp",
+    "origem": "Clareira.jpg"
+  },
+  {
+    "aventura": 17,
+    "tipo": "mapas",
+    "nome": "entrada-acampamento",
+    "arquivo": "assets/aventura-17/mapas/entrada-acampamento.webp",
+    "origem": "Entrada acampamento.jpg"
+  },
+  {
+    "aventura": 17,
+    "tipo": "mapas",
+    "nome": "trilha",
+    "arquivo": "assets/aventura-17/mapas/trilha.webp",
+    "origem": "Trilha.jpg"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "alto-clerigo-de-kallyadranoch",
+    "arquivo": "assets/aventura-17/tokens/alto-clerigo-de-kallyadranoch.webp",
+    "origem": "RT20 17 - Alto Clérigo de Kallyadranoch.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "doce",
+    "arquivo": "assets/aventura-17/tokens/doce.webp",
+    "origem": "RT20 17 - Doce.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "dracomante-superior",
+    "arquivo": "assets/aventura-17/tokens/dracomante-superior.webp",
+    "origem": "RT20 17 - Dracomante Superior.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "dragao-veneravel-do-gelo",
+    "arquivo": "assets/aventura-17/tokens/dragao-veneravel-do-gelo.webp",
+    "origem": "RT20 17 - Dragão Venerável do Gelo.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "edauros",
+    "arquivo": "assets/aventura-17/tokens/edauros.webp",
+    "origem": "RT20 17 - Edauros.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "hip",
+    "arquivo": "assets/aventura-17/tokens/hip.webp",
+    "origem": "RT20 17 - Hip.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "lyuba",
+    "arquivo": "assets/aventura-17/tokens/lyuba.webp",
+    "origem": "RT20 17 - Lyuba.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "manada-de-minotauros",
+    "arquivo": "assets/aventura-17/tokens/manada-de-minotauros.webp",
+    "origem": "RT20 17 - Manada de Minotauros.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "nicanor",
+    "arquivo": "assets/aventura-17/tokens/nicanor.webp",
+    "origem": "RT20 17 - Nicanor.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "nita",
+    "arquivo": "assets/aventura-17/tokens/nita.webp",
+    "origem": "RT20 17 - Nita.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "orendir",
+    "arquivo": "assets/aventura-17/tokens/orendir.webp",
+    "origem": "RT20 17 - Orendir.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "pelotao-de-gigantes-do-gelo",
+    "arquivo": "assets/aventura-17/tokens/pelotao-de-gigantes-do-gelo.webp",
+    "origem": "RT20 17 - Pelotão de Gigantes do Gelo.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "safira",
+    "arquivo": "assets/aventura-17/tokens/safira.webp",
+    "origem": "RT20 17 - Safira.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "tannara",
+    "arquivo": "assets/aventura-17/tokens/tannara.webp",
+    "origem": "RT20 17 - Tannara.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "thalassa",
+    "arquivo": "assets/aventura-17/tokens/thalassa.webp",
+    "origem": "RT20 17 - Thalassa.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "verme-do-gelo-larva",
+    "arquivo": "assets/aventura-17/tokens/verme-do-gelo-larva.webp",
+    "origem": "RT20 17 - Verme do Gelo Larva.png"
+  },
+  {
+    "aventura": 17,
+    "tipo": "tokens",
+    "nome": "vitruvio",
+    "arquivo": "assets/aventura-17/tokens/vitruvio.webp",
+    "origem": "RT20 17 - Vitrúvio.png"
+  },
+  {
+    "aventura": 20,
+    "tipo": "handouts",
+    "nome": "beluhga-no-prisma",
+    "arquivo": "assets/aventura-20/handouts/beluhga-no-prisma.webp",
+    "origem": "RT20 20 - Beluhga no Prisma.png"
+  },
+  {
+    "aventura": 20,
+    "tipo": "handouts",
+    "nome": "beluhga-voz-de-kallyadranoch",
+    "arquivo": "assets/aventura-20/handouts/beluhga-voz-de-kallyadranoch.webp",
+    "origem": "RT20 20 - Beluhga Voz de Kallyadranoch.png"
+  },
+  {
+    "aventura": 20,
+    "tipo": "handouts",
+    "nome": "heron-escudeiro-de-aegoron",
+    "arquivo": "assets/aventura-20/handouts/heron-escudeiro-de-aegoron.webp",
+    "origem": "RT20 20 - Heron, escudeiro de Aegoron.png"
+  },
+  {
+    "aventura": 20,
+    "tipo": "mapas",
+    "nome": "encostas-uivantes-1",
+    "arquivo": "assets/aventura-20/mapas/encostas-uivantes-1.webp",
+    "origem": "Encostas Uivantes 1_Rolll20.png"
+  },
+  {
+    "aventura": 20,
+    "tipo": "mapas",
+    "nome": "encostas-uivantes-2",
+    "arquivo": "assets/aventura-20/mapas/encostas-uivantes-2.webp",
+    "origem": "Encostas Uivantes 2.jpg"
+  },
+  {
+    "aventura": 20,
+    "tipo": "mapas",
+    "nome": "saguao",
+    "arquivo": "assets/aventura-20/mapas/saguao.webp",
+    "origem": "Saguão.jpg"
+  }
+]

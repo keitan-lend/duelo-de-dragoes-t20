@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "<p><strong>Pré-requisitos:</strong> Carga de Cavalaria, um parceiro montaria.</p>",
+      "value": "<p>A primeira técnica de um cavaleiro cerúleo. Um oponente no chão é uma presa fácil para um ginete em plena velocidade.</p><hr /><p>Quando faz uma investida montada usando uma montaria voadora, você pode gastar 1 PM. Caso faça isso, seu movimento de subida não custa o dobro, você não precisa se mover em linha reta e não sofre a penalidade na Defesa pela investida. Além disso, recebe +1d8 na rolagem de dano com seu primeiro ataque nessa ação. Para cada dois outros poderes de cavaleiro cerúleo que você possuir, esse dado adicional de dano aumenta em um passo. <em>Pré-requisitos:</em> Carga de Cavalaria, um parceiro montaria.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #6 (pág. 17)",
@@ -44,15 +44,86 @@
     "tipo": "distincao",
     "subtipo": "Cavaleiros Cerúleos"
   },
-  "effects": [],
+  "effects": [
+    {
+      "origin": "Item.Y1FpvIj6VLg8ykCc",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {}
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "disabled": true,
+      "_id": "aEhWzjRci8hIoTWi",
+      "transfer": true,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Investida Cerúlea",
+      "img": "icons/svg/wing.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8",
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "description": "",
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!Y1FpvIj6VLg8ykCc.aEhWzjRci8hIoTWi"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.350",
+    "coreVersion": "14.370",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": null,
     "modifiedTime": null,
     "lastModifiedBy": null

@@ -1,6 +1,6 @@
 # Como o Tormenta20 guarda cada coisa no Foundry
 
-Levantado lendo os compêndios do módulo Suplementos de Arton (feito para o Foundry v13 e o sistema 1.5.012). Antes de criar em massa, confirme no seu Foundry V14 com o Tormenta20 1.67, porque o sistema pode ter mudado.
+Levantado lendo os compêndios do Suplementos de Arton e depois o código-fonte e os compêndios do sistema Tormenta20 1.6.7 (que só roda no Foundry v14). Os efeitos estão em `EFEITOS.md`.
 
 Tudo o que é de jogador é **Item**. Os tipos de item vistos: `race`, `classe`, `poder`, `magia`, `arma`, `equipamento`, `consumivel`, `tesouro`.
 

@@ -3,7 +3,7 @@
 Converte tokens, handouts e mapas das revistas para WebP, com nomes padronizados.
 
 Uso:
-    python scripts/convert-images.py "<pasta com as pastas 'Revista Tormenta20 #N'>" [--out assets] [--dry-run]
+    python scripts/convert-images.py "<pasta com as pastas 'Revista Tormenta20 #N'>" [--out assets] [--unzip] [--dry-run]
 
 Saída:
     assets/aventura-NN/tokens/<nome>.webp
@@ -19,11 +19,11 @@ Regras:
   - Revista sem pastas Tokens/Handouts/Mapas (caso da #20): arquivos "RT20 20 - Nome" viram
     handouts e os demais viram mapas.
   - Wallpapers são ignorados.
-  - Zips dentro das revistas (ex.: "Extras.zip") precisam ser descompactados antes.
+  - Zips dentro das revistas (ex.: "Extras.zip"): use --unzip para descompactá-los automaticamente.
   - --dry-run mostra o que seria gerado, sem converter nada.
   - Requer: pip install pillow
 """
-import argparse, json, re, shutil, sys, unicodedata
+import argparse, json, re, shutil, sys, unicodedata, zipfile
 from pathlib import Path
 from PIL import Image
 
@@ -88,9 +88,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("root", help="pasta que contém 'Revista Tormenta20 #N'")
     ap.add_argument("--out", default="assets")
+    ap.add_argument("--only", type=int, nargs="+", help="converter só estas aventuras (ex.: --only 11 12)")
     ap.add_argument("--dry-run", action="store_true", help="só mostra o que seria gerado")
+    ap.add_argument("--unzip", action="store_true",
+                    help="descompacta os .zip que estão dentro das revistas (para a pasta _x_<nome> ao lado do zip)")
     args = ap.parse_args()
     root, out = Path(args.root), Path(args.out)
+
+    if args.unzip:
+        for z in sorted(root.rglob("*.zip")):
+            dest = z.parent / ("_x_" + z.stem)
+            if not dest.exists():
+                print(f"Descompactando {z.name} ...", flush=True)
+                with zipfile.ZipFile(z) as zf:
+                    zf.extractall(dest)
 
     # chave = (aventura, tipo, nome) -> (rank, from_webp_converted, caminho)
     best = {}
@@ -99,6 +110,8 @@ def main():
         if not issue_dir.is_dir() or not m:
             continue
         n = int(m.group(1))
+        if args.only and n not in args.only:
+            continue
         files = [f for f in issue_dir.rglob("*") if f.is_file() and f.suffix.lower() in EXTS]
         has_kind_dirs = any(kind_of(f.relative_to(issue_dir)) for f in files)
         for f in files:

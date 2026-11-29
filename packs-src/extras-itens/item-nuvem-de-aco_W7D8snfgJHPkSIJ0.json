@@ -5,7 +5,7 @@
   "img": "icons/svg/wing.svg",
   "system": {
     "description": {
-      "value": "<p><strong>Pré-requisitos:</strong> Investida Cerúlea.</p>",
+      "value": "<p>Um cavaleiro cerúleo é tão resistente quanto ágil. Seu golpe é rápido como um raio e seus passos são tão densos como as nuvens que se movem no céu à espera de uma tempestade.</p><hr /><p>Enquanto estiver sobre uma montaria voadora, sempre que sofrer dano, você pode gastar 2 PM para fazer uma pirueta defensiva. Você faz um teste de Acrobacia, com uma penalidade –5 para cada outra vez que tiver usado este poder nesta rodada, e reduz o dano sofrido em um valor igual ao resultado deste teste. Além disso, se a regra de parceiros vulneráveis se aplicar a sua montaria (Tormenta20, p. 262), o dado rolado para determinar se ela é ferida ou morta aumenta em um passo. <em>Pré-requisitos:</em> Investida Cerúlea.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #6 (pág. 17)",
