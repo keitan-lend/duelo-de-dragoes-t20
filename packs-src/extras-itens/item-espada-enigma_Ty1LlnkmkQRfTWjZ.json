@@ -6,7 +6,7 @@
   "img": "icons/svg/sword.svg",
   "system": {
     "description": {
-      "value": "",
+      "value": "<p>Essa espada segmentada é capaz de assumir várias formas dependendo de como é empunhada. A arma é um verdadeiro quebra-cabeças marcial e exige uma mente tão afiada quanto a lâmina.</p><p>A espada enigma é uma arma híbrida, mas mudar de uma forma para a outra é mais complexo: uma ação padrão em vez de uma ação de movimento. A mudança pode ser feita como uma ação de movimento com sucesso em um teste de Conhecimento (CD 20). Se tiver Saque Rápido, você pode mudar as formas com uma ação de movimento ou uma ação livre com o teste de Conhecimento. Todas as formas são ágeis e desbalanceadas.</p><p><strong>Serpente.</strong> A forma básica da espada enigma é uma arma ágil e alongada.</p><p><strong>Escudo.</strong> A lâmina se enrola em formato de círculo, funcionando como um escudo leve. Você perde o bônus na Defesa do escudo por uma rodada se atacar com a espada enigma. Mesmo nesta forma, a arma não pode receber melhorias e encantos específicos para escudos.</p><p><strong>Lua.</strong> A lâmina fica na forma de uma letra C. Nesta forma, pode ser arremessada em alcance curto. Se fizer um acerto crítico, ela ricocheteia e volta para a sua mão.</p><p><strong>Pilar.</strong> Todos os segmentos ficam travados na forma de uma haste pontiaguda; é uma arma adaptável e alongada.</p><p>Arma Exótica • Uma Mão • T$ 750 • Dano 1d6 • Crítico 19 • Corte • 1 Espaço</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #6 (pág. 23)",

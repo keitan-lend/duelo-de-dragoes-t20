@@ -5,7 +5,7 @@
   "img": "icons/consumables/drinks/alcohol-spirits-bottle-green.webp",
   "system": {
     "description": {
-      "value": "<p>Veneno (conferir o preço na revista).</p>",
+      "value": "<p>Veneno mortal extraído das serpes de fogo criadas por Sckhar. Contato, perde 1d12 pontos de vida e fica em chamas durante 3 rodadas (perde 1d12 pontos de vida).</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #14 (pág. 21)",

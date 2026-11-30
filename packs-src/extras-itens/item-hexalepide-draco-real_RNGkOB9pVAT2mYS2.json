@@ -5,7 +5,7 @@
   "img": "icons/svg/item-bag.svg",
   "system": {
     "description": {
-      "value": "<p>Artefato (1 espaço), empunhado como item esotérico.</p>",
+      "value": "<p>O Hexalépide Draco-Real é uma estatueta que pode ser empunhada como um item esotérico.</p><p>Ela fornece resistência a dragões +6 e +6 na Defesa e na CD de magias arcanas. O portador também se torna imune a efeitos de atordoamento, cansaço, metamorfose e paralisia. Se for um dragão, sua resistência a magia e redução de dano são dobradas.</p><p>Artefato, 1 espaço.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #20 (pág. 18)",

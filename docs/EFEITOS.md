@@ -23,10 +23,13 @@ Chaves de `changes` mais usadas:
 | Sentidos Élficos (Naidora) | +2 em Misticismo e Percepção (passivo). A visão na penumbra não tem campo. |
 | Asas Emplumadas (Naidora) | Efeito de uso, 1 PM: voo 12 m, +2 Defesa e +2 Reflexos. |
 | Investida Cerúlea | Efeito de uso, 1 PM, ataque: +1d8 de dano. O aumento por outros poderes de cavaleiro cerúleo não é automático. |
+| Coração de Dragão | +2 PV e +2 PM, sempre ativo (`system.attributes.pv.bonus.total` e `pm.bonus.total`). O limite de parceiros não tem campo. |
 
 ## O que não tem automação (e por quê)
 - Alma das Nuvens: bônus só contra encantamento, o sistema não tem campo para isso.
 - Voar é Viver (marca): as asas são da montaria, não de quem monta.
+- Pentalépide de Kryzzaorin e Hexalépide Draco-Real: dão +2/+6 na Defesa e na CD de magias arcanas e resistência a dragões; só a Defesa tem campo, então ficaram sem efeito para não automatizar pela metade.
+- Coroa das Serpes, Katar, Método Zaratt, Lança do Guerreiro Dragão e Cetro do Poder Usurpado: bônus condicionais ou concessão de poderes; sem efeito por enquanto.
 - Acrobacia Aérea, Criar o Firmamento, Nuvem de Aço e Proteger Sempre: dependem de condições (montaria voadora, adjacência, testes) que o sistema não calcula sozinho.
 
 ## Melhorias e encantos de arma

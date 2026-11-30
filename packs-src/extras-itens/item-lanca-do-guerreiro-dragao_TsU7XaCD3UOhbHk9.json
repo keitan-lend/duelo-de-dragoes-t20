@@ -6,7 +6,7 @@
   "img": "icons/svg/sword.svg",
   "system": {
     "description": {
-      "value": "<p>Arma mágica específica para dracomantes. Base: lança (conferir dano, crítico e proficiência).</p>",
+      "value": "<p>A lança do guerreiro dragão é uma arma concedida por Kallyadranoch como recompensa para dracomantes de inclinação marcial. Se estiver empunhando esta lança formidável quando lança uma magia, ela recebe +2 nas rolagens de dano e sua CD aumenta em +2.</p><p>Arma mágica específica, preço T$ 24.000.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #7 (pág. 25)",

@@ -1,6 +1,6 @@
 # Duelo de Dragões (Revista Tormenta20) para Foundry VTT
 
-![Foundry v13 | v14](https://img.shields.io/badge/foundry-v13%20%7C%20v14-green)
+![Foundry v14](https://img.shields.io/badge/foundry-v14-green)
 
 Módulo para o sistema [Tormenta20](https://gitlab.com/vizael/Tormenta20/) no [Foundry Virtual Tabletop](https://foundryvtt.com/) com o material de apoio da campanha **Duelo de Dragões**, publicada na Revista Tormenta20: atores (NPCs e criaturas), tokens, cenas (mapas) e handouts, organizados por aventura.
 
@@ -19,8 +19,8 @@ Instalação manual: baixe o `module.zip` da [última release](https://github.co
 
 ## Compatibilidade
 
-- Foundry VTT: v13 (mínimo) e v14 (verificado).
-- Sistema: Tormenta20 1.67.
+- Foundry VTT: v14.
+- Sistema: Tormenta20 1.6.7 (que também só roda no Foundry v14).
 
 ## O que tem aqui
 

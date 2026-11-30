@@ -6,7 +6,7 @@
   "flags": {},
   "system": {
     "description": {
-      "value": "<p><strong>Pré-requisitos:</strong> proficiente com katar, Briga ou Estilo Desarmado, Esquiva, Foco em Arma (ataque desarmado ou katar).</p>",
+      "value": "<p>Você pode usar habilidades exclusivas para ataques desarmados (como Golpe Relâmpago) com um katar. Além disso, se tiver um bônus em ataque ou dano para ataque desarmado ou katar (como Foco em Arma), pode aplicá-lo a ambos. Isso não permite acumular bônus vindos do mesmo poder. Finalmente, se acertar o mesmo alvo com um ataque com katar e um ataque desarmado no mesmo turno, você pode gastar 2 PM para fazer um ataque adicional com katar. Some o dano fixo (dano normal, exceto os dados de dano) do seu ataque desarmado ao dano desse ataque.</p><p><em>Pré-requisitos:</em> proficiente com katar, Briga ou Estilo Desarmado, Esquiva, Foco em Arma (ataque desarmado ou katar).</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #16 (pág. 13)",
