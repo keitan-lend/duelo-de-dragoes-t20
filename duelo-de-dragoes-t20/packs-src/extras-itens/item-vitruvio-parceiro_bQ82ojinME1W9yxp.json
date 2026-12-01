@@ -1,0 +1,66 @@
+{
+  "name": "Vitrúvio (Parceiro)",
+  "type": "poder",
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Vitrúvio é um parceiro ajudante que fornece os benefícios a seguir.</p><p><strong>Veterano:</strong> você recebe +4 em Diplomacia e Ofício (vidreiro). Além disso, recebe +5 em Enganação para fintar e, quando faz um acerto crítico em um ataque corpo a corpo, o alvo fica sangrando.</p>",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #17 (pág. 26)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "folder": "96ipbNClShVP4wY4",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1400000,
+  "_id": "bQ82ojinME1W9yxp",
+  "_key": "!items!bQ82ojinME1W9yxp"
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Saragi (Parceiro)",
+  "type": "poder",
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Saragi é um parceiro assassino mestre que fornece os benefícios adicionais a seguir. Você pode lançar Imagem Espelhada e Invisibilidade (atributo-chave Inteligência). Caso já conheça uma dessas magias, seu custo diminui em –1 PM.</p>",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #19 (pág. 23)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "folder": "96ipbNClShVP4wY4",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1700000,
+  "_id": "qm8Ny3BMHjdgeiIJ",
+  "_key": "!items!qm8Ny3BMHjdgeiIJ"
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Método Zaratt",
+  "type": "poder",
+  "img": "icons/svg/upgrade.svg",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Você pode usar habilidades exclusivas para ataques desarmados (como Golpe Relâmpago) com um katar. Além disso, se tiver um bônus em ataque ou dano para ataque desarmado ou katar (como Foco em Arma), pode aplicá-lo a ambos. Isso não permite acumular bônus vindos do mesmo poder. Finalmente, se acertar o mesmo alvo com um ataque com katar e um ataque desarmado no mesmo turno, você pode gastar 2 PM para fazer um ataque adicional com katar. Some o dano fixo (dano normal, exceto os dados de dano) do seu ataque desarmado ao dano desse ataque.</p><p><em>Pré-requisitos:</em> proficiente com katar, Briga ou Estilo Desarmado, Esquiva, Foco em Arma (ataque desarmado ou katar).</p>",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #16 (pág. 13)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 2,
+      "qtd": "",
+      "condicao": "acertar o mesmo alvo com katar e ataque desarmado no mesmo turno",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Combate",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "folder": "5URYX45jqRO25g3u",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 100000,
+  "_id": "V6mQnBMIdiX8WEcU",
+  "_key": "!items!V6mQnBMIdiX8WEcU"
+}

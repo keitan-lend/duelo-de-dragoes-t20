@@ -1,0 +1,88 @@
+{
+  "id": "duelo-de-dragoes-t20",
+  "title": "Duelo de Dragões (Revista Tormenta20)",
+  "description": "Atores, tokens, cenas e handouts da campanha Duelo de Dragões, publicada na Revista Tormenta20, para o sistema Tormenta20 no Foundry VTT. Não contém o texto das aventuras: é necessário ter as revistas.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "keitan-lend",
+      "url": "https://github.com/keitan-lend"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system",
+        "compatibility": {
+          "verified": "1.6.7"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "duelo-de-dragoes",
+      "label": "Duelo de Dragões",
+      "type": "Adventure",
+      "path": "packs/duelo-de-dragoes",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "extras-itens",
+      "label": "Extras: Raças, Distinções, Poderes, Itens, Magias e Parceiros",
+      "type": "Item",
+      "path": "packs/extras-itens",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "extras-efeitos",
+      "label": "Extras: Melhorias e Materiais",
+      "type": "ActiveEffect",
+      "path": "packs/extras-efeitos",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Duelo de Dragões",
+      "sorting": "m",
+      "color": "#6b0606",
+      "packs": [
+        "duelo-de-dragoes"
+      ],
+      "folders": [
+        {
+          "name": "Extras",
+          "sorting": "m",
+          "color": "#6b0606",
+          "packs": [
+            "extras-itens",
+            "extras-efeitos"
+          ]
+        }
+      ]
+    }
+  ],
+  "url": "https://github.com/keitan-lend/duelo-de-dragoes-t20",
+  "manifest": "https://github.com/keitan-lend/duelo-de-dragoes-t20/releases/latest/download/module.json",
+  "download": "https://github.com/keitan-lend/duelo-de-dragoes-t20/releases/download/v0.1.0/module.zip",
+  "bugs": "https://github.com/keitan-lend/duelo-de-dragoes-t20/issues",
+  "languages": []
+}

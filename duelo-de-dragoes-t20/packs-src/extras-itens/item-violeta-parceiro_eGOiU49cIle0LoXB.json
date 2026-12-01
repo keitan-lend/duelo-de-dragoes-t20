@@ -1,0 +1,66 @@
+{
+  "name": "Violeta (Parceiro)",
+  "type": "poder",
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Violeta atua como uma parceira veterana que fornece +4 em Iniciativa, Percepção e Sobrevivência. Além disso, o custo para lançar suas magias divinas de 1º e 2º círculo diminui –1 PM (cumulativo com outras reduções). Por fim, se Violeta estiver montada em Opala, você recebe +2 na Defesa e em testes para derrubar e desarmar.</p>",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #12 (pág. 20)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "folder": "96ipbNClShVP4wY4",
+  "ownership": {
+    "default": 0
+  },
+  "sort": 700000,
+  "_id": "eGOiU49cIle0LoXB",
+  "_key": "!items!eGOiU49cIle0LoXB"
+}

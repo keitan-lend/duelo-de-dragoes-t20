@@ -1,0 +1,23 @@
+{
+  "_key": "!folders!DUSJHOvLQxyrzSa2",
+  "type": "ActiveEffect",
+  "folder": null,
+  "name": "Materiais Especiais",
+  "color": "#6b0606",
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_id": "DUSJHOvLQxyrzSa2",
+  "sort": 100000
+}

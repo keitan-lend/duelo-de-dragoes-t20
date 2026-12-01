@@ -1,0 +1,80 @@
+{
+  "folder": "K5kbAAegiuE8LCAn",
+  "name": "Pentalépide de Kryzzaorin",
+  "type": "equipamento",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": {
+      "value": "<p>O Pentalépide de Kryzzaorin é uma estatueta que pode ser empunhada como um item esotérico. Ela fornece resistência a dragões +2 e +2 na Defesa e na CD de magias arcanas.</p><p>Se o portador for um humanoide e derramar sangue de dragão sobre o item, os bônus concedidos pelo Pentalépide são aumentados para +5 por um dia e seu limite de PM para magias arcanas aumenta em +5 pelo mesmo tempo. Por outro lado, se o portador for um dragão e derramar seu próprio sangue sobre a estatueta, além dos benefícios normais do item, ele recebe também as habilidades de um dragão de uma categoria de idade acima da sua.</p><p>Artefato, 1 espaço.</p>",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #7 (pág. 18) e #8 (pág. 21)",
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "tipo": "esoterico",
+    "armadura": {
+      "value": 0,
+      "penalidade": 0,
+      "maxAtr": 0
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolls": [],
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "",
+      "qtd": "",
+      "special": ""
+    },
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {},
+    "enableAutoUpgrades": false
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_id": "FV2CRtF8fRWq1NkR",
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!FV2CRtF8fRWq1NkR"
+}

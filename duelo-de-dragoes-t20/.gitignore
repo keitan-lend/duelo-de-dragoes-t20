@@ -1,0 +1,9 @@
+node_modules/
+# compêndio compilado (gerado no release pelo GitHub Actions ou com `npm run pack`)
+packs/
+# material original das revistas: NUNCA subir (texto da aventura é da Jambô)
+originais/
+*.pdf
+*.rar
+*.zip
+*.7z
