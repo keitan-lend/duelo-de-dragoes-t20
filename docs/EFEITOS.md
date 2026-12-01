@@ -32,8 +32,10 @@ Chaves de `changes` mais usadas:
 - Coroa das Serpes, Katar, Método Zaratt, Lança do Guerreiro Dragão e Cetro do Poder Usurpado: bônus condicionais ou concessão de poderes; sem efeito por enquanto.
 - Acrobacia Aérea, Criar o Firmamento, Nuvem de Aço e Proteger Sempre: dependem de condições (montaria voadora, adjacência, testes) que o sistema não calcula sozinho.
 
-## Melhorias e encantos de arma
-O sistema tem um compêndio de melhorias e encantos feito com efeitos do tipo `upgrade`. As melhorias **Guarda** e **Tesoura** (revista 11, p. 27) podem ser criadas assim. Ainda não foram.
+## Melhorias e materiais
+O sistema guarda melhorias, encantos e materiais especiais como efeitos soltos (compêndio do tipo ActiveEffect), com `upgrade.type` = `improvement`, `enchantment` ou `material` e `itemType` = tipos de item aceitos. Este módulo tem um compêndio assim ("Extras: Melhorias e Materiais"):
+- **Guarda** (#11): +1 Defesa automático. **Tesoura** (#11): só descrição.
+- **Quitina Razza** (#19): três documentos (arma, armadura e escudo, esotérico), só descrição, porque os bônus variam com a quantidade de peças.
 
 ## Parceiros
-No sistema oficial, parceiros são itens genéricos por tipo (Ajudante, Combatente, Fortão... e "Montaria: Cavalo"), com efeitos separados para iniciante, veterano e mestre. Parceiros nomeados só valem a pena quando a revista dá um benefício próprio (Dame Lia, Mari Labareda, Mojo'sarindi, Hanalendariana...).
+Os parceiros nomeados deste módulo têm só descrição, sem efeitos. No sistema oficial, parceiros são itens genéricos por tipo (Ajudante, Combatente, Fortão... e "Montaria: Cavalo"), com efeitos separados para iniciante, veterano e mestre. Parceiros nomeados só valem a pena quando a revista dá um benefício próprio (Dame Lia, Mari Labareda, Mojo'sarindi, Hanalendariana...).

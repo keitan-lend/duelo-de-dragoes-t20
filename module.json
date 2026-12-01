@@ -27,7 +27,7 @@
   "packs": [
     {
       "name": "duelo-de-dragoes",
-      "label": "Duelo de Dragões",
+      "label": "Duelo de Dragões - Aventuras",
       "type": "Adventure",
       "path": "packs/duelo-de-dragoes",
       "system": "tormenta20",
@@ -41,6 +41,17 @@
       "label": "Extras: Raças, Distinções, Poderes, Itens, Magias e Parceiros",
       "type": "Item",
       "path": "packs/extras-itens",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "extras-efeitos",
+      "label": "Extras: Melhorias e Materiais",
+      "type": "ActiveEffect",
+      "path": "packs/extras-efeitos",
       "system": "tormenta20",
       "ownership": {
         "PLAYER": "OBSERVER",
@@ -62,7 +73,8 @@
           "sorting": "m",
           "color": "#6b0606",
           "packs": [
-            "extras-itens"
+            "extras-itens",
+            "extras-efeitos"
           ]
         }
       ]

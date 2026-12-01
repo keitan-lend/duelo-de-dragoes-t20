@@ -15,15 +15,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Instalar dependências
-        run: npm install
-
-      - name: Compilar compêndio (packs-src -> packs)
-        run: npm run pack
+      - name: Compilar compêndios (packs-src -> packs)
+        run: python3 scripts/build-packs.py
 
       - name: Atualizar module.json (versão e URLs a partir da tag)
         run: |

@@ -6,7 +6,7 @@
   "flags": {},
   "system": {
     "description": {
-      "value": "<p>Montaria (Grande), com benefícios para nível iniciante e veterano.</p>",
+      "value": "<p>A serpe de fogo é um parceiro montaria (Grande) que fornece os benefícios a seguir.</p><p><strong>Iniciante:</strong> seu deslocamento muda para 12m e você recebe deslocamento de voo 12m.</p><p><strong>Veterano:</strong> seu deslocamento de voo muda para 18m e você também pode fazer uma ação de movimento extra por turno (apenas para se deslocar).</p><p><strong>Mestre:</strong> seu deslocamento de voo muda para 24m e você pode gastar 1 PM e uma reação para usar a habilidade Sangue Ardente.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #14 (pág. 21)",

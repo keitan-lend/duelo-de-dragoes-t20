@@ -6,7 +6,7 @@
   "flags": {},
   "system": {
     "description": {
-      "value": "<p>Parceira especial; o nível depende da aventura (revistas 5 a 10).</p>",
+      "value": "<p>Lia é uma parceira especial, cujo nível dependerá de sua conexão com os personagens.</p><p><strong>Veterana:</strong> você recebe +2 em testes de ataque corpo a corpo e pode usar a habilidade Duelo como um cavaleiro de 2º nível (veja Tormenta20, p. 53). Se Víbora estiver presente, ela conta também como uma montaria Grande; seu deslocamento se torna 12m e você pode gastar 1 PM para transformar esse deslocamento em voo por 1 rodada.</p><p><strong>Mestre:</strong> o bônus em testes de ataque aumenta para +3 e você pode usar Duelo como um cavaleiro de 7º nível. Por fim, se Víbora estiver presente seu deslocamento se torna 15m.</p>",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #6 (pág. 20)",

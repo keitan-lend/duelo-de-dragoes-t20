@@ -28,6 +28,9 @@ O Suplementos usa pastas aninhadas e um prefixo do livro: "AdA - Parceiros", "Ad
 - Distinção Cavaleiros Cerúleos: poderes `poder`, `distincao`, subtipo "Cavaleiros Cerúleos" (a marca e os cinco poderes), numa subpasta de Distinções.
 - Parceiros: itens `poder` geral, subtipo "Parceiros", nome "Nome (Parceiro)".
 
+## Melhorias e materiais
+São efeitos soltos em um compêndio do tipo `ActiveEffect` (chave `!effects!<id>`), não itens. Veja `EFEITOS.md`.
+
 ## Armas e equipamentos (campos úteis)
 - Arma: `system.proficiencia` (simples, marcial, exotica, fogo...), `empunhadura` (leve, uma, duas), `proposito` (corpo-a-corpo, disparo, arremesso...), `criticoM`/`criticoX`, `preco`, `espacos`, e `propriedades` com as chaves `ada` (adaptável), `agi` (ágil), `alo` (alongada), `des` (desajeitada/desbalanceada), `dup` (dupla), `ver` (versátil), `hib` (híbrida).
 - Equipamento: `system.tipo` = `acessorio`, `esoterico`, `leve`, `pesada`, `traje`, `ferramenta` ou `escudo`.
