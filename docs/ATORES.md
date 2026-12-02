@@ -6,8 +6,11 @@ Os atores da aventura 11 (e das próximas) saem dos blocos de estatística dos P
 1. `scripts/dev/statblocks.py` recorta as colunas do PDF (poppler/pdftotext) e extrai cada bloco "NOME ND n".
 2. `scripts/dev/statblock-harness/` (Node 20+) simula o mínimo do Foundry e roda o parser do sistema. Ele precisa da pasta do sistema 1.6.7 (ajustar `SYS` em `env.mjs`).
 3. `build.mjs` junta o resultado do parser com a interpretação própria de: habilidades (textos em maiúsculas), magias, imunidades e reduções de dano, ataques naturais e deslocamento.
-4. `scripts/dev/make_adventure11.py` monta o documento Adventure (atores, cenas, diários, pastas) em `packs-src/`.
+4. `scripts/dev/make_adventure.py` (com um arquivo de configuração por aventura; `make_adventure11.py` foi o primeiro) monta o documento Adventure (atores, cenas, diários, pastas) em `packs-src/`.
 5. `scripts/dev/detect_grid.py` mede a grade impressa de cada mapa (tamanho e deslocamento).
+
+## Dois formatos de ficha
+As revistas 1 a 11 usam títulos de habilidade em **caixa alta** (ex.: "ESCUDO DE ESCAMAS (REAÇÃO)"). A partir da 12, os títulos vêm em **Title Case** seguidos do texto ("Ataque Furtivo Uma vez por rodada..."). `build.mjs` detecta o formato e usa a segmentação correspondente; no segundo caso o título é separado do texto pela primeira palavra que começa uma frase ou pelo nome da própria criatura.
 
 ## O que vem pronto
 Atributos, PV, PM, Defesa, resistências (FORT/REF/VON), perícias, deslocamento, tipo e tamanho, ataques (arma do compêndio quando existe), equipamento, tesouro, habilidades com a descrição da revista e magias do compêndio do sistema.
@@ -19,5 +22,8 @@ Atributos, PV, PM, Defesa, resistências (FORT/REF/VON), perícias, deslocamento
 - O Stridnix não tem linha de tipo no PDF; o tipo ficou no padrão do modelo.
 - O primeiro teste serve para ajustar o fluxo antes de repetir nas outras aventuras.
 
-## Cenas
-Os mapas da revista 11 têm a grade impressa (quadrados de ~300 px). Cada cena usa o tamanho 300, com o deslocamento medido por `detect_grid.py`, e a grade do Foundry fica invisível (transparência 0) mas ativa para encaixe. As cenas foram gravadas no formato clássico de fundo (`background.src`). O Foundry v14 trouxe "Scene Levels", então confira se o fundo aparece.
+## Cenas e mapas
+- As cenas usam o formato do **Foundry v14** (o fundo fica em `levels[0].background.src`), copiado de uma cena exportada do v14 (`scripts/dev/scene-v14-modelo.json`).
+- O ideal é usar o mapa **sem grade** e deixar o Foundry desenhar a grade. As revistas 2 a 5 e 8 a 10 trazem a versão "sem grid" (o conversor a usa). Nas demais (1, 6, 11 a 20) só existe a versão com a grade impressa: o conversor (`scripts/convert-images.py`, com `scripts/gridtools.py`) **detecta e apaga as linhas** por interpolação (as linhas têm cerca de 4 px) e grava o tamanho e o deslocamento da grade no `assets/index.json`. Use `--keep-grid` para manter a grade impressa.
+- Cada cena usa grade quadrada de ~300 px (1,5 m por quadrado), com o deslocamento medido em cada mapa; a grade do Foundry aparece com transparência 0,2.
+- Requer `pip install pillow numpy`.

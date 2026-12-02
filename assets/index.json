@@ -4,7 +4,14 @@
     "tipo": "mapas",
     "nome": "esgoto",
     "arquivo": "assets/aventura-01/mapas/esgoto.webp",
-    "origem": "RT20 1 -esgoto_final.jpg"
+    "origem": "RT20 1 -esgoto_final.jpg",
+    "grade": {
+      "size": 48.5,
+      "offset_x": 28.8,
+      "offset_y": 38.0,
+      "width": 2534,
+      "height": 3367
+    }
   },
   {
     "aventura": 1,
@@ -816,7 +823,14 @@
     "tipo": "mapas",
     "nome": "masmorra-tabletop",
     "arquivo": "assets/aventura-07/mapas/masmorra-tabletop.webp",
-    "origem": "RT20 - Masmorra Tabletop Grid.png"
+    "origem": "RT20 - Masmorra Tabletop Grid.png",
+    "grade": {
+      "size": 37.8,
+      "offset_x": 5.0,
+      "offset_y": 6.0,
+      "width": 1743,
+      "height": 2551
+    }
   },
   {
     "aventura": 7,
@@ -1292,21 +1306,42 @@
     "tipo": "mapas",
     "nome": "acampamento",
     "arquivo": "assets/aventura-11/mapas/acampamento.webp",
-    "origem": "Acampamento_final.jpg"
+    "origem": "Acampamento_final.jpg",
+    "grade": {
+      "size": 299.2,
+      "offset_x": 81.5,
+      "offset_y": 178.5,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 11,
     "tipo": "mapas",
     "nome": "masmorra",
     "arquivo": "assets/aventura-11/mapas/masmorra.webp",
-    "origem": "Masmorra_final.jpg"
+    "origem": "Masmorra_final.jpg",
+    "grade": {
+      "size": 300.1,
+      "offset_x": 57.5,
+      "offset_y": 180.0,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 11,
     "tipo": "mapas",
     "nome": "templo",
     "arquivo": "assets/aventura-11/mapas/templo.webp",
-    "origem": "Templo_final.jpg"
+    "origem": "Templo_final.jpg",
+    "grade": {
+      "size": 299.6,
+      "offset_x": 76.5,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 11,
@@ -1439,21 +1474,42 @@
     "tipo": "mapas",
     "nome": "casa",
     "arquivo": "assets/aventura-12/mapas/casa.webp",
-    "origem": "Casa.jpg"
+    "origem": "Casa.jpg",
+    "grade": {
+      "size": 299.6,
+      "offset_x": 57.5,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 12,
     "tipo": "mapas",
     "nome": "pantano",
     "arquivo": "assets/aventura-12/mapas/pantano.webp",
-    "origem": "Pantano.jpg"
+    "origem": "Pantano.jpg",
+    "grade": {
+      "size": 299.6,
+      "offset_x": 57.5,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 12,
     "tipo": "mapas",
     "nome": "plantacao",
     "arquivo": "assets/aventura-12/mapas/plantacao.webp",
-    "origem": "plantacao.jpg"
+    "origem": "plantacao.jpg",
+    "grade": {
+      "size": 299.6,
+      "offset_x": 67.5,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 12,
@@ -1579,21 +1635,42 @@
     "tipo": "mapas",
     "nome": "atelie",
     "arquivo": "assets/aventura-14/mapas/atelie.webp",
-    "origem": "Atelie.jpg"
+    "origem": "Atelie.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 57.5,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 14,
     "tipo": "mapas",
     "nome": "escritorio",
     "arquivo": "assets/aventura-14/mapas/escritorio.webp",
-    "origem": "Escritorio.jpg"
+    "origem": "Escritorio.jpg",
+    "grade": {
+      "size": 298.6,
+      "offset_x": 57.5,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 14,
     "tipo": "mapas",
     "nome": "museu",
     "arquivo": "assets/aventura-14/mapas/museu.webp",
-    "origem": "Museu.jpg"
+    "origem": "Museu.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 58.0,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 14,
@@ -1684,21 +1761,42 @@
     "tipo": "mapas",
     "nome": "laboratorio",
     "arquivo": "assets/aventura-15/mapas/laboratorio.webp",
-    "origem": "Laboratório.jpg"
+    "origem": "Laboratório.jpg",
+    "grade": {
+      "size": 298.5,
+      "offset_x": 182.5,
+      "offset_y": 158.5,
+      "width": 3366,
+      "height": 3840
+    }
   },
   {
     "aventura": 15,
     "tipo": "mapas",
     "nome": "subsolo",
     "arquivo": "assets/aventura-15/mapas/subsolo.webp",
-    "origem": "Subsolo.jpg"
+    "origem": "Subsolo.jpg",
+    "grade": {
+      "size": 297.4,
+      "offset_x": 182.5,
+      "offset_y": 157.5,
+      "width": 3366,
+      "height": 2739
+    }
   },
   {
     "aventura": 15,
     "tipo": "mapas",
     "nome": "terreo",
     "arquivo": "assets/aventura-15/mapas/terreo.webp",
-    "origem": "Térreo.jpg"
+    "origem": "Térreo.jpg",
+    "grade": {
+      "size": 299.8,
+      "offset_x": 182.4,
+      "offset_y": 150.0,
+      "width": 3366,
+      "height": 3840
+    }
   },
   {
     "aventura": 15,
@@ -1803,21 +1901,42 @@
     "tipo": "mapas",
     "nome": "clareira",
     "arquivo": "assets/aventura-17/mapas/clareira.webp",
-    "origem": "Clareira.jpg"
+    "origem": "Clareira.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 69.0,
+      "offset_y": 184.0,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 17,
     "tipo": "mapas",
     "nome": "entrada-acampamento",
     "arquivo": "assets/aventura-17/mapas/entrada-acampamento.webp",
-    "origem": "Entrada acampamento.jpg"
+    "origem": "Entrada acampamento.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 69.0,
+      "offset_y": 88.0,
+      "width": 2539,
+      "height": 3174
+    }
   },
   {
     "aventura": 17,
     "tipo": "mapas",
     "nome": "trilha",
     "arquivo": "assets/aventura-17/mapas/trilha.webp",
-    "origem": "Trilha.jpg"
+    "origem": "Trilha.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 69.0,
+      "offset_y": 184.0,
+      "width": 2539,
+      "height": 3366
+    }
   },
   {
     "aventura": 17,

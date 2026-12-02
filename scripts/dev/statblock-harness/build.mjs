@@ -10,7 +10,7 @@ const actKey=Object.fromEntries(Object.entries(T20.abilityActivationTypes).map((
 const LABEL=/^(INICIATIVA|DEFESA|PONTOS DE VIDA|PONTOS DE MANA|DESLOCAMENTO|CORPO A CORPO|À DISTÂNCIA|FOR [-–]?\d|PERÍCIAS|EQUIPAMENTO|TESOURO)/;
 function clean(text){
   return text.split('\n').map(l=>{
-    l=l.replace(/\s{3,}\S{1,2}$/,'').replace(/^[-,.a-zA-Z]\s{2,}/,'').replace(/\s{3,}/g,' ').trim();
+    l=l.replace(/\s{3,}\S{1,2}$/,'').replace(/^[-,.a-zA-Z]{1,2}\s{2,}/,'').replace(/\s{3,}/g,' ').trim();
     l=l.replace(/([.)])\s+e\s*$/,'$1').replace(/\[BANDO\]\s*/g,'').replace(/(\d)\.(\d{3})\b/g,'$1$2').replace(/–/g,'-');
     return l;
   }).filter(l=>l.length>2).join('\n');
@@ -34,6 +34,49 @@ function paragraphs(lines){
   return P;
 }
 function newItemBase(tpl){const d=clone(tpl);d._id=rid();delete d.uuid;d.folder=null;d.sort=0;d.ownership={default:0};d.flags=d.flags||{};d._stats={coreVersion:'14.370',systemId:'tormenta20',systemVersion:'1.6.7'};d.effects=(d.effects||[]).map(e=>{const x=clone(e);x._id=rid();delete x._key;delete x._stats;x.origin=null;return x;});return d;}
+
+const LABEL_T=/^(Iniciativa\s+[+-]?\d|Defesa\s+\d|Pontos de Vida\s+\d|Pontos de Mana\s+\d|Deslocamento\s+\d|Corpo a Corpo\b|À Distância\b|For\s+[-—–\d]|Perícias\b|Equipamento\b|Tesouro\b)/i;
+const STARTERS=new Set(['Uma','Um','O','A','Os','As','Quando','Se','Sempre','Você','Ela','Ele','Eles','Elas','Enquanto','Ao','No','Na','Nos','Nas','Em','Pode','Seu','Sua','Seus','Suas','Cada','Todo','Toda','Esta','Este','Essa','Esse','Como','Para','Por','Durante','Dois','Duas','Três','Qualquer','Caso','Após','Antes','Quem','Sob','Ganha','Recebe','Usa','Pelo','Pela','De']);
+const CONN=new Set(['de','da','do','das','dos','e','em','com','para','por','ao','à','a','o']);
+const ABIL_NAMES=new Set([...PACKS['habilidades-de-criaturas'],...PACKS['poderes']].map(i=>slugN(i.name)));
+function titleHeading(line,own){
+  const tok=line.split(/\s+/); const ownW=new Set(own.split(/\s+/).map(w=>w.toLowerCase()));
+  let i=0; const H=[]; let paren=null;
+  while(i<tok.length){
+    const w=tok[i];
+    if(w.startsWith('(')){ let j=i,s=''; while(j<tok.length){ s+=(s?' ':'')+tok[j]; if(tok[j].includes(')')) break; j++; } paren=s; i=j+1; break; }
+    if(/^[A-ZÀ-Ú][A-Za-zÀ-úçÇ’'\-]*$/.test(w)){ H.push(w); i++; }
+    else if(CONN.has(w) && H.length && i+1<tok.length && /^[A-ZÀ-Ú]/.test(tok[i+1])){ H.push(w); i++; }
+    else break;
+  }
+  if(!H.length) return null;
+  const next=tok[i];
+  let h=[...H];
+  if(!paren){
+    // tira palavras iniciais de frase / nome da própria criatura do fim do título
+    while(h.length>1 && (STARTERS.has(h[h.length-1]) || ownW.has(h[h.length-1].toLowerCase()))) h.pop();
+    if(h.length===H.length) return null;                 // nada sobrou como "início de frase": não é título
+    if(h.length<2 && !ABIL_NAMES.has(slugN(h.join(' ')))) return null;
+    const restStart=H.slice(h.length).join(' ')+(next?' '+tok.slice(i).join(' '):'');
+    return {heading:h.join(' '),paren:null,rest:(H.slice(h.length).join(' ')+' '+tok.slice(i).join(' ')).trim()};
+  }
+  return {heading:h.join(' '),paren,rest:tok.slice(i).join(' ')};
+}
+function paragraphsTitle(lines,own){
+  const P=[]; let cur=null; let seenLabel=false; let seenMagias=false;
+  for(const raw of lines){
+    const l=raw.trim(); if(!l) continue;
+    if(LABEL_T.test(l)){ seenLabel=true; cur={kind:'label',text:l}; P.push(cur); continue; }
+    if(/^Magias\b/.test(l)&&seenLabel){ cur={kind:'magias',text:l}; seenMagias=true; P.push(cur); continue; }
+    if(/^•\s/.test(l)&&seenMagias){ cur={kind:'spell',text:l}; P.push(cur); continue; }
+    if(!seenLabel){ cur={kind:'head',text:l}; P.push(cur); continue; }
+    const th=cur&&['label','magias','spell','ability'].includes(cur.kind)?titleHeading(l,own):null;
+    if(th && !(cur&&cur.kind==='label'&&/^(Perícias|Equipamento|Tesouro|For)\b/i.test(cur.text))){ cur={kind:'ability',text:`${th.heading.toUpperCase()}${th.paren?' '+th.paren:''} ${th.rest}`.trim()}; P.push(cur); continue; }
+    if(cur){ cur.text+=(/-$/.test(cur.text)?'':' ')+l; if(/-$/.test(cur.text)) cur.text=cur.text.slice(0,-1); }
+  }
+  return P;
+}
+
 const GENERIC=PACKS['habilidades-de-criaturas'].find(i=>i.name==='Agarrar Aprimorado')||PACKS['poderes'][0];
 function findPack(packs,name){const s=slugN(name);for(const p of packs){const f=p.find(i=>slugN(i.name)===s);if(f)return f;}return null;}
 function mkAbility(heading,paren,body){
@@ -94,7 +137,8 @@ function fallbackWeapons(line,s,parser,items){
 
 export async function buildActor(block,opts={}){
   const lines=clean(block.text).split('\n');
-  const P=paragraphs(lines);
+  const upper=/^INICIATIVA/m.test(lines.join('\n'));
+  const P=upper?paragraphs(lines):paragraphsTitle(lines,block.name);
   const struct=P.filter(p=>['head','label'].includes(p.kind)).map(p=>p.text);
   const r=await parse(struct.join('\n'));
   const s=r.schema, log=r.log.filter(l=>!l.success&&!/Imunidades|Armas|Deslocamentos/.test(l.message)).map(l=>l.message);
@@ -125,7 +169,7 @@ export async function buildActor(block,opts={}){
 }
 if(process.argv[2]){
   const blocks=JSON.parse(fs.readFileSync(process.argv[2],'utf8')); const out=[];
-  for(const b of blocks){ const {actor,log,notes}=await buildActor(b,{adv:11});
+  for(const b of blocks){ const {actor,log,notes}=await buildActor(b,{adv:Number(process.argv[4]||11),token:b.token});
     const s=actor.system; const byType={}; for(const i of actor.items) byType[i.type]=(byType[i.type]||0)+1;
     console.log(`${b.name.padEnd(30)} ND ${String(s.attributes.nd).padEnd(3)} PV ${String(s.attributes.pv.max).padEnd(4)} PM ${String(s.attributes.pm.max).padEnd(3)} Def.base ${String(s.attributes.defesa.base).padEnd(3)} CD ${String(s.attributes.cd).padEnd(3)} walk ${s.attributes.movement.walk.base} fly ${s.attributes.movement.fly.base} | itens ${JSON.stringify(byType)} | falhas: ${log.join('; ')||'—'} ${notes.length?'| '+notes.join('; '):''}`);
     out.push(actor); }

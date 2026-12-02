@@ -61,7 +61,7 @@ Os Extras são compêndios independentes das aventuras. Para usar só eles, abra
 | 09 | O Último Sorriso | em revisão |
 | 10 | Castelo Escarlate | em revisão |
 | 11 | Bruma Ardente | piloto (13 atores, 3 cenas, 4 handouts) |
-| 12 | A Casa Oculta | em desenvolvimento |
+| 12 | A Casa Oculta | piloto (9 atores, 3 cenas, 5 handouts) |
 | 13 | Ninho Cálido | em desenvolvimento |
 | 14 | Contos de Durtras | em desenvolvimento |
 | 15 | Fortaleza Sanguinária | em desenvolvimento |
@@ -88,7 +88,7 @@ Continuação do módulo [Revista-T20-Duelo-de-Dragoes](https://github.com/mobgu
 python scripts/build-packs.py   # packs-src/  ->  packs/   (compila os compêndios; sem Node)
 # alternativa com a CLI oficial:  npm install && npm run pack
 npm run unpack    # packs/      ->  packs-src/   (extrai depois de editar no Foundry)
-python scripts/convert-images.py originais --out assets [--only 11] [--dry-run]
+python scripts/convert-images.py originais --out assets [--only 11] [--dry-run] [--keep-grid]   # requer: pip install pillow numpy
 ```
 
 - `packs-src/` guarda o compêndio em JSON, para o Git mostrar o que mudou.

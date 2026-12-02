@@ -21,11 +21,18 @@ Regras:
   - Wallpapers são ignorados.
   - Zips dentro das revistas (ex.: "Extras.zip"): use --unzip para descompactá-los automaticamente.
   - --dry-run mostra o que seria gerado, sem converter nada.
-  - Requer: pip install pillow
+  - Mapas com grade impressa (qualquer versao que nao seja "sem grid") saem com a grade apagada e os dados
+    dela (tamanho em pixels e deslocamento) vao para o index.json; use --keep-grid para manter a grade.
+  - Requer: pip install pillow numpy
 """
 import argparse, json, re, shutil, sys, unicodedata, zipfile
 from pathlib import Path
 from PIL import Image
+try:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import gridtools
+except Exception:      # numpy ausente
+    gridtools = None
 
 Image.MAX_IMAGE_PIXELS = None
 EXTS = {".png", ".jpg", ".jpeg", ".webp"}
@@ -84,11 +91,36 @@ def save_webp(src: Path, dst: Path, kind: str):
         im.convert(mode).save(dst, "WEBP", quality=QUALITY[kind], method=6)
 
 
+def save_map(src: Path, dst: Path, keep_grid: bool):
+    """Converte um mapa. Se a imagem tiver grade impressa (e não for uma versão sem grade), apaga a grade
+    e devolve os dados dela (tamanho e deslocamento) para a cena do Foundry."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    info = None
+    if src.suffix.lower() == ".webp" or gridtools is None:
+        save_webp(src, dst, "mapas")
+        return info
+    with Image.open(src) as im:
+        im.load()
+        if max(im.size) > WEBP_MAX:
+            im.thumbnail((WEBP_MAX, WEBP_MAX), Image.LANCZOS)
+        rgb = im.convert("RGB")
+    stem = src.stem.lower()
+    printed = "sem grid" not in stem and "sem_grid" not in stem
+    g = gridtools.detect(rgb) if printed else None
+    if g:
+        info = {k: g[k] for k in ("size", "offset_x", "offset_y", "width", "height")}
+        if not keep_grid:
+            rgb = gridtools.erase_grid(rgb, g)
+    rgb.save(dst, "WEBP", quality=QUALITY["mapas"], method=6)
+    return info
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("root", help="pasta que contém 'Revista Tormenta20 #N'")
     ap.add_argument("--out", default="assets")
     ap.add_argument("--only", type=int, nargs="+", help="converter só estas aventuras (ex.: --only 11 12)")
+    ap.add_argument("--keep-grid", action="store_true", help="não apagar a grade impressa dos mapas")
     ap.add_argument("--dry-run", action="store_true", help="só mostra o que seria gerado")
     ap.add_argument("--unzip", action="store_true",
                     help="descompacta os .zip que estão dentro das revistas (para a pasta _x_<nome> ao lado do zip)")
@@ -149,10 +181,17 @@ def main():
         if args.dry_run:
             print(f"[{n:02d}] {kind:8s} {name}.webp  <-  {src.name}")
         else:
-            save_webp(src, dst, kind)
+            ginfo = None
+            if kind == "mapas":
+                ginfo = save_map(src, dst, args.keep_grid)
+            else:
+                save_webp(src, dst, kind)
             total_out += dst.stat().st_size
             print(f"[{n:02d}] {kind:8s} {name}.webp  ({src.stat().st_size//1024} KB -> {dst.stat().st_size//1024} KB)", flush=True)
-        index.append({"aventura": n, "tipo": kind, "nome": name, "arquivo": dst.as_posix(), "origem": src.name})
+        entry = {"aventura": n, "tipo": kind, "nome": name, "arquivo": dst.as_posix(), "origem": src.name}
+        if not args.dry_run and kind == "mapas" and ginfo:
+            entry["grade"] = ginfo
+        index.append(entry)
 
     if args.dry_run:
         print(f"\n{len(index)} imagens ({total_in/1048576:.0f} MB de origem). Nada foi convertido (--dry-run).")
