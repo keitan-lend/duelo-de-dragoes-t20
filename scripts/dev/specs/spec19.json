@@ -1,0 +1,79 @@
+{
+ "number": 19,
+ "title": "As Trevas Jazem Além da Floresta",
+ "pdf": "/tmp/dd4/Revista-Tormenta20 #19/RT20-19.pdf",
+ "pages": [
+  14,
+  30
+ ],
+ "work": "/tmp/sbh",
+ "creatures": [
+  [
+   "Koivus",
+   "koivus-ameaca"
+  ],
+  [
+   "Horda de Lacedons",
+   "horda-de-lacedons"
+  ],
+  [
+   "Horda de Kallyagrai das Trevas",
+   null
+  ],
+  [
+   "Razza’kham",
+   "razza-khan"
+  ],
+  [
+   "Saragi Dokuzawa",
+   "saragi-ameaca"
+  ],
+  [
+   "Verme do Pântano",
+   "verme-do-pantano"
+  ],
+  [
+   "Bando de Vermes do Pântano",
+   "verme-do-pantano"
+  ],
+  [
+   "Zadbblein (Rainha das Florestas)",
+   "zadbblein"
+  ]
+ ],
+ "handouts": [
+  [
+   "Cena da Caverna",
+   "cena-da-caverna"
+  ],
+  [
+   "Koivus",
+   "koivus"
+  ],
+  [
+   "Saragi",
+   "saragi"
+  ],
+  [
+   "Verme do Pântano",
+   "verme-do-pantano"
+  ]
+ ],
+ "maps": [
+  {
+   "name": "Covil",
+   "slug": "covil1",
+   "file": "/tmp/dd4/Revista-Tormenta20 #19/_x_RT20-19-Extras/RT20-19-Mapas/Mapas/Covil1.jpg"
+  },
+  {
+   "name": "Floresta",
+   "slug": "floresta",
+   "file": "/tmp/dd4/Revista-Tormenta20 #19/_x_RT20-19-Extras/RT20-19-Mapas/Mapas/Floresta.jpg"
+  },
+  {
+   "name": "Pântano",
+   "slug": "pantano",
+   "file": "/tmp/dd4/Revista-Tormenta20 #19/_x_RT20-19-Extras/RT20-19-Mapas/Mapas/Pantano.jpg"
+  }
+ ]
+}

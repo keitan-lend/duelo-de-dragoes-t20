@@ -1,0 +1,85 @@
+{
+ "number": 18,
+ "title": "Das Nuvens para o Mar",
+ "pdf": "/tmp/dd4/Revista-Tormenta20 #18/Revista-Tormenta20-18.pdf",
+ "pages": [
+  14,
+  30
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "creatures": [
+  [
+   "Benthos (Dragão-Rei dos Mares)",
+   "benthos"
+  ],
+  [
+   "Cavaleiro de Kallyadranoch",
+   "cavaleiro-de-kally"
+  ],
+  [
+   "Dragão Venerável da Ruína",
+   "dragao-veneravel-da-ruina"
+  ],
+  [
+   "Dragão Venerável dos Recifes",
+   "dragao-veneravel-dos-recifes"
+  ],
+  [
+   "Horda de Kallyagrai da Eletricidade",
+   null
+  ],
+  [
+   "Lauss",
+   "lauss"
+  ],
+  [
+   "Colosso Supremo",
+   "colosso-supremo"
+  ],
+  [
+   "Soldado Superior",
+   "soldado-superior"
+  ],
+  [
+   "Cardume de Mega-Selakos",
+   "cardume-de-mega-selakos"
+  ]
+ ],
+ "handouts": [
+  [
+   "Cardume de Mega-Selakos",
+   "cardume-de-mega-selakos"
+  ],
+  [
+   "Dragão Venerável da Ruína",
+   "dragao-veneravel-da-ruina"
+  ],
+  [
+   "Montanha da Tempestade",
+   "montanha-da-tempestade"
+  ]
+ ],
+ "maps": [
+  {
+   "name": "Fundo do Mar",
+   "slug": "fundo-do-mar",
+   "file": "/tmp/dd4/Revista-Tormenta20 #18/_x_Revista-Tormenta20-18-Extras/Extras/Mapas/Fundo do mar.jpg"
+  },
+  {
+   "name": "Orla",
+   "slug": "orla",
+   "file": "/tmp/dd4/Revista-Tormenta20 #18/_x_Revista-Tormenta20-18-Extras/Extras/Mapas/Orla.jpg"
+  },
+  {
+   "name": "Pico",
+   "slug": "pico",
+   "file": "/tmp/dd4/Revista-Tormenta20 #18/_x_Revista-Tormenta20-18-Extras/Extras/Mapas/Pico.jpg"
+  }
+ ]
+}

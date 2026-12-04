@@ -60,16 +60,16 @@ Os Extras são compêndios independentes das aventuras. Para usar só eles, abra
 | 08 | Águas Turvas | em revisão |
 | 09 | O Último Sorriso | em revisão |
 | 10 | Castelo Escarlate | em revisão |
-| 11 | Bruma Ardente | piloto (13 atores, 3 cenas, 4 handouts) |
-| 12 | A Casa Oculta | piloto (9 atores, 3 cenas, 5 handouts) |
-| 13 | Ninho Cálido | em desenvolvimento |
-| 14 | Contos de Durtras | em desenvolvimento |
-| 15 | Fortaleza Sanguinária | em desenvolvimento |
-| 16 | Coroa de Fogo | em desenvolvimento |
-| 17 | O Rei, a Rainha e o Intruso | em desenvolvimento |
-| 18 | Das Nuvens para o Mar | em desenvolvimento |
-| 19 | As Trevas Jazem Além da Floresta | em desenvolvimento |
-| 20 | Duelo de Dragões | em desenvolvimento |
+| 11 | Bruma Ardente | 13 atores, 3 cenas, 4 handouts |
+| 12 | A Casa Oculta | 9 atores, 3 cenas, 5 handouts |
+| 13 | Ninho Cálido | 9 atores, 3 cenas, 4 handouts |
+| 14 | Contos de Durtras | 13 atores, 3 cenas, 5 handouts |
+| 15 | Fortaleza Sanguinária | 12 atores, 3 cenas, 6 handouts |
+| 16 | Coroa de Fogo | 7 atores, 3 cenas, 4 handouts |
+| 17 | O Rei, a Rainha e o Intruso | 12 atores, 3 cenas, 4 handouts |
+| 18 | Das Nuvens para o Mar | 9 atores, 3 cenas, 3 handouts |
+| 19 | As Trevas Jazem Além da Floresta | 8 atores, 3 cenas, 4 handouts |
+| 20 | Duelo de Dragões | 4 atores, 3 cenas, 3 handouts |
 
 ## O que NÃO tem aqui
 

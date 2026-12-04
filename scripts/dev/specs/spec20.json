@@ -1,0 +1,59 @@
+{
+ "number": 20,
+ "title": "Duelo de Dragões",
+ "pdf": "/tmp/dd4/Revista-Tormenta20 #20/Revista Tormenta20 #20.pdf",
+ "pages": [
+  12,
+  30
+ ],
+ "work": "/tmp/sbh",
+ "creatures": [
+  [
+   "Beluhga, a Voz de Kallyadranoch",
+   "aventura-20/handouts/beluhga-voz-de-kallyadranoch"
+  ],
+  [
+   "Beluhga, Dragoa-Rainha do Gelo e da Luz",
+   "aventura-20/handouts/beluhga-no-prisma"
+  ],
+  [
+   "Edauros, Dragão de Kallyadranoch",
+   "aventura-17/tokens/edauros"
+  ],
+  [
+   "Sckhar, o Dragão-Rei do Fogo",
+   "aventura-16/tokens/sckhar-dragao-ameaca"
+  ]
+ ],
+ "handouts": [
+  [
+   "Beluhga, Voz de Kallyadranoch",
+   "beluhga-voz-de-kallyadranoch"
+  ],
+  [
+   "Beluhga no Prisma",
+   "beluhga-no-prisma"
+  ],
+  [
+   "Heron, escudeiro de Aegoron",
+   "heron-escudeiro-de-aegoron"
+  ]
+ ],
+ "maps": [
+  {
+   "name": "Encostas Uivantes 1",
+   "slug": "encostas-uivantes-1",
+   "file": "/tmp/dd4/Revista-Tormenta20 #20/Encostas Uivantes 1_Rolll20.png"
+  },
+  {
+   "name": "Encostas Uivantes 2",
+   "slug": "encostas-uivantes-2",
+   "file": "/tmp/dd4/Revista-Tormenta20 #20/Encostas Uivantes 2.jpg"
+  },
+  {
+   "name": "Saguão",
+   "slug": "saguao",
+   "file": "/tmp/dd4/Revista-Tormenta20 #20/Sagu#U00e3o.jpg"
+  }
+ ]
+}

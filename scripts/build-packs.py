@@ -4,7 +4,7 @@ Uso: python scripts/build-packs.py
 Gera o mesmo estado de um banco recém-criado (CURRENT, LOCK, LOG, MANIFEST-000002 e 000003.log),
 que o Foundry abre e compacta sozinho. Documentos embutidos de itens (efeitos) são gravados como
 chaves separadas, como o Foundry faz."""
-import json, struct, shutil, sys
+import json, struct, shutil, sys, time
 from pathlib import Path
 
 # ---------- CRC32C (Castagnoli) mascarado, como o LevelDB usa nos registros do log ----------
@@ -71,7 +71,7 @@ def build_pack(src, dest, template):
     dest.mkdir(parents=True, exist_ok=True)
     for f in dest.iterdir():
         if f.is_file(): f.unlink()
-    log = LogWriter(); seq = 1; n = 0
+    log = LogWriter(); seq = int(time.time()) * 1000; n = 0   # sequência baseada no tempo: builds novos sempre vencem os antigos
     for f in sorted(src.glob('*.json')):
         doc = json.loads(f.read_text(encoding='utf-8'))
         for k, v in entries_for(doc):

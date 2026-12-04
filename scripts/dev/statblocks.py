@@ -42,7 +42,7 @@ def blocks(pdf, p0, p1):
         lines = [l]
         k = i + 1
         seen_attr = False
-        while k < n and len(lines) < 90:
+        while k < n and len(lines) < 170:
             cur = flat[k][1]
             if HEAD.match(cur):
                 break
@@ -56,7 +56,7 @@ def blocks(pdf, p0, p1):
                     lines.append(flat[k + 1][1])
                 break
             k += 1
-        res.append((p, m.group('name').strip(), m.group('nd'), lines))
+        res.append((p, (m.group('name') or '').strip(), m.group('nd'), lines))
     return res
 
 if __name__ == '__main__':

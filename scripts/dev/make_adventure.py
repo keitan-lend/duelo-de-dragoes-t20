@@ -9,6 +9,10 @@ cfg = json.load(open(sys.argv[1], encoding='utf-8'))
 N = cfg['number']; TITLE = cfg['title']; NN = f'{N:02d}'
 rnd = random.Random(cfg.get('seed', 5000 + N)); alpha = string.ascii_letters + string.digits
 def nid(): return ''.join(rnd.choice(alpha) for _ in range(16))
+import hashlib
+def stable(*parts):
+    h = int(hashlib.sha1('|'.join(map(str, parts)).encode()).hexdigest(), 16)
+    return ''.join(alpha[(h // 62 ** i) % 62] for i in range(16))   # id fixo: não muda ao regenerar
 SRC = Path('packs-src/duelo-de-dragoes')
 base = sorted(glob.glob(str(SRC / '10-castelo-escarlate_*.json')))[0]
 adv = json.load(open(base, encoding='utf-8'))
@@ -38,7 +42,7 @@ def make_scene(m, i, folder_id):
     lv['name'] = m['name']; lv['background']['src'] = f"{MOD}/mapas/{m['slug']}.webp"; lv['_stats'] = copy.deepcopy(STATS)
     return sc
 
-pid = nid(); pfN = copy.deepcopy(pf); pfN.update({'_id': pid, '_key': f'!folders!{pid}', 'name': f'Aventura {NN}', 'sort': 0}); pfN['_stats'] = copy.deepcopy(STATS)
+pid = stable('pasta-aventura', N); pfN = copy.deepcopy(pf); pfN.update({'_id': pid, '_key': f'!folders!{pid}', 'name': f'Aventura {NN}', 'sort': 0}); pfN['_stats'] = copy.deepcopy(STATS)
 for old in SRC.glob(f'pasta-aventura-{NN}_*.json'): old.unlink()
 for old in SRC.glob(f'{NN}-*_*.json'): old.unlink()
 (SRC / f'pasta-aventura-{NN}_{pid}.json').write_text(json.dumps(pfN, ensure_ascii=False, indent=2), encoding='utf-8')
@@ -57,7 +61,7 @@ def journal(nome, slugname, i):
         "ownership": {"default": -1}, "flags": {}, "_stats": copy.deepcopy(STATS)}], "folder": fid['JournalEntry'], "sort": (i + 1) * 100000,
         "ownership": {"default": 0}, "flags": {}, "_stats": copy.deepcopy(STATS)}
 journals = [journal(n, s, i) for i, (n, s) in enumerate(cfg['handouts'])]
-aid = nid(); doc = copy.deepcopy(adv)
+aid = stable('aventura', N); doc = copy.deepcopy(adv)
 doc.update({'_id': aid, '_key': f'!adventures!{aid}', 'name': TITLE, 'img': None, 'caption': '', 'description': '', 'folder': pid, 'sort': 0,
     'actors': actors, 'scenes': scenes, 'journal': journals, 'items': [], 'tables': [], 'macros': [], 'cards': [], 'playlists': [], 'combats': [], 'folders': folders})
 doc['_stats'] = copy.deepcopy(STATS)
