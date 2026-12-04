@@ -58,7 +58,76 @@
     "encantos": {},
     "enableAutoUpgrades": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "origin": "Item.FV2CRtF8fRWq1NkR",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {}
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "COX6Jhw7Hd11XzWL",
+      "transfer": true,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Pentalépide de Kryzzaorin",
+      "img": "icons/svg/item-bag.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "value": 2,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 0,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "description": "",
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!FV2CRtF8fRWq1NkR.COX6Jhw7Hd11XzWL"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

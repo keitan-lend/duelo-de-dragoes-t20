@@ -2,7 +2,83 @@
   "name": "Safira (Parceiro)",
   "type": "poder",
   "img": "icons/svg/mystery-man.svg",
-  "effects": [],
+  "effects": [
+    {
+      "origin": "Item.iEGqGWoIYpfOiquP",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {}
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "disabled": false,
+      "_id": "f2mSJ5CMTIeg1ZTV",
+      "transfer": true,
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Safira (Parceiro)",
+      "img": "icons/svg/mystery-man.svg",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.atua.bonus",
+            "value": 2,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.arte.bonus",
+            "value": 2,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 0,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "description": "",
+      "statuses": [],
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!iEGqGWoIYpfOiquP.f2mSJ5CMTIeg1ZTV"
+    }
+  ],
   "flags": {},
   "system": {
     "description": {

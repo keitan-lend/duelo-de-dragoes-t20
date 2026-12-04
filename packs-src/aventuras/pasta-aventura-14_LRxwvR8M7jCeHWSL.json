@@ -1,0 +1,23 @@
+{
+  "_key": "!folders!LRxwvR8M7jCeHWSL",
+  "type": "Adventure",
+  "folder": null,
+  "name": "Aventura 14",
+  "color": "#a51d2d",
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "LRxwvR8M7jCeHWSL",
+  "sort": 0
+}

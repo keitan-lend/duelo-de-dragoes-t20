@@ -13,7 +13,7 @@ import hashlib
 def stable(*parts):
     h = int(hashlib.sha1('|'.join(map(str, parts)).encode()).hexdigest(), 16)
     return ''.join(alpha[(h // 62 ** i) % 62] for i in range(16))   # id fixo: não muda ao regenerar
-SRC = Path('packs-src/duelo-de-dragoes')
+SRC = Path('packs-src/aventuras')
 base = sorted(glob.glob(str(SRC / '10-castelo-escarlate_*.json')))[0]
 adv = json.load(open(base, encoding='utf-8'))
 pf = json.load(open(sorted(glob.glob(str(SRC / 'pasta-aventura-10_*.json')))[0], encoding='utf-8'))
