@@ -1596,6 +1596,132 @@
     "origem": "RT20 12 - Violeta.png"
   },
   {
+    "aventura": 13,
+    "tipo": "handouts",
+    "nome": "kallyagrai-da-luz",
+    "arquivo": "assets/aventura-13/handouts/kallyagrai-da-luz.webp",
+    "origem": "RT20 13 - Kallyagrai da luz.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "handouts",
+    "nome": "kallyagrai-das-trevas",
+    "arquivo": "assets/aventura-13/handouts/kallyagrai-das-trevas.webp",
+    "origem": "RT20 13 - Kallyagrai das trevas.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "handouts",
+    "nome": "mojo-sarindi",
+    "arquivo": "assets/aventura-13/handouts/mojo-sarindi.webp",
+    "origem": "RT20 13 - Mojo_sarindi.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "handouts",
+    "nome": "xendarezzi",
+    "arquivo": "assets/aventura-13/handouts/xendarezzi.webp",
+    "origem": "RT20 13 - Xendarezzi.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "mapas",
+    "nome": "corredor",
+    "arquivo": "assets/aventura-13/mapas/corredor.webp",
+    "origem": "RT20 13 - Corredor.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 57.5,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
+  },
+  {
+    "aventura": 13,
+    "tipo": "mapas",
+    "nome": "estrada",
+    "arquivo": "assets/aventura-13/mapas/estrada.webp",
+    "origem": "RT20 13 - Estrada.jpg"
+  },
+  {
+    "aventura": 13,
+    "tipo": "mapas",
+    "nome": "laboratorio",
+    "arquivo": "assets/aventura-13/mapas/laboratorio.webp",
+    "origem": "RT20 13 - Laboratorio.jpg",
+    "grade": {
+      "size": 300.0,
+      "offset_x": 57.5,
+      "offset_y": 182.5,
+      "width": 2539,
+      "height": 3366
+    }
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "alzeras",
+    "arquivo": "assets/aventura-13/tokens/alzeras.webp",
+    "origem": "RT20 13 - Alzeras.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "golem-de-bronze",
+    "arquivo": "assets/aventura-13/tokens/golem-de-bronze.webp",
+    "origem": "RT20 13 - Golem de Bronze.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "kallyagrai-da-luz",
+    "arquivo": "assets/aventura-13/tokens/kallyagrai-da-luz.webp",
+    "origem": "RT20 13 - Kallyagrai da luz.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "kallyagrai-das-trevas",
+    "arquivo": "assets/aventura-13/tokens/kallyagrai-das-trevas.webp",
+    "origem": "RT20 13 - Kallyagrai das trevas.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "khirollandra",
+    "arquivo": "assets/aventura-13/tokens/khirollandra.webp",
+    "origem": "RT20 13 - Khirollandra.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "mari-labareda",
+    "arquivo": "assets/aventura-13/tokens/mari-labareda.webp",
+    "origem": "RT20 13 - Mari Labareda.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "mojo-sarindi",
+    "arquivo": "assets/aventura-13/tokens/mojo-sarindi.webp",
+    "origem": "RT20 13 - Mojo_sarindi.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "stridnix",
+    "arquivo": "assets/aventura-13/tokens/stridnix.webp",
+    "origem": "RT20 13 - Stridnix.png"
+  },
+  {
+    "aventura": 13,
+    "tipo": "tokens",
+    "nome": "xendarezzi",
+    "arquivo": "assets/aventura-13/tokens/xendarezzi.webp",
+    "origem": "RT20 13 - Xendarezzi.png"
+  },
+  {
     "aventura": 14,
     "tipo": "handouts",
     "nome": "hassaram",

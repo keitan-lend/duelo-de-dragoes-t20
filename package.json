@@ -8,5 +8,8 @@
   },
   "devDependencies": {
     "@foundryvtt/foundryvtt-cli": "latest"
+  },
+  "allowScripts": {
+    "classic-level@3.0.0": true
   }
 }
