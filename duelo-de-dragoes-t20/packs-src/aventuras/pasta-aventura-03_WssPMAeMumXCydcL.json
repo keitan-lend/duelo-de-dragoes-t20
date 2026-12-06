@@ -1,0 +1,23 @@
+{
+  "_key": "!folders!WssPMAeMumXCydcL",
+  "type": "Adventure",
+  "folder": null,
+  "name": "Aventura 03",
+  "color": "#a51d2d",
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.350",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.015",
+    "createdTime": 1773406521186,
+    "modifiedTime": 1773406521186,
+    "lastModifiedBy": "AmoziAPHzcWuW7cG"
+  },
+  "_id": "WssPMAeMumXCydcL",
+  "sort": 0
+}

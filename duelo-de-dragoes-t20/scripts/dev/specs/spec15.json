@@ -1,0 +1,103 @@
+{
+ "number": 15,
+ "title": "Fortaleza Sanguinária",
+ "pdf": "/tmp/dd3/Revista-Tormenta20 #15/Revista-Tormenta20-15.pdf",
+ "pages": [
+  16,
+  30
+ ],
+ "work": "/tmp/sbh",
+ "creatures": [
+  [
+   "Açucena Arcanista",
+   "acucena"
+  ],
+  [
+   "Akennaris",
+   null
+  ],
+  [
+   "Alastor Vert",
+   null
+  ],
+  [
+   "Dragão Bicéfalo",
+   "dragao-bicefalo"
+  ],
+  [
+   "Necrodraco Galvanizado",
+   "necrodraco-galvanizado"
+  ],
+  [
+   "Ullgrivizztan",
+   "ullgrivizztan"
+  ],
+  [
+   "Golem de Kallyagrai",
+   "golem-de-kallyagrai"
+  ],
+  [
+   "Kallyagrai da Eletricidade",
+   "kallyagrai-da-eletricidade"
+  ],
+  [
+   "Mari Labareda",
+   "mari-labareda"
+  ],
+  [
+   "Mari Lanceira",
+   "mari-labareda"
+  ],
+  [
+   "Mojo’sarindi",
+   "mojo-sarindi"
+  ],
+  [
+   "Sir Daran Jamak",
+   "sir-daran"
+  ]
+ ],
+ "handouts": [
+  [
+   "Carta 1",
+   "carta-1"
+  ],
+  [
+   "Carta 2",
+   "carta-2"
+  ],
+  [
+   "Carta 3",
+   "carta-3"
+  ],
+  [
+   "Carta 4",
+   "carta-4"
+  ],
+  [
+   "Carta 5",
+   "carta-5"
+  ],
+  [
+   "Carta 6",
+   "carta-6"
+  ]
+ ],
+ "maps": [
+  {
+   "name": "Laboratório",
+   "slug": "laboratorio",
+   "file": "/tmp/dd3/Revista-Tormenta20 #15/Extras/Mapas/Laborat#U00f3rio/Laborat#U00f3rio.jpg"
+  },
+  {
+   "name": "Subsolo",
+   "slug": "subsolo",
+   "file": "/tmp/dd3/Revista-Tormenta20 #15/Extras/Mapas/Subsolo/Subsolo.jpg"
+  },
+  {
+   "name": "Térreo",
+   "slug": "terreo",
+   "file": "/tmp/dd3/Revista-Tormenta20 #15/Extras/Mapas/T#U00e9rreo/T#U00e9rreo.jpg"
+  }
+ ]
+}

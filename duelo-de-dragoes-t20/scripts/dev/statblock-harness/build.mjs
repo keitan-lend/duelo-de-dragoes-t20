@@ -10,7 +10,7 @@ const actKey=Object.fromEntries(Object.entries(T20.abilityActivationTypes).map((
 const LABEL=/^(INICIATIVA|DEFESA|PONTOS DE VIDA|PONTOS DE MANA|DESLOCAMENTO|CORPO A CORPO|À DISTÂNCIA|FOR [-–]?\d|PERÍCIAS|EQUIPAMENTO|TESOURO)/;
 function clean(text){
   return text.split('\n').map(l=>{
-    l=l.replace(/\s{3,}\S{1,2}$/,'').replace(/^[-,.a-zA-Z]\s{2,}/,'').replace(/\s{3,}/g,' ').trim();
+    l=l.replace(/\s{3,}\S{1,2}$/,'').replace(/^[-,.a-zA-Z]{1,2}\s{2,}/,'').replace(/\s{3,}/g,' ').trim();
     l=l.replace(/([.)])\s+e\s*$/,'$1').replace(/\[BANDO\]\s*/g,'').replace(/(\d)\.(\d{3})\b/g,'$1$2').replace(/–/g,'-');
     return l;
   }).filter(l=>l.length>2).join('\n');
@@ -34,6 +34,49 @@ function paragraphs(lines){
   return P;
 }
 function newItemBase(tpl){const d=clone(tpl);d._id=rid();delete d.uuid;d.folder=null;d.sort=0;d.ownership={default:0};d.flags=d.flags||{};d._stats={coreVersion:'14.370',systemId:'tormenta20',systemVersion:'1.6.7'};d.effects=(d.effects||[]).map(e=>{const x=clone(e);x._id=rid();delete x._key;delete x._stats;x.origin=null;return x;});return d;}
+
+const LABEL_T=/^(Iniciativa\s+[+-]?\d|Defesa\s+\d|Pontos de Vida\s+\d|Pontos de Mana\s+\d|Deslocamento\b|Corpo a Corpo\b|À Distância\b|For\s+[-—–\d]|Perícias\b|Equipamento\b|Tesouro\b)/i;
+const STARTERS=new Set(['Uma','Um','O','A','Os','As','Quando','Se','Sempre','Você','Ela','Ele','Eles','Elas','Enquanto','Ao','No','Na','Nos','Nas','Em','Pode','Seu','Sua','Seus','Suas','Cada','Todo','Toda','Esta','Este','Essa','Esse','Como','Para','Por','Durante','Dois','Duas','Três','Qualquer','Caso','Após','Antes','Quem','Sob','Ganha','Recebe','Usa','Pelo','Pela','De']);
+const CONN=new Set(['de','da','do','das','dos','e','em','com','para','por','ao','à','a','o']);
+const ABIL_NAMES=new Set([...PACKS['habilidades-de-criaturas'],...PACKS['poderes']].map(i=>slugN(i.name)));
+function titleHeading(line,own){
+  const tok=line.split(/\s+/); const ownW=new Set(own.split(/\s+/).map(w=>w.toLowerCase()));
+  let i=0; const H=[]; let paren=null;
+  while(i<tok.length){
+    const w=tok[i];
+    if(w.startsWith('(')){ let j=i,s=''; while(j<tok.length){ s+=(s?' ':'')+tok[j]; if(tok[j].includes(')')) break; j++; } paren=s; i=j+1; break; }
+    if(/^[A-ZÀ-Ú][A-Za-zÀ-úçÇ’'\-]*$/.test(w)){ H.push(w); i++; }
+    else if(CONN.has(w) && H.length && i+1<tok.length && /^[A-ZÀ-Ú]/.test(tok[i+1])){ H.push(w); i++; }
+    else break;
+  }
+  if(!H.length) return null;
+  const next=tok[i];
+  let h=[...H];
+  if(!paren){
+    // tira palavras iniciais de frase / nome da própria criatura do fim do título
+    while(h.length>1 && (STARTERS.has(h[h.length-1]) || ownW.has(h[h.length-1].toLowerCase()))) h.pop();
+    if(h.length===H.length) return null;                 // nada sobrou como "início de frase": não é título
+    if(h.length<2 && !ABIL_NAMES.has(slugN(h.join(' ')))) return null;
+    const restStart=H.slice(h.length).join(' ')+(next?' '+tok.slice(i).join(' '):'');
+    return {heading:h.join(' '),paren:null,rest:(H.slice(h.length).join(' ')+' '+tok.slice(i).join(' ')).trim()};
+  }
+  return {heading:h.join(' '),paren,rest:tok.slice(i).join(' ')};
+}
+function paragraphsTitle(lines,own){
+  const P=[]; let cur=null; let seenLabel=false; let seenMagias=false;
+  for(const raw of lines){
+    const l=raw.trim(); if(!l) continue;
+    if(LABEL_T.test(l)){ seenLabel=true; cur={kind:'label',text:l}; P.push(cur); continue; }
+    if(/^Magias\b/.test(l)&&seenLabel){ cur={kind:'magias',text:l}; seenMagias=true; P.push(cur); continue; }
+    if(/^•\s/.test(l)&&seenMagias){ cur={kind:'spell',text:l}; P.push(cur); continue; }
+    if(!seenLabel){ cur={kind:'head',text:l}; P.push(cur); continue; }
+    const th=cur&&['label','magias','spell','ability'].includes(cur.kind)?titleHeading(l,own):null;
+    if(th && !(cur&&cur.kind==='label'&&/^(Perícias|Equipamento|Tesouro|For)\b/i.test(cur.text))){ cur={kind:'ability',text:`${th.heading.toUpperCase()}${th.paren?' '+th.paren:''} ${th.rest}`.trim()}; P.push(cur); continue; }
+    if(cur){ cur.text+=(/-$/.test(cur.text)?'':' ')+l; if(/-$/.test(cur.text)) cur.text=cur.text.slice(0,-1); }
+  }
+  return P;
+}
+
 const GENERIC=PACKS['habilidades-de-criaturas'].find(i=>i.name==='Agarrar Aprimorado')||PACKS['poderes'][0];
 function findPack(packs,name){const s=slugN(name);for(const p of packs){const f=p.find(i=>slugN(i.name)===s);if(f)return f;}return null;}
 function mkAbility(heading,paren,body){
@@ -94,13 +137,26 @@ function fallbackWeapons(line,s,parser,items){
 
 export async function buildActor(block,opts={}){
   const lines=clean(block.text).split('\n');
-  const P=paragraphs(lines);
+  const upper=/^INICIATIVA/m.test(lines.join('\n'));
+  const P=upper?paragraphs(lines):paragraphsTitle(lines,block.name);
+  { // descarta tudo depois da linha de Tesouro (texto narrativo que o extrator pode ter trazido) e corta no primeiro ponto final
+    const ti=P.findIndex(p=>p.kind==='label'&&/^Tesouro\b/i.test(p.text));
+    if(ti>=0){ P.length=ti+1; let depth=0,cut=-1; const t=P[ti].text; for(let k=0;k<t.length;k++){ const ch=t[k]; if(ch==='(')depth++; else if(ch===')')depth--; else if(ch==='.'&&depth===0){cut=k;break;} } if(cut>0) P[ti].text=t.slice(0,cut+1); }
+  }
   const struct=P.filter(p=>['head','label'].includes(p.kind)).map(p=>p.text);
   const r=await parse(struct.join('\n'));
   const s=r.schema, log=r.log.filter(l=>!l.success&&!/Imunidades|Armas|Deslocamentos/.test(l.message)).map(l=>l.message);
   // movimento: primeiro "Deslocamento"
-  const mv=struct.find(l=>/^DESLOCAMENTO/i.test(l)); 
-  if(mv){ const w=mv.match(/(\d+(?:,\d+)?)m/); if(w) s.attributes.movement.walk.base=Math.round(parseFloat(w[1].replace(',','.'))); const o=(k,re)=>{const x=mv.match(re); if(x) s.attributes.movement[k].base=Math.round(parseFloat(x[1].replace(',','.')));}; o('fly',/voo\s+(\d+(?:,\d+)?)m/i); o('swim',/nata[çc][ãa]o\s+(\d+(?:,\d+)?)m/i); o('climb',/escalada\s+(\d+(?:,\d+)?)m/i); o('burrow',/escava[çc][ãa]o\s+(\d+(?:,\d+)?)m/i);}
+  const mv=struct.find(l=>/^DESLOCAMENTO/i.test(l));
+  if(mv){
+    const mov=s.attributes.movement; for(const k of ['walk','fly','swim','climb','burrow']) if(mov[k]) mov[k].base=0;
+    for(const seg of mv.replace(/^DESLOCAMENTO\s*/i,'').split(/,\s*/)){
+      const m=seg.match(/(\d+(?:,\d+)?)\s*m/); if(!m) continue; const v=Math.round(parseFloat(m[1].replace(',','.')));
+      const k=/voo/i.test(seg)?'fly':/nata[çc][ãa]o/i.test(seg)?'swim':/escalada/i.test(seg)?'climb':/escava/i.test(seg)?'burrow':'walk';
+      if(mov[k]) mov[k].base=v;
+    }
+  }
+  if(block.nd && /^S\+?$/i.test(block.nd)) s.attributes.nd=block.nd.toUpperCase();   // ND S e S+ (dragões-reis)
   const items=[...r.items];
   const defLine=struct.find(l=>/^DEFESA/i.test(l)); if(defLine) parseResist(defLine,s,log);
   const atkLines=struct.filter(l=>/^(CORPO A CORPO|À DISTÂNCIA)/i.test(l)); if(!items.some(i=>i.type==='arma')) for(const l of atkLines) fallbackWeapons(l,s,r.parser,items);
@@ -117,7 +173,10 @@ export async function buildActor(block,opts={}){
     }
   }
   for(let k=items.length-1;k>=0;k--){ if(/^(Perícias|Equipamento|Tesouro|Magias|Deslocamento|Defesa|Iniciativa|Pontos)/i.test(items[k].name)) items.splice(k,1); else if(items[k].type==='arma') items[k].name=items[k].name.charAt(0).toUpperCase()+items[k].name.slice(1); }
-  const imgPath=`modules/duelo-de-dragoes-t20/assets/aventura-${String(opts.adv).padStart(2,'0')}/tokens/${opts.token||slugN(block.name)}.webp`;
+  { // limite de tesouros: texto narrativo que escapou do corte não deve virar itens
+    const ts=items.filter(i=>i.type==='tesouro'); if(ts.length>3) for(const t of ts.slice(3)) items.splice(items.indexOf(t),1); }
+  const tk=opts.token;
+  const imgPath=(tk===null||tk===''||tk===undefined&&false)?'icons/svg/mystery-man.svg':(tk&&tk.includes('/'))?`modules/duelo-de-dragoes-t20/assets/${tk}.webp`:`modules/duelo-de-dragoes-t20/assets/aventura-${String(opts.adv).padStart(2,'0')}/tokens/${tk||slugN(block.name)}.webp`;
   const size=s.tracos.tamanho; const dim={min:0.5,peq:0.8,med:1,gra:2,eno:3,col:4}[size]||1;
   const tok=clone(TOKEN); tok.name=block.name; tok.texture={...(tok.texture||{}),src:imgPath}; tok.width=dim; tok.height=dim; tok.actorLink=false; tok.disposition=-1;
   const actor={_id:rid(),name:block.name,type:'npc',img:imgPath,system:s,items:items.map((i,k)=>({...i,sort:(k+1)*100000})),effects:[],folder:opts.folder||null,sort:0,flags:{},ownership:{default:0},prototypeToken:tok,_stats:{coreVersion:'14.370',systemId:'tormenta20',systemVersion:'1.6.7'}};
@@ -125,7 +184,7 @@ export async function buildActor(block,opts={}){
 }
 if(process.argv[2]){
   const blocks=JSON.parse(fs.readFileSync(process.argv[2],'utf8')); const out=[];
-  for(const b of blocks){ const {actor,log,notes}=await buildActor(b,{adv:11});
+  for(const b of blocks){ const {actor,log,notes}=await buildActor(b,{adv:Number(process.argv[4]||11),token:b.token});
     const s=actor.system; const byType={}; for(const i of actor.items) byType[i.type]=(byType[i.type]||0)+1;
     console.log(`${b.name.padEnd(30)} ND ${String(s.attributes.nd).padEnd(3)} PV ${String(s.attributes.pv.max).padEnd(4)} PM ${String(s.attributes.pm.max).padEnd(3)} Def.base ${String(s.attributes.defesa.base).padEnd(3)} CD ${String(s.attributes.cd).padEnd(3)} walk ${s.attributes.movement.walk.base} fly ${s.attributes.movement.fly.base} | itens ${JSON.stringify(byType)} | falhas: ${log.join('; ')||'—'} ${notes.length?'| '+notes.join('; '):''}`);
     out.push(actor); }

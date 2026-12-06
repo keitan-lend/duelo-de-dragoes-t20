@@ -1,3 +1,5 @@
+> **Situação:** as aventuras 1 a 10 foram refeitas a partir das revistas (veja `REVISAR.md`). As fichas com bloco de estatística foram regeneradas com o parser do sistema, o que já inclui as faltas e os nomes oficiais listados abaixo (Cultistas na 02, Nita e Trobo na 03, Sir Aegoron na 06, Uriel e Serpes na 07, Dame Lia nas 08 a 10, Acácia, Alvólis, Ária e Capitão Tabalinn na 09, Mari Labareda completa na 10, nomes oficiais na 05 e grafias da 10). Os tokens agora são locais (`assets/`), com cenas e handouts por aventura. Itens que continuam pendentes estão em `REVISAR.md`.
+
 # Correções do compêndio existente (aventuras 01–10)
 
 Levantadas a partir do módulo original (Foundry 13.350 / Tormenta20 1.5.015) e conferidas com os PDFs das revistas 1 a 10 e com as pastas de tokens e handouts.

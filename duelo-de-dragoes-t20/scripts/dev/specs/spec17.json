@@ -1,0 +1,95 @@
+{
+ "number": 17,
+ "title": "O Rei, a Rainha e o Intruso",
+ "pdf": "/tmp/dd4/Revista-Tormenta20 #17/RT20-17.pdf",
+ "pages": [
+  14,
+  30
+ ],
+ "work": "/tmp/sbh",
+ "creatures": [
+  [
+   "Alto Clérigo de Kallyadranoch",
+   "alto-clerigo-de-kallyadranoch"
+  ],
+  [
+   "Dracomante Superior",
+   "dracomante-superior"
+  ],
+  [
+   "Dragão Venerável do Gelo",
+   "dragao-veneravel-do-gelo"
+  ],
+  [
+   "Edauros (Simulacro)",
+   "edauros"
+  ],
+  [
+   "Gigantes do Gelo",
+   "pelotao-de-gigantes-do-gelo"
+  ],
+  [
+   "Lyuba",
+   "lyuba"
+  ],
+  [
+   "Manada de Minotauros",
+   "manada-de-minotauros"
+  ],
+  [
+   "Hip Higgarin",
+   "hip"
+  ],
+  [
+   "Vitrúvio",
+   "vitruvio"
+  ],
+  [
+   "Tannara",
+   "tannara"
+  ],
+  [
+   "Thalassa",
+   "thalassa"
+  ],
+  [
+   "Verme do Gelo (Larva)",
+   "verme-do-gelo-larva"
+  ]
+ ],
+ "handouts": [
+  [
+   "Dragão Venerável do Gelo",
+   "dragao-veneravel-do-gelo"
+  ],
+  [
+   "Gigante de Gelo",
+   "gigante-de-gelo"
+  ],
+  [
+   "Lyuba",
+   "lyuba"
+  ],
+  [
+   "Vitrúvio",
+   "vitruvio"
+  ]
+ ],
+ "maps": [
+  {
+   "name": "Clareira",
+   "slug": "clareira",
+   "file": "/tmp/dd4/Revista-Tormenta20 #17/Mapas/Clareira.jpg"
+  },
+  {
+   "name": "Entrada do Acampamento",
+   "slug": "entrada-acampamento",
+   "file": "/tmp/dd4/Revista-Tormenta20 #17/Mapas/Entrada acampamento.jpg"
+  },
+  {
+   "name": "Trilha",
+   "slug": "trilha",
+   "file": "/tmp/dd4/Revista-Tormenta20 #17/Mapas/Trilha.jpg"
+  }
+ ]
+}

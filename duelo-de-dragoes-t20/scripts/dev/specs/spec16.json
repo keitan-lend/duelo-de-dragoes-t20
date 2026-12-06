@@ -1,0 +1,78 @@
+{
+ "number": 16,
+ "title": "Coroa de Fogo",
+ "pdf": "/tmp/dd4/Revista-Tormenta20 #16/Revista-Tormenta20-16.pdf",
+ "pages": [
+  14,
+  28
+ ],
+ "work": "/tmp/sbh",
+ "skip": [
+  0
+ ],
+ "creatures": [
+  [
+   "Khirollandra",
+   "khirollandra"
+  ],
+  [
+   "Sckhar (Dragão-Rei do Fogo)",
+   "sckhar-dragao-ameaca"
+  ],
+  [
+   "Stridnix",
+   "stridnix"
+  ],
+  [
+   "Vorgorr",
+   "vorgorr"
+  ],
+  [
+   "Mestre Assassino",
+   "mestre-assassino"
+  ],
+  [
+   "Bando de Mestres Assassinos",
+   "mestre-assassino"
+  ],
+  [
+   "Zannis",
+   "zannis"
+  ]
+ ],
+ "handouts": [
+  [
+   "Dia do Tributo",
+   "dia-do-tributo"
+  ],
+  [
+   "Mestre Assassino",
+   "mestre-assasino"
+  ],
+  [
+   "Vorgorr",
+   "vogorr"
+  ],
+  [
+   "Zannis",
+   "zannis"
+  ]
+ ],
+ "maps": [
+  {
+   "name": "Praça",
+   "slug": "praca",
+   "file": "/tmp/dd4/Revista-Tormenta20 #16/_x_Extras-20250624T145758Z-1-001/Extras/Mapas/Pra#U00e7a.jpg"
+  },
+  {
+   "name": "Ruas",
+   "slug": "ruas",
+   "file": "/tmp/dd4/Revista-Tormenta20 #16/_x_Extras-20250624T145758Z-1-001/Extras/Mapas/Ruas.jpg"
+  },
+  {
+   "name": "Sala do Trono",
+   "slug": "sala-do-trono",
+   "file": "/tmp/dd4/Revista-Tormenta20 #16/_x_Extras-20250624T145758Z-1-001/Extras/Mapas/Sala do Trono.jpg"
+  }
+ ]
+}
