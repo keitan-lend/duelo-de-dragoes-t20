@@ -1995,6 +1995,118 @@
     "origem": "RT20 15 - Ullgrivizztan.png"
   },
   {
+    "aventura": 16,
+    "tipo": "handouts",
+    "nome": "dia-do-tributo",
+    "arquivo": "assets/aventura-16/handouts/dia-do-tributo.webp",
+    "origem": "RT20 16 - Dia do Tributo.png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "handouts",
+    "nome": "mestre-assasino",
+    "arquivo": "assets/aventura-16/handouts/mestre-assasino.webp",
+    "origem": "RT20 16 - Mestre Assasino.png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "handouts",
+    "nome": "vogorr",
+    "arquivo": "assets/aventura-16/handouts/vogorr.webp",
+    "origem": "RT20 16 - Vogorr.png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "handouts",
+    "nome": "zannis",
+    "arquivo": "assets/aventura-16/handouts/zannis.webp",
+    "origem": "RT20 16 - Zannis.png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "mapas",
+    "nome": "praca",
+    "arquivo": "assets/aventura-16/mapas/praca.webp",
+    "origem": "Praça.jpg",
+    "grade": {
+      "size": 299.4,
+      "offset_x": 76.5,
+      "offset_y": 178.5,
+      "width": 2539,
+      "height": 3366
+    }
+  },
+  {
+    "aventura": 16,
+    "tipo": "mapas",
+    "nome": "ruas",
+    "arquivo": "assets/aventura-16/mapas/ruas.webp",
+    "origem": "Ruas.jpg"
+  },
+  {
+    "aventura": 16,
+    "tipo": "mapas",
+    "nome": "sala-do-trono",
+    "arquivo": "assets/aventura-16/mapas/sala-do-trono.webp",
+    "origem": "Sala do Trono.jpg"
+  },
+  {
+    "aventura": 16,
+    "tipo": "tokens",
+    "nome": "khirollandra",
+    "arquivo": "assets/aventura-16/tokens/khirollandra.webp",
+    "origem": "RT20 13 - Khirollandra.png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "tokens",
+    "nome": "mestre-assassino",
+    "arquivo": "assets/aventura-16/tokens/mestre-assassino.webp",
+    "origem": "RT20 16 - Mestre Assassino.png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "tokens",
+    "nome": "sckhar-dragao-aliado",
+    "arquivo": "assets/aventura-16/tokens/sckhar-dragao-aliado.webp",
+    "origem": "RT20 16 - Sckhar (dragão - aliado).png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "tokens",
+    "nome": "sckhar-dragao-ameaca",
+    "arquivo": "assets/aventura-16/tokens/sckhar-dragao-ameaca.webp",
+    "origem": "RT20 16 - Sckhar (dragão - ameaça).png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "tokens",
+    "nome": "sckhar-elfo",
+    "arquivo": "assets/aventura-16/tokens/sckhar-elfo.webp",
+    "origem": "RT20 16 - Sckhar (elfo).png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "tokens",
+    "nome": "stridnix",
+    "arquivo": "assets/aventura-16/tokens/stridnix.webp",
+    "origem": "RT20 13 - Stridnix.png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "tokens",
+    "nome": "vorgorr",
+    "arquivo": "assets/aventura-16/tokens/vorgorr.webp",
+    "origem": "RT20 16 - Vorgorr.png"
+  },
+  {
+    "aventura": 16,
+    "tipo": "tokens",
+    "nome": "zannis",
+    "arquivo": "assets/aventura-16/tokens/zannis.webp",
+    "origem": "RT20 16 - Zannis.png"
+  },
+  {
     "aventura": 17,
     "tipo": "handouts",
     "nome": "dragao-veneravel-do-gelo",
@@ -2182,6 +2294,293 @@
     "nome": "vitruvio",
     "arquivo": "assets/aventura-17/tokens/vitruvio.webp",
     "origem": "RT20 17 - Vitrúvio.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "handouts",
+    "nome": "cardume-de-mega-selakos",
+    "arquivo": "assets/aventura-18/handouts/cardume-de-mega-selakos.webp",
+    "origem": "RT20 18 - Cardume de Mega Selakos.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "handouts",
+    "nome": "dragao-veneravel-da-ruina",
+    "arquivo": "assets/aventura-18/handouts/dragao-veneravel-da-ruina.webp",
+    "origem": "RT20 18 - Dragão Venerável da Ruína.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "handouts",
+    "nome": "montanha-da-tempestade",
+    "arquivo": "assets/aventura-18/handouts/montanha-da-tempestade.webp",
+    "origem": "RT20 18 - Montanha da Tempestade.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "mapas",
+    "nome": "fundo-do-mar",
+    "arquivo": "assets/aventura-18/mapas/fundo-do-mar.webp",
+    "origem": "Fundo do mar.jpg",
+    "grade": {
+      "size": 299.5,
+      "offset_x": 69.0,
+      "offset_y": 184.0,
+      "width": 2539,
+      "height": 3366
+    }
+  },
+  {
+    "aventura": 18,
+    "tipo": "mapas",
+    "nome": "orla",
+    "arquivo": "assets/aventura-18/mapas/orla.webp",
+    "origem": "Orla.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 69.0,
+      "offset_y": 184.0,
+      "width": 2539,
+      "height": 3366
+    }
+  },
+  {
+    "aventura": 18,
+    "tipo": "mapas",
+    "nome": "pico",
+    "arquivo": "assets/aventura-18/mapas/pico.webp",
+    "origem": "Pico.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 69.0,
+      "offset_y": 184.0,
+      "width": 2539,
+      "height": 3366
+    }
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "benthos",
+    "arquivo": "assets/aventura-18/tokens/benthos.webp",
+    "origem": "RT20 18 - Benthos.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "cardume-de-mega-selakos",
+    "arquivo": "assets/aventura-18/tokens/cardume-de-mega-selakos.webp",
+    "origem": "RT20 18 - Cardume de Mega Selakos.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "cavaleiro-de-kally",
+    "arquivo": "assets/aventura-18/tokens/cavaleiro-de-kally.webp",
+    "origem": "RT20 18 - Cavaleiro de Kally.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "colosso-supremo",
+    "arquivo": "assets/aventura-18/tokens/colosso-supremo.webp",
+    "origem": "RT20 18 - Colosso Supremo.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "dame-lia",
+    "arquivo": "assets/aventura-18/tokens/dame-lia.webp",
+    "origem": "RT20 18 - Dame Lia.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "dennis-stramm",
+    "arquivo": "assets/aventura-18/tokens/dennis-stramm.webp",
+    "origem": "RT20 18 - Dennis Stramm.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "dragao-veneravel-da-ruina",
+    "arquivo": "assets/aventura-18/tokens/dragao-veneravel-da-ruina.webp",
+    "origem": "RT20 18 - Dragão Venerável da Ruína.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "dragao-veneravel-dos-recifes",
+    "arquivo": "assets/aventura-18/tokens/dragao-veneravel-dos-recifes.webp",
+    "origem": "RT20 18 - Dragão Venerável dos Recifes.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "hanalendariana",
+    "arquivo": "assets/aventura-18/tokens/hanalendariana.webp",
+    "origem": "RT20 18 - Hanalendariana.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "hydora",
+    "arquivo": "assets/aventura-18/tokens/hydora.webp",
+    "origem": "RT20 18 - Hydora.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "lauss",
+    "arquivo": "assets/aventura-18/tokens/lauss.webp",
+    "origem": "RT20 18 - Lauss.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "sir-aegoron",
+    "arquivo": "assets/aventura-18/tokens/sir-aegoron.webp",
+    "origem": "RT20 18 - Sir Aegoron.png"
+  },
+  {
+    "aventura": 18,
+    "tipo": "tokens",
+    "nome": "soldado-superior",
+    "arquivo": "assets/aventura-18/tokens/soldado-superior.webp",
+    "origem": "RT20 18 - Soldado Superior.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "handouts",
+    "nome": "cena-da-caverna",
+    "arquivo": "assets/aventura-19/handouts/cena-da-caverna.webp",
+    "origem": "RT20 19 - Cena da Caverna.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "handouts",
+    "nome": "koivus",
+    "arquivo": "assets/aventura-19/handouts/koivus.webp",
+    "origem": "RT20 19 - Koivus.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "handouts",
+    "nome": "saragi",
+    "arquivo": "assets/aventura-19/handouts/saragi.webp",
+    "origem": "RT20 19 - Saragi.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "handouts",
+    "nome": "verme-do-pantano",
+    "arquivo": "assets/aventura-19/handouts/verme-do-pantano.webp",
+    "origem": "RT20 19 - Verme do Pantano.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "mapas",
+    "nome": "covil1",
+    "arquivo": "assets/aventura-19/mapas/covil1.webp",
+    "origem": "Covil1.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 69.0,
+      "offset_y": 184.0,
+      "width": 2539,
+      "height": 3366
+    }
+  },
+  {
+    "aventura": 19,
+    "tipo": "mapas",
+    "nome": "floresta",
+    "arquivo": "assets/aventura-19/mapas/floresta.webp",
+    "origem": "Floresta.jpg",
+    "grade": {
+      "size": 299.9,
+      "offset_x": 69.0,
+      "offset_y": 88.0,
+      "width": 2539,
+      "height": 3174
+    }
+  },
+  {
+    "aventura": 19,
+    "tipo": "mapas",
+    "nome": "pantano",
+    "arquivo": "assets/aventura-19/mapas/pantano.webp",
+    "origem": "Pantano.jpg",
+    "grade": {
+      "size": 299.6,
+      "offset_x": 69.0,
+      "offset_y": 88.0,
+      "width": 2539,
+      "height": 3174
+    }
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "horda-de-lacedons",
+    "arquivo": "assets/aventura-19/tokens/horda-de-lacedons.webp",
+    "origem": "RT20 19 - Horda de Lacedons.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "koivus-aliado",
+    "arquivo": "assets/aventura-19/tokens/koivus-aliado.webp",
+    "origem": "RT20 19 - Koivus (aliado).png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "koivus-ameaca",
+    "arquivo": "assets/aventura-19/tokens/koivus-ameaca.webp",
+    "origem": "RT20 19 - Koivus (ameaça).png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "mzzileyn",
+    "arquivo": "assets/aventura-19/tokens/mzzileyn.webp",
+    "origem": "RT20 19 - Mzzileyn.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "razza-khan",
+    "arquivo": "assets/aventura-19/tokens/razza-khan.webp",
+    "origem": "RT20 19 - Razza_khan.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "saragi-aliado",
+    "arquivo": "assets/aventura-19/tokens/saragi-aliado.webp",
+    "origem": "RT20 19 - Saragi (aliado).png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "saragi-ameaca",
+    "arquivo": "assets/aventura-19/tokens/saragi-ameaca.webp",
+    "origem": "RT20 19 - Saragi (ameaça).png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "verme-do-pantano",
+    "arquivo": "assets/aventura-19/tokens/verme-do-pantano.webp",
+    "origem": "RT20 19 - Verme do Pântano.png"
+  },
+  {
+    "aventura": 19,
+    "tipo": "tokens",
+    "nome": "zadbblein",
+    "arquivo": "assets/aventura-19/tokens/zadbblein.webp",
+    "origem": "RT20 19 - Zadbblein.png"
   },
   {
     "aventura": 20,
