@@ -2,11 +2,11 @@
   "_key": "!adventures!0LcvlLdyZwHf966G",
   "name": "Bruma Ardente",
   "img": null,
-  "caption": "",
-  "description": "",
+  "caption": "Revista T20, Edição 11, Duelo de Dragões - Bruma Ardente",
+  "description": "<p style=\"text-align:justify\">Bruma Ardente é a continuação da nossa campanha Duelo de Dragões, dividida em quatro partes. Os heróis viajam de Tyros até a cidade de Thenarallan, na fronteira de Sckharshantallas, por um caminho cheio de perigos que começa com o ataque de um ginete de serpe e sua revoada. Ela é projetada para quatro personagens de 11º nível, mas pode ser ajustada para grupos maiores ou menores (veja a caixa “Equilíbrio”, na p. 7).</p>",
   "actors": [
     {
-      "_id": "X5ab9XCyP7TEzj3U",
+      "_id": "1eqFawtAS5eB9syH",
       "name": "Ginete de Serpe",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/ginete-de-serpe.webp",
@@ -1119,7 +1119,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1230,7 +1230,7 @@
       }
     },
     {
-      "_id": "RPGExaRf1OLDRoQv",
+      "_id": "ptm5X8d9zgOBW1UQ",
       "name": "Revoada de Serpes",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/revoada-de-serpes.webp",
@@ -2557,7 +2557,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -2668,7 +2668,7 @@
       }
     },
     {
-      "_id": "OiQt29LBV4wmiGSS",
+      "_id": "gR2okAm3oNbDNe6t",
       "name": "Bando de Rebeldes",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/bando-de-rebeldes.webp",
@@ -4403,7 +4403,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -4514,7 +4514,7 @@
       }
     },
     {
-      "_id": "1yvRPPZtO5W3FVQ3",
+      "_id": "fMtzxGVonHqLAj2S",
       "name": "Rebelde da Bruma",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/rebelde-da-bruma.webp",
@@ -6168,7 +6168,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -6279,7 +6279,7 @@
       }
     },
     {
-      "_id": "Xukw2rN8kn0OLOB3",
+      "_id": "1cgx1NEwjNYwWAS8",
       "name": "Clériga de Kallyadranoch",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/cleriga-de-kallyadranoch.webp",
@@ -10559,7 +10559,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -10670,7 +10670,7 @@
       }
     },
     {
-      "_id": "HTwwdQKUJtk88xXi",
+      "_id": "X42uWu83KlfK2ZEg",
       "name": "Kallyanach Ceifador",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/kallyanach-ceifador.webp",
@@ -12146,7 +12146,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -12257,7 +12257,7 @@
       }
     },
     {
-      "_id": "VTVupToWkHGklohs",
+      "_id": "kMvcJ288H9FHoUFf",
       "name": "Kallyagrai do Fogo Inferior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/kallyagrai-do-fogo-inferior.webp",
@@ -13368,7 +13368,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -13479,7 +13479,7 @@
       }
     },
     {
-      "_id": "ZhHN1YsuUUsKzeDw",
+      "_id": "NZGaMFXKdVA26LXR",
       "name": "Kallyagrai do Fogo Superior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/kallyagrai-do-fogo-superior.webp",
@@ -14655,7 +14655,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14766,7 +14766,7 @@
       }
     },
     {
-      "_id": "aPEkekAUeWSKw17R",
+      "_id": "7KbrkN8O0vxQUuoE",
       "name": "Kallyagrai do Veneno Superior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/kallyagrai-do-veneno-superior.webp",
@@ -16143,7 +16143,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -16254,7 +16254,7 @@
       }
     },
     {
-      "_id": "HWLqPxUXuJ8aUgR7",
+      "_id": "EncOiqChLSf567M7",
       "name": "Khirollandra",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/khirollandra.webp",
@@ -17507,7 +17507,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -17618,7 +17618,7 @@
       }
     },
     {
-      "_id": "BGSvjGThWevszJqH",
+      "_id": "gnd3CNLewgTzgEfz",
       "name": "Mari Labareda",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/mari-labareda.webp",
@@ -18996,7 +18996,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -19107,7 +19107,7 @@
       }
     },
     {
-      "_id": "YECr9cWaneMvYumQ",
+      "_id": "V7ekz6QNjb7hra8O",
       "name": "Stridnix",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/stridnix.webp",
@@ -20075,7 +20075,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -20186,7 +20186,7 @@
       }
     },
     {
-      "_id": "E8B6D8XYqHtN9GFa",
+      "_id": "DHuUNA76BUU9qTNo",
       "name": "Trishantyr",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-11/tokens/trishantyr.webp",
@@ -22264,7 +22264,7 @@
         }
       ],
       "effects": [],
-      "folder": "vQRgCjO79Kl9r3cx",
+      "folder": "WBXZeWCNd4ywCMKu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -22420,7 +22420,7 @@
           }
         }
       ],
-      "folder": "oPlPQ4tjFDDYAMDp",
+      "folder": "hYJ7w7TLLzmSpOCu",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -22480,7 +22480,7 @@
           }
         }
       ],
-      "folder": "oPlPQ4tjFDDYAMDp",
+      "folder": "hYJ7w7TLLzmSpOCu",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -22540,7 +22540,7 @@
           }
         }
       ],
-      "folder": "oPlPQ4tjFDDYAMDp",
+      "folder": "hYJ7w7TLLzmSpOCu",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -22600,7 +22600,7 @@
           }
         }
       ],
-      "folder": "oPlPQ4tjFDDYAMDp",
+      "folder": "hYJ7w7TLLzmSpOCu",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -22621,7 +22621,7 @@
   ],
   "scenes": [
     {
-      "folder": "EMiaCsoYiCpHcRb8",
+      "folder": "4vd1Tupl5A9KqI9W",
       "name": "Acampamento",
       "navigation": false,
       "thumb": null,
@@ -22777,7 +22777,7 @@
       }
     },
     {
-      "folder": "EMiaCsoYiCpHcRb8",
+      "folder": "4vd1Tupl5A9KqI9W",
       "name": "Masmorra",
       "navigation": false,
       "thumb": null,
@@ -22933,7 +22933,7 @@
       }
     },
     {
-      "folder": "EMiaCsoYiCpHcRb8",
+      "folder": "4vd1Tupl5A9KqI9W",
       "name": "Templo",
       "navigation": false,
       "thumb": null,
@@ -23100,7 +23100,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "nmwWPjxCfUG8lf4M",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -23118,55 +23162,11 @@
     },
     {
       "type": "Actor",
-      "folder": "nmwWPjxCfUG8lf4M",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "11 - Bruma Ardente",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "vQRgCjO79Kl9r3cx",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "Esw3tniOHLD9w4Bh",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "Esw3tniOHLD9w4Bh",
-      "name": "11 - Bruma Ardente",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "EMiaCsoYiCpHcRb8",
+      "_id": "WBXZeWCNd4ywCMKu",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -23184,13 +23184,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "11 - Bruma Ardente",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "k0MTmy6vkxNNRGJV",
+      "_id": "hYJ7w7TLLzmSpOCu",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -23205,12 +23205,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "k0MTmy6vkxNNRGJV",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "11 - Bruma Ardente",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "oPlPQ4tjFDDYAMDp",
+      "_id": "4vd1Tupl5A9KqI9W",
       "description": "",
       "sort": 100000,
       "flags": {},

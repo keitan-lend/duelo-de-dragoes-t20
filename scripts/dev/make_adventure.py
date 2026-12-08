@@ -62,7 +62,7 @@ def journal(nome, slugname, i):
         "ownership": {"default": 0}, "flags": {}, "_stats": copy.deepcopy(STATS)}
 journals = [journal(n, s, i) for i, (n, s) in enumerate(cfg['handouts'])]
 aid = stable('aventura', N); doc = copy.deepcopy(adv)
-doc.update({'_id': aid, '_key': f'!adventures!{aid}', 'name': TITLE, 'img': None, 'caption': '', 'description': '', 'folder': pid, 'sort': 0,
+doc.update({'_id': aid, '_key': f'!adventures!{aid}', 'name': TITLE, 'img': None, 'caption': f'Revista T20, Edição {NN}, Duelo de Dragões - {TITLE}', 'description': '<p style="text-align:justify">' + json.load(open(Path(__file__).resolve().parent / 'specs' / 'resumos.json', encoding='utf-8')).get(str(N), '') + '</p>', 'folder': pid, 'sort': 0,
     'actors': actors, 'scenes': scenes, 'journal': journals, 'items': [], 'tables': [], 'macros': [], 'cards': [], 'playlists': [], 'combats': [], 'folders': folders})
 doc['_stats'] = copy.deepcopy(STATS)
 slug = ''.join(c if c.isalnum() else '-' for c in TITLE.lower().encode('ascii', 'ignore').decode()).strip('-')

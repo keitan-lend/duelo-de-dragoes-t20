@@ -2,11 +2,11 @@
   "_key": "!adventures!xx3DJSNLWUPmUEhJ",
   "name": "Das Nuvens para o Mar",
   "img": null,
-  "caption": "",
-  "description": "",
+  "caption": "Revista T20, Edição 18, Duelo de Dragões - Das Nuvens para o Mar",
+  "description": "<p style=\"text-align:justify\">Das Nuvens para o Mar é a continuação da campanha Duelo de Dragões, com bastante interação social e combate, e alguns momentos de exploração. Os heróis voltam a Monteclaro, lar dos cavaleiros cerúleos, e ficam cara a cara com mais dois Dragões-Reais.</p>",
   "actors": [
     {
-      "_id": "wspfox5VjVNHvWyF",
+      "_id": "Zpf1U5ZlVScnPSok",
       "name": "Benthos (Dragão-Rei dos Mares)",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-18/tokens/benthos.webp",
@@ -1862,7 +1862,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1973,7 +1973,7 @@
       }
     },
     {
-      "_id": "e6nUQbgdmAALT9d8",
+      "_id": "9UB5168XU5ztyYrG",
       "name": "Cavaleiro de Kallyadranoch",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-18/tokens/cavaleiro-de-kally.webp",
@@ -3408,7 +3408,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -3519,7 +3519,7 @@
       }
     },
     {
-      "_id": "fS6GbUOOXRvf33X6",
+      "_id": "YYFJE83TwH0TjuIe",
       "name": "Dragão Venerável da Ruína",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-18/tokens/dragao-veneravel-da-ruina.webp",
@@ -4904,7 +4904,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -5015,7 +5015,7 @@
       }
     },
     {
-      "_id": "fz9ASXdUgVnGGFpJ",
+      "_id": "jnzPdkKQeirj40rr",
       "name": "Dragão Venerável dos Recifes",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-18/tokens/dragao-veneravel-dos-recifes.webp",
@@ -8926,7 +8926,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -9037,7 +9037,7 @@
       }
     },
     {
-      "_id": "chb0r56OYZz2sX0D",
+      "_id": "IvjTO1pD88SkM6R3",
       "name": "Horda de Kallyagrai da Eletricidade",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -10074,7 +10074,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -10185,7 +10185,7 @@
       }
     },
     {
-      "_id": "8dUWptJ0fxptmQje",
+      "_id": "IoSdzGRvqiowy8fJ",
       "name": "Lauss",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-18/tokens/lauss.webp",
@@ -11659,7 +11659,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11770,7 +11770,7 @@
       }
     },
     {
-      "_id": "qcn5mCyntWqzeJKm",
+      "_id": "CQLzlRU85Yqpzmsi",
       "name": "Colosso Supremo",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-18/tokens/colosso-supremo.webp",
@@ -12997,7 +12997,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -13108,7 +13108,7 @@
       }
     },
     {
-      "_id": "WeU6f6wH8isgnqTs",
+      "_id": "O0bAdPQDlm1bSfRD",
       "name": "Soldado Superior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-18/tokens/soldado-superior.webp",
@@ -14454,7 +14454,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14565,7 +14565,7 @@
       }
     },
     {
-      "_id": "c5j4lGfOqSVSRjpk",
+      "_id": "8bLK59a2KkaHqnDc",
       "name": "Cardume de Mega-Selakos",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-18/tokens/cardume-de-mega-selakos.webp",
@@ -15710,7 +15710,7 @@
         }
       ],
       "effects": [],
-      "folder": "HUVAnZW0h6TTYyXI",
+      "folder": "Vqwg9Qaa2LXEhntl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -15866,7 +15866,7 @@
           }
         }
       ],
-      "folder": "HnkzkbitSpkFmcKn",
+      "folder": "FAUle70ZWnuY9bql",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -15926,7 +15926,7 @@
           }
         }
       ],
-      "folder": "HnkzkbitSpkFmcKn",
+      "folder": "FAUle70ZWnuY9bql",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -15986,7 +15986,7 @@
           }
         }
       ],
-      "folder": "HnkzkbitSpkFmcKn",
+      "folder": "FAUle70ZWnuY9bql",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -16007,7 +16007,7 @@
   ],
   "scenes": [
     {
-      "folder": "7gmduN8uFFqa6x16",
+      "folder": "eDAGxTHdSEyzKpdz",
       "name": "Fundo do Mar",
       "navigation": false,
       "thumb": null,
@@ -16163,7 +16163,7 @@
       }
     },
     {
-      "folder": "7gmduN8uFFqa6x16",
+      "folder": "eDAGxTHdSEyzKpdz",
       "name": "Orla",
       "navigation": false,
       "thumb": null,
@@ -16319,7 +16319,7 @@
       }
     },
     {
-      "folder": "7gmduN8uFFqa6x16",
+      "folder": "eDAGxTHdSEyzKpdz",
       "name": "Pico",
       "navigation": false,
       "thumb": null,
@@ -16486,7 +16486,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "zPXzTgRoYLuoVZl5",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -16504,55 +16548,11 @@
     },
     {
       "type": "Actor",
-      "folder": "zPXzTgRoYLuoVZl5",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "18 - Das Nuvens para o Mar",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "HUVAnZW0h6TTYyXI",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "RljLydL55B9jMMyx",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "RljLydL55B9jMMyx",
-      "name": "18 - Das Nuvens para o Mar",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "7gmduN8uFFqa6x16",
+      "_id": "Vqwg9Qaa2LXEhntl",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -16570,13 +16570,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "18 - Das Nuvens para o Mar",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "j5c6vhjXlLBRmae4",
+      "_id": "FAUle70ZWnuY9bql",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -16591,12 +16591,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "j5c6vhjXlLBRmae4",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "18 - Das Nuvens para o Mar",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "HnkzkbitSpkFmcKn",
+      "_id": "eDAGxTHdSEyzKpdz",
       "description": "",
       "sort": 100000,
       "flags": {},

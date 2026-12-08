@@ -2,11 +2,11 @@
   "_key": "!adventures!ksLDJONia2bichzQ",
   "name": "Fortaleza Sanguinária",
   "img": null,
-  "caption": "",
-  "description": "",
+  "caption": "Revista T20, Edição 15, Duelo de Dragões - Fortaleza Sanguinária",
+  "description": "<p style=\"text-align:justify\">Fortaleza Sanguinária é a continuação da campanha Duelo de Dragões, em duas partes. Os heróis chegam com Stridnix ao Forte Curanthor, sede da Lança de Sckharshantallas nas Montanhas Sanguinárias, treinam com os cavaleiros da Lança, reencontram sir Daran Jamak e depois invadem um covil. Ela é projetada para quatro personagens de 15º nível, mas pode ser ajustada para grupos maiores ou menores (veja a caixa “Equilíbrio”, na p. 6).</p>",
   "actors": [
     {
-      "_id": "1yvRPPZtO5W3FVQ3",
+      "_id": "heTNojcEC5ikE8dQ",
       "name": "Açucena Arcanista",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/acucena.webp",
@@ -2867,7 +2867,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -2978,7 +2978,7 @@
       }
     },
     {
-      "_id": "r8qcyRoakocT8ZMv",
+      "_id": "eCjhL9NZkvBdfjLs",
       "name": "Akennaris",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -7192,7 +7192,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -7303,7 +7303,7 @@
       }
     },
     {
-      "_id": "7eAzAa9SK2TTw4oW",
+      "_id": "OpgKHpBgjhH4YL0C",
       "name": "Alastor Vert",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -10400,7 +10400,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -10511,7 +10511,7 @@
       }
     },
     {
-      "_id": "dgJiEzSpSrNeIb13",
+      "_id": "u3Grp2ttkszd12Dc",
       "name": "Dragão Bicéfalo",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/dragao-bicefalo.webp",
@@ -11763,7 +11763,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11874,7 +11874,7 @@
       }
     },
     {
-      "_id": "3SyQGQhrIruehpcw",
+      "_id": "tmRP4hpXaokeKnBi",
       "name": "Necrodraco Galvanizado",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/necrodraco-galvanizado.webp",
@@ -13136,7 +13136,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -13247,7 +13247,7 @@
       }
     },
     {
-      "_id": "YECr9cWaneMvYumQ",
+      "_id": "n70mWuG9GYVaHXHx",
       "name": "Ullgrivizztan",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/ullgrivizztan.webp",
@@ -14567,7 +14567,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14678,7 +14678,7 @@
       }
     },
     {
-      "_id": "KTa51Jc9kyvANIPm",
+      "_id": "AP7sdClhMUaoC1VM",
       "name": "Golem de Kallyagrai",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/golem-de-kallyagrai.webp",
@@ -15845,7 +15845,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -15956,7 +15956,7 @@
       }
     },
     {
-      "_id": "zfPZGeiNaLoIADdH",
+      "_id": "z7GF5mf0b4nQGZL3",
       "name": "Kallyagrai da Eletricidade",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/kallyagrai-da-eletricidade.webp",
@@ -17118,7 +17118,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -17229,7 +17229,7 @@
       }
     },
     {
-      "_id": "28J6nEJFR7AJturq",
+      "_id": "QIBQtIAUkYSOtNRr",
       "name": "Mari Labareda",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/mari-labareda.webp",
@@ -18544,7 +18544,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -18655,7 +18655,7 @@
       }
     },
     {
-      "_id": "m2s4mtQjT6AXx4YN",
+      "_id": "IjTRTFSuSN0jHjBo",
       "name": "Mari Lanceira",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/mari-labareda.webp",
@@ -20031,7 +20031,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -20142,7 +20142,7 @@
       }
     },
     {
-      "_id": "eRx4DU9mwoqa8p76",
+      "_id": "Izcdk2Yg0s2DH6eC",
       "name": "Mojo’sarindi",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/mojo-sarindi.webp",
@@ -25344,7 +25344,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -25455,7 +25455,7 @@
       }
     },
     {
-      "_id": "IQkC2Sgm35RGdRI3",
+      "_id": "1gfTT8SMVdnCBvvr",
       "name": "Sir Daran Jamak",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-15/tokens/sir-daran.webp",
@@ -27610,7 +27610,7 @@
         }
       ],
       "effects": [],
-      "folder": "Q0tEU5NXaL6Vh2AZ",
+      "folder": "6UQjWfv17T4PZZky",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -27766,7 +27766,7 @@
           }
         }
       ],
-      "folder": "oopcY8XE7ieEnyEy",
+      "folder": "1MYZaBMhtfXw5YlK",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -27826,7 +27826,7 @@
           }
         }
       ],
-      "folder": "oopcY8XE7ieEnyEy",
+      "folder": "1MYZaBMhtfXw5YlK",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -27886,7 +27886,7 @@
           }
         }
       ],
-      "folder": "oopcY8XE7ieEnyEy",
+      "folder": "1MYZaBMhtfXw5YlK",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -27946,7 +27946,7 @@
           }
         }
       ],
-      "folder": "oopcY8XE7ieEnyEy",
+      "folder": "1MYZaBMhtfXw5YlK",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -28006,7 +28006,7 @@
           }
         }
       ],
-      "folder": "oopcY8XE7ieEnyEy",
+      "folder": "1MYZaBMhtfXw5YlK",
       "sort": 500000,
       "ownership": {
         "default": 0
@@ -28066,7 +28066,7 @@
           }
         }
       ],
-      "folder": "oopcY8XE7ieEnyEy",
+      "folder": "1MYZaBMhtfXw5YlK",
       "sort": 600000,
       "ownership": {
         "default": 0
@@ -28087,7 +28087,7 @@
   ],
   "scenes": [
     {
-      "folder": "7yLheqBsLC2JLqvK",
+      "folder": "dqjXX9WmGLRVymdo",
       "name": "Laboratório",
       "navigation": false,
       "thumb": null,
@@ -28243,7 +28243,7 @@
       }
     },
     {
-      "folder": "7yLheqBsLC2JLqvK",
+      "folder": "dqjXX9WmGLRVymdo",
       "name": "Subsolo",
       "navigation": false,
       "thumb": null,
@@ -28399,7 +28399,7 @@
       }
     },
     {
-      "folder": "7yLheqBsLC2JLqvK",
+      "folder": "dqjXX9WmGLRVymdo",
       "name": "Térreo",
       "navigation": false,
       "thumb": null,
@@ -28566,7 +28566,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "gWt479FHTZWRzrBL",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -28584,55 +28628,11 @@
     },
     {
       "type": "Actor",
-      "folder": "gWt479FHTZWRzrBL",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "15 - Fortaleza Sanguinária",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "Q0tEU5NXaL6Vh2AZ",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "F4AGvOPVoTotcoN5",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "F4AGvOPVoTotcoN5",
-      "name": "15 - Fortaleza Sanguinária",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "7yLheqBsLC2JLqvK",
+      "_id": "6UQjWfv17T4PZZky",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -28650,13 +28650,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "15 - Fortaleza Sanguinária",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "nA8igal7H4Hazzaf",
+      "_id": "1MYZaBMhtfXw5YlK",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -28671,12 +28671,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "nA8igal7H4Hazzaf",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "15 - Fortaleza Sanguinária",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "oopcY8XE7ieEnyEy",
+      "_id": "dqjXX9WmGLRVymdo",
       "description": "",
       "sort": 100000,
       "flags": {},

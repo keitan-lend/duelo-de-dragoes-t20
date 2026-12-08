@@ -2,11 +2,11 @@
   "_key": "!adventures!0tky17Ia4sbWMvFS",
   "name": "Contos de Durtras",
   "img": null,
-  "caption": "",
-  "description": "",
+  "caption": "Revista T20, Edição 14, Duelo de Dragões - Contos de Durtras",
+  "description": "<p style=\"text-align:justify\">Contos de Durtras é uma aventura de intriga na cidade de Durtras. Khaltass, o governante, pede que os heróis investiguem dois nobres suspeitos de traição, e o grupo precisa desvendar a rede de segredos do Shizarad para descobrir quem realmente é o inimigo. Ela é projetada para quatro personagens de 14º nível, mas pode ser ajustada para grupos maiores ou menores (veja a caixa “Equilíbrio”, na p. 6).</p>",
   "actors": [
     {
-      "_id": "u8yHC92S78jxQkEk",
+      "_id": "ctGnrwqalhkLOzEJ",
       "name": "Capanga de Elite",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/capanga-de-elite.webp",
@@ -1214,7 +1214,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1325,7 +1325,7 @@
       }
     },
     {
-      "_id": "IztHIErgkMbaPoC8",
+      "_id": "E90aHyVWrJagbuWa",
       "name": "Hassaram",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/hassaram.webp",
@@ -5166,7 +5166,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -5277,7 +5277,7 @@
       }
     },
     {
-      "_id": "z2ElK2bWH6JkFpcf",
+      "_id": "p3VfiOOrGKWoA9q3",
       "name": "Khaltass",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/khaltass.webp",
@@ -6570,7 +6570,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -6681,7 +6681,7 @@
       }
     },
     {
-      "_id": "6oCo5S4glxdINGaU",
+      "_id": "2neRY8Kto4lW7vU2",
       "name": "Lorde Seyrus",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -10046,7 +10046,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -10157,7 +10157,7 @@
       }
     },
     {
-      "_id": "rVXsbLjV9VUAvfXR",
+      "_id": "cZoTYkbGeRcBqab0",
       "name": "Lorde Zayrren",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -11481,7 +11481,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11592,7 +11592,7 @@
       }
     },
     {
-      "_id": "OWssTdMB5COFM8QX",
+      "_id": "HMgRKNHNHFpzm8Lg",
       "name": "Mari Labareda",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-13/tokens/mari-labareda.webp",
@@ -12907,7 +12907,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -13018,7 +13018,7 @@
       }
     },
     {
-      "_id": "6iXuc3FAUsYLq4BS",
+      "_id": "QHbYtdCju1jCfBHR",
       "name": "Mari Lanceira",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-13/tokens/mari-labareda.webp",
@@ -14394,7 +14394,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14505,7 +14505,7 @@
       }
     },
     {
-      "_id": "nu1nE6ePn640Tba5",
+      "_id": "rMoUke3NIFS2wzI9",
       "name": "Serpe de Fogo",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -15689,7 +15689,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -15800,7 +15800,7 @@
       }
     },
     {
-      "_id": "a8urC5OwNyxDZp2W",
+      "_id": "TtEYt7Hd8ZEurMi9",
       "name": "Sir Daran Jamak",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/sir-daran.webp",
@@ -17955,7 +17955,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -18066,7 +18066,7 @@
       }
     },
     {
-      "_id": "E8B6D8XYqHtN9GFa",
+      "_id": "eeQoXrCfZrFlbSts",
       "name": "Stridnix",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-13/tokens/stridnix.webp",
@@ -19346,7 +19346,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -19457,7 +19457,7 @@
       }
     },
     {
-      "_id": "foqV2oJaiSwq458e",
+      "_id": "RuOsFkt4ExCm9Khi",
       "name": "Teluris",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/teluris.webp",
@@ -22235,7 +22235,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -22346,7 +22346,7 @@
       }
     },
     {
-      "_id": "iVAJ8IHkxbBSOwIb",
+      "_id": "xL9c6FCWQ24uGTGY",
       "name": "Amazona de Pedra",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -23251,7 +23251,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -23362,7 +23362,7 @@
       }
     },
     {
-      "_id": "Y4Bqpa8GJ88A5Mls",
+      "_id": "2aGVvzFMzwQ6MHzD",
       "name": "Kazirim",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/kazirim.webp",
@@ -27203,7 +27203,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -27359,7 +27359,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -27419,7 +27419,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -27479,7 +27479,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -27539,7 +27539,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -27599,7 +27599,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 500000,
       "ownership": {
         "default": 0
@@ -27620,7 +27620,7 @@
   ],
   "scenes": [
     {
-      "folder": "FwGBfcv4ZI3Ll7Lo",
+      "folder": "bpKQqYplpjWm0l9I",
       "name": "Ateliê",
       "navigation": false,
       "thumb": null,
@@ -27776,7 +27776,7 @@
       }
     },
     {
-      "folder": "FwGBfcv4ZI3Ll7Lo",
+      "folder": "bpKQqYplpjWm0l9I",
       "name": "Escritório",
       "navigation": false,
       "thumb": null,
@@ -27932,7 +27932,7 @@
       }
     },
     {
-      "folder": "FwGBfcv4ZI3Ll7Lo",
+      "folder": "bpKQqYplpjWm0l9I",
       "name": "Museu",
       "navigation": false,
       "thumb": null,
@@ -28099,7 +28099,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "GapqcBBRNNlD8GFq",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -28117,55 +28161,11 @@
     },
     {
       "type": "Actor",
-      "folder": "GapqcBBRNNlD8GFq",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "14 - Contos de Durtras",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "ZSALEga3nWKUjpH4",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "jxJvHXIpl6pdWrDO",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "jxJvHXIpl6pdWrDO",
-      "name": "14 - Contos de Durtras",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "FwGBfcv4ZI3Ll7Lo",
+      "_id": "S6439DED92pLdxYC",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -28183,13 +28183,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "14 - Contos de Durtras",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "DUhXnIHoe3eUUVE3",
+      "_id": "D9A6bYwsHmntbytQ",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -28204,12 +28204,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "DUhXnIHoe3eUUVE3",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "14 - Contos de Durtras",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "14zhFn07dLXCZR60",
+      "_id": "bpKQqYplpjWm0l9I",
       "description": "",
       "sort": 100000,
       "flags": {},

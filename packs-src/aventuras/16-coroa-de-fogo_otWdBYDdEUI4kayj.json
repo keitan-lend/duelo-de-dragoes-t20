@@ -2,11 +2,11 @@
   "_key": "!adventures!otWdBYDdEUI4kayj",
   "name": "Coroa de Fogo",
   "img": null,
-  "caption": "",
-  "description": "",
+  "caption": "Revista T20, Edição 16, Duelo de Dragões - Coroa de Fogo",
+  "description": "<p style=\"text-align:justify\">Coroa de Fogo é a continuação da campanha Duelo de Dragões. É uma aventura com muita intriga e interação social, mas também com momentos de ação, que leva os heróis ao encontro do Dragão-Rei Sckhar para pedir ajuda contra o frio que se espalha a partir das Montanhas Uivantes. Ela é projetada para quatro personagens de 16º nível, mas pode ser ajustada para grupos maiores ou menores (veja a caixa “Equilíbrio”, na p. 6).</p>",
   "actors": [
     {
-      "_id": "X5ab9XCyP7TEzj3U",
+      "_id": "GrG6bLn7nI6pSH6C",
       "name": "Khirollandra",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-16/tokens/khirollandra.webp",
@@ -1502,7 +1502,7 @@
         }
       ],
       "effects": [],
-      "folder": "DH6WELGzNkKFlgLr",
+      "folder": "V7aFq6K8V4CsLq5h",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1613,7 +1613,7 @@
       }
     },
     {
-      "_id": "6bhPBqi1NFbMmToR",
+      "_id": "n8CECwKgDjB9KCQe",
       "name": "Sckhar (Dragão-Rei do Fogo)",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-16/tokens/sckhar-dragao-ameaca.webp",
@@ -6794,7 +6794,7 @@
         }
       ],
       "effects": [],
-      "folder": "DH6WELGzNkKFlgLr",
+      "folder": "V7aFq6K8V4CsLq5h",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -6905,7 +6905,7 @@
       }
     },
     {
-      "_id": "Xukw2rN8kn0OLOB3",
+      "_id": "z5Sb8y8NPzdAGT0O",
       "name": "Stridnix",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-16/tokens/stridnix.webp",
@@ -7942,7 +7942,7 @@
         }
       ],
       "effects": [],
-      "folder": "DH6WELGzNkKFlgLr",
+      "folder": "V7aFq6K8V4CsLq5h",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -8053,7 +8053,7 @@
       }
     },
     {
-      "_id": "ZYUmhDvNbYPJkq7S",
+      "_id": "s1NHtC42NNpxrvBs",
       "name": "Vorgorr",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-16/tokens/vorgorr.webp",
@@ -9302,7 +9302,7 @@
         }
       ],
       "effects": [],
-      "folder": "DH6WELGzNkKFlgLr",
+      "folder": "V7aFq6K8V4CsLq5h",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -9413,7 +9413,7 @@
       }
     },
     {
-      "_id": "DKeXEJb06szrv51L",
+      "_id": "gvVOm4JsjJLgptAU",
       "name": "Mestre Assassino",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-16/tokens/mestre-assassino.webp",
@@ -10985,7 +10985,7 @@
         }
       ],
       "effects": [],
-      "folder": "DH6WELGzNkKFlgLr",
+      "folder": "V7aFq6K8V4CsLq5h",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11096,7 +11096,7 @@
       }
     },
     {
-      "_id": "8dUWptJ0fxptmQje",
+      "_id": "X6E9e4VqGnFkoLJn",
       "name": "Bando de Mestres Assassinos",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-16/tokens/mestre-assassino.webp",
@@ -12668,7 +12668,7 @@
         }
       ],
       "effects": [],
-      "folder": "DH6WELGzNkKFlgLr",
+      "folder": "V7aFq6K8V4CsLq5h",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -12779,7 +12779,7 @@
       }
     },
     {
-      "_id": "6iXuc3FAUsYLq4BS",
+      "_id": "hpSxCW4oWibnZGaq",
       "name": "Zannis",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-16/tokens/zannis.webp",
@@ -14633,7 +14633,7 @@
         }
       ],
       "effects": [],
-      "folder": "DH6WELGzNkKFlgLr",
+      "folder": "V7aFq6K8V4CsLq5h",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14789,7 +14789,7 @@
           }
         }
       ],
-      "folder": "Ktf4et8YyxHCBok3",
+      "folder": "9CyEjUFRqL0gIDt2",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -14849,7 +14849,7 @@
           }
         }
       ],
-      "folder": "Ktf4et8YyxHCBok3",
+      "folder": "9CyEjUFRqL0gIDt2",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -14909,7 +14909,7 @@
           }
         }
       ],
-      "folder": "Ktf4et8YyxHCBok3",
+      "folder": "9CyEjUFRqL0gIDt2",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -14969,7 +14969,7 @@
           }
         }
       ],
-      "folder": "Ktf4et8YyxHCBok3",
+      "folder": "9CyEjUFRqL0gIDt2",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -14990,7 +14990,7 @@
   ],
   "scenes": [
     {
-      "folder": "PDlnoqLvwxWGitvw",
+      "folder": "AilSnZ1BeFWVyDEW",
       "name": "Praça",
       "navigation": false,
       "thumb": null,
@@ -15146,7 +15146,7 @@
       }
     },
     {
-      "folder": "PDlnoqLvwxWGitvw",
+      "folder": "AilSnZ1BeFWVyDEW",
       "name": "Ruas",
       "navigation": false,
       "thumb": null,
@@ -15302,7 +15302,7 @@
       }
     },
     {
-      "folder": "PDlnoqLvwxWGitvw",
+      "folder": "AilSnZ1BeFWVyDEW",
       "name": "Sala do Trono",
       "navigation": false,
       "thumb": null,
@@ -15469,7 +15469,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "xUyIwUJkPQPew4Fc",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -15487,55 +15531,11 @@
     },
     {
       "type": "Actor",
-      "folder": "xUyIwUJkPQPew4Fc",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "16 - Coroa de Fogo",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "DH6WELGzNkKFlgLr",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "uvxx42vwspNw0rVb",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "uvxx42vwspNw0rVb",
-      "name": "16 - Coroa de Fogo",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "PDlnoqLvwxWGitvw",
+      "_id": "V7aFq6K8V4CsLq5h",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -15553,13 +15553,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "16 - Coroa de Fogo",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "ZRyf3mIW2CLpWlmt",
+      "_id": "9CyEjUFRqL0gIDt2",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -15574,12 +15574,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "ZRyf3mIW2CLpWlmt",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "16 - Coroa de Fogo",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "Ktf4et8YyxHCBok3",
+      "_id": "AilSnZ1BeFWVyDEW",
       "description": "",
       "sort": 100000,
       "flags": {},

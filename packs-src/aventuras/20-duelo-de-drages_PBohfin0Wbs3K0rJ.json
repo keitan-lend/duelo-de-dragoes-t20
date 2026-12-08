@@ -2,11 +2,11 @@
   "_key": "!adventures!PBohfin0Wbs3K0rJ",
   "name": "Duelo de Dragões",
   "img": null,
-  "caption": "",
-  "description": "",
+  "caption": "Revista T20, Edição 20, Duelo de Dragões - Duelo de Dragões",
+  "description": "<p style=\"text-align:justify\">Duelo de Dragões é a última aventura da campanha, o confronto derradeiro que decide se a era glacial será evitada.</p>",
   "actors": [
     {
-      "_id": "PUBE0ravOfsnpVFM",
+      "_id": "p5gPBZr2ZF1VDDj0",
       "name": "Beluhga, a Voz de Kallyadranoch",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-20/handouts/beluhga-voz-de-kallyadranoch.webp",
@@ -1268,7 +1268,7 @@
         }
       ],
       "effects": [],
-      "folder": "r5tAdCicMVFlALPh",
+      "folder": "7moh6PJLoe9r9heX",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1379,7 +1379,7 @@
       }
     },
     {
-      "_id": "wR6sK5UXUYSyUPM3",
+      "_id": "Roht0KbDBQuKffrE",
       "name": "Beluhga, Dragoa-Rainha do Gelo e da Luz",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-20/handouts/beluhga-no-prisma.webp",
@@ -5214,7 +5214,7 @@
         }
       ],
       "effects": [],
-      "folder": "r5tAdCicMVFlALPh",
+      "folder": "7moh6PJLoe9r9heX",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -5325,7 +5325,7 @@
       }
     },
     {
-      "_id": "ROjBkSizBmnbMGb6",
+      "_id": "5yfmb17yBA7kofHZ",
       "name": "Edauros, Dragão de Kallyadranoch",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/edauros.webp",
@@ -11180,7 +11180,7 @@
         }
       ],
       "effects": [],
-      "folder": "r5tAdCicMVFlALPh",
+      "folder": "7moh6PJLoe9r9heX",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11291,7 +11291,7 @@
       }
     },
     {
-      "_id": "4W8P8kFt5Iq0S7qK",
+      "_id": "vog7Tpe0pZpyXOWI",
       "name": "Sckhar, o Dragão-Rei do Fogo",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-16/tokens/sckhar-dragao-ameaca.webp",
@@ -16147,7 +16147,7 @@
         }
       ],
       "effects": [],
-      "folder": "r5tAdCicMVFlALPh",
+      "folder": "7moh6PJLoe9r9heX",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -16303,7 +16303,7 @@
           }
         }
       ],
-      "folder": "AJXakstWhwPvmhNh",
+      "folder": "UKekhgKFasFqxecZ",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -16363,7 +16363,7 @@
           }
         }
       ],
-      "folder": "AJXakstWhwPvmhNh",
+      "folder": "UKekhgKFasFqxecZ",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -16423,7 +16423,7 @@
           }
         }
       ],
-      "folder": "AJXakstWhwPvmhNh",
+      "folder": "UKekhgKFasFqxecZ",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -16444,7 +16444,7 @@
   ],
   "scenes": [
     {
-      "folder": "Y4iZl6voqx93dIum",
+      "folder": "lzzV3jw9wwQyo4Jm",
       "name": "Encostas Uivantes 1",
       "navigation": false,
       "thumb": null,
@@ -16600,7 +16600,7 @@
       }
     },
     {
-      "folder": "Y4iZl6voqx93dIum",
+      "folder": "lzzV3jw9wwQyo4Jm",
       "name": "Encostas Uivantes 2",
       "navigation": false,
       "thumb": null,
@@ -16756,7 +16756,7 @@
       }
     },
     {
-      "folder": "Y4iZl6voqx93dIum",
+      "folder": "lzzV3jw9wwQyo4Jm",
       "name": "Saguão",
       "navigation": false,
       "thumb": null,
@@ -16923,7 +16923,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "hbDXzLlsXlMrxAHH",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -16941,55 +16985,11 @@
     },
     {
       "type": "Actor",
-      "folder": "hbDXzLlsXlMrxAHH",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "20 - Duelo de Dragões",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "r5tAdCicMVFlALPh",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "fjyXzHfOFayzolsh",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "fjyXzHfOFayzolsh",
-      "name": "20 - Duelo de Dragões",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "Y4iZl6voqx93dIum",
+      "_id": "7moh6PJLoe9r9heX",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -17007,13 +17007,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "20 - Duelo de Dragões",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "WfvHiMzlRf8m5Gr8",
+      "_id": "UKekhgKFasFqxecZ",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -17028,12 +17028,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "WfvHiMzlRf8m5Gr8",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "20 - Duelo de Dragões",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "AJXakstWhwPvmhNh",
+      "_id": "lzzV3jw9wwQyo4Jm",
       "description": "",
       "sort": 100000,
       "flags": {},

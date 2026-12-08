@@ -2,11 +2,11 @@
   "_key": "!adventures!1HLg9tQJC5XEV6yg",
   "name": "O Rei, a Rainha e o Intruso",
   "img": null,
-  "caption": "",
-  "description": "",
+  "caption": "Revista T20, Edição 17, Duelo de Dragões - O Rei, a Rainha e o Intruso",
+  "description": "<p style=\"text-align:justify\">O Rei, a Rainha e o Intruso é a continuação da campanha Duelo de Dragões, com bastante combate e interação social. Os heróis voltam às encostas geladas das Montanhas Uivantes, descobrem que o sumo-sacerdote Edauros montou um exército para Kallyadranoch e reencontram velhos amigos que planejam a resistência.</p>",
   "actors": [
     {
-      "_id": "ET1qvS6lDRVsDPws",
+      "_id": "VC4yzEzywc21lItd",
       "name": "Alto Clérigo de Kallyadranoch",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/alto-clerigo-de-kallyadranoch.webp",
@@ -4220,7 +4220,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -4331,7 +4331,7 @@
       }
     },
     {
-      "_id": "ibukgUGJBVBFdLWq",
+      "_id": "8qiM4O1QVaxzZ1uR",
       "name": "Dracomante Superior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/dracomante-superior.webp",
@@ -7700,7 +7700,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -7811,7 +7811,7 @@
       }
     },
     {
-      "_id": "TXPPKtupJQ5UG5qP",
+      "_id": "0aeYJFF6Bc2zUsUV",
       "name": "Dragão Venerável do Gelo",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/dragao-veneravel-do-gelo.webp",
@@ -11459,7 +11459,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11570,7 +11570,7 @@
       }
     },
     {
-      "_id": "4hOrx0DE5rXNEgRU",
+      "_id": "IyJVSTNxEANswYFa",
       "name": "Edauros (Simulacro)",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/edauros.webp",
@@ -16930,7 +16930,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -17041,7 +17041,7 @@
       }
     },
     {
-      "_id": "M2gsimTTnUrLJoVf",
+      "_id": "lkAc4yFflGzpM1Wy",
       "name": "Gigantes do Gelo",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/pelotao-de-gigantes-do-gelo.webp",
@@ -18349,7 +18349,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -18460,7 +18460,7 @@
       }
     },
     {
-      "_id": "Wap9uTg5q4WGONAk",
+      "_id": "12cqcj0P85SEazYu",
       "name": "Lyuba",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/lyuba.webp",
@@ -19715,7 +19715,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -19826,7 +19826,7 @@
       }
     },
     {
-      "_id": "tbCoNJrPbFWqx16O",
+      "_id": "kGwr1GvoOfLOv7NX",
       "name": "Manada de Minotauros",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/manada-de-minotauros.webp",
@@ -20950,7 +20950,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -21061,7 +21061,7 @@
       }
     },
     {
-      "_id": "zcgxeVJzgR0zo3mT",
+      "_id": "SyvIOU1MXk9yBJKk",
       "name": "Hip Higgarin",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/hip.webp",
@@ -22440,7 +22440,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -22551,7 +22551,7 @@
       }
     },
     {
-      "_id": "fvrjcmmB4G8a9wwb",
+      "_id": "Z8XDJhPrCQHwqYQd",
       "name": "Vitrúvio",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/vitruvio.webp",
@@ -23721,7 +23721,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -23832,7 +23832,7 @@
       }
     },
     {
-      "_id": "76cPx5DDgmHhEzEi",
+      "_id": "eWesjaF7sH1pKL3i",
       "name": "Tannara",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/tannara.webp",
@@ -25596,7 +25596,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -25707,7 +25707,7 @@
       }
     },
     {
-      "_id": "IQkC2Sgm35RGdRI3",
+      "_id": "n7LiqSMD4NUVhJ3I",
       "name": "Thalassa",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/thalassa.webp",
@@ -26928,7 +26928,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -27039,7 +27039,7 @@
       }
     },
     {
-      "_id": "0R7iDIdM53qShOyv",
+      "_id": "nAPW5gKmhpcdABsP",
       "name": "Verme do Gelo (Larva)",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-17/tokens/verme-do-gelo-larva.webp",
@@ -28223,7 +28223,7 @@
         }
       ],
       "effects": [],
-      "folder": "Qs2E23HOBNELvqJU",
+      "folder": "xuEe6Qc0NFmSibpn",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -28379,7 +28379,7 @@
           }
         }
       ],
-      "folder": "z7dghiEsGRFkHEKc",
+      "folder": "DyZThUAANd1lAYx9",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -28439,7 +28439,7 @@
           }
         }
       ],
-      "folder": "z7dghiEsGRFkHEKc",
+      "folder": "DyZThUAANd1lAYx9",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -28499,7 +28499,7 @@
           }
         }
       ],
-      "folder": "z7dghiEsGRFkHEKc",
+      "folder": "DyZThUAANd1lAYx9",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -28559,7 +28559,7 @@
           }
         }
       ],
-      "folder": "z7dghiEsGRFkHEKc",
+      "folder": "DyZThUAANd1lAYx9",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -28580,7 +28580,7 @@
   ],
   "scenes": [
     {
-      "folder": "CmrjKjjzyzsgeTXF",
+      "folder": "2bqMAv6haPK1Ps1Q",
       "name": "Clareira",
       "navigation": false,
       "thumb": null,
@@ -28736,7 +28736,7 @@
       }
     },
     {
-      "folder": "CmrjKjjzyzsgeTXF",
+      "folder": "2bqMAv6haPK1Ps1Q",
       "name": "Entrada do Acampamento",
       "navigation": false,
       "thumb": null,
@@ -28892,7 +28892,7 @@
       }
     },
     {
-      "folder": "CmrjKjjzyzsgeTXF",
+      "folder": "2bqMAv6haPK1Ps1Q",
       "name": "Trilha",
       "navigation": false,
       "thumb": null,
@@ -29059,7 +29059,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "E6OBmZgwtgsrWYZa",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -29077,55 +29121,11 @@
     },
     {
       "type": "Actor",
-      "folder": "E6OBmZgwtgsrWYZa",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "17 - O Rei, a Rainha e o Intruso",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "Qs2E23HOBNELvqJU",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "JD6eFeODqCiG63hj",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "JD6eFeODqCiG63hj",
-      "name": "17 - O Rei, a Rainha e o Intruso",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "CmrjKjjzyzsgeTXF",
+      "_id": "xuEe6Qc0NFmSibpn",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -29143,13 +29143,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "17 - O Rei, a Rainha e o Intruso",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "tYbPJPcLmIhzuHrz",
+      "_id": "DyZThUAANd1lAYx9",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -29164,12 +29164,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "tYbPJPcLmIhzuHrz",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "17 - O Rei, a Rainha e o Intruso",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "z7dghiEsGRFkHEKc",
+      "_id": "2bqMAv6haPK1Ps1Q",
       "description": "",
       "sort": 100000,
       "flags": {},

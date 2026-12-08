@@ -50,16 +50,16 @@ Os Extras são compêndios independentes das aventuras. Para usar só eles, abra
 
 | # | Aventura | Situação |
 |---|---|---|
-| 01 | Inverno Inesperado | em revisão |
-| 02 | Uma Chama na Escarcha | em revisão |
-| 03 | Maldição Álgida | em revisão |
-| 04 | Resposta Fria | em revisão |
-| 05 | Víbora Enjaulada | em revisão |
-| 06 | Promessas Sopradas na Brisa | em revisão |
-| 07 | Sombra do Deus Dragão | em revisão |
-| 08 | Águas Turvas | em revisão |
-| 09 | O Último Sorriso | em revisão |
-| 10 | Castelo Escarlate | em revisão |
+| 01 | Inverno Inesperado | 9 atores, 3 cenas, 0 handouts |
+| 02 | Uma Chama na Escarcha | 6 atores, 3 cenas, 5 handouts |
+| 03 | Maldição Álgida | 9 atores, 3 cenas, 6 handouts |
+| 04 | Resposta Fria | 7 atores, 3 cenas, 6 handouts |
+| 05 | Víbora Enjaulada | 9 atores, 3 cenas, 7 handouts |
+| 06 | Promessas Sopradas na Brisa | 9 atores, 3 cenas, 6 handouts |
+| 07 | Sombra do Deus Dragão | 14 atores, 2 cenas, 6 handouts |
+| 08 | Águas Turvas | 9 atores, 3 cenas, 7 handouts |
+| 09 | O Último Sorriso | 13 atores, 3 cenas, 3 handouts |
+| 10 | Castelo Escarlate | 11 atores, 3 cenas, 5 handouts |
 | 11 | Bruma Ardente | 13 atores, 3 cenas, 4 handouts |
 | 12 | A Casa Oculta | 9 atores, 3 cenas, 5 handouts |
 | 13 | Ninho Cálido | 9 atores, 3 cenas, 4 handouts |
@@ -87,6 +87,7 @@ Continuação do módulo [Revista-T20-Duelo-de-Dragoes](https://github.com/mobgu
 ```bash
 python scripts/build-packs.py   # packs-src/  ->  packs/   (compila os compêndios; sem Node)
 # alternativa com a CLI oficial:  npm install && npm run pack
+python scripts/check-assets.py   # confere se todas as imagens usadas pelas aventuras existem em assets/
 npm run unpack    # packs/      ->  packs-src/   (extrai depois de editar no Foundry)
 python scripts/convert-images.py originais --out assets [--only 11] [--dry-run] [--keep-grid]   # requer: pip install pillow numpy
 ```

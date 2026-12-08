@@ -2,11 +2,11 @@
   "_key": "!adventures!eVI08Ihoh6uWP165",
   "name": "As Trevas Jazem Além da Floresta",
   "img": null,
-  "caption": "",
-  "description": "",
+  "caption": "Revista T20, Edição 19, Duelo de Dragões - As Trevas Jazem Além da Floresta",
+  "description": "<p style=\"text-align:justify\">As Trevas Jazem Além da Floresta é a continuação da campanha Duelo de Dragões, com bastante exploração e combate e alguns momentos essenciais de interação social. Para obter o sopro de mais dois Dragões-Reais, o grupo precisa desbravar a Floresta das Escamas Verdes e o Pântano dos Vermes.</p>",
   "actors": [
     {
-      "_id": "3TuQzYdyvNgKSNV8",
+      "_id": "YV9MZmu3RVG68ODa",
       "name": "Koivus",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-19/tokens/koivus-ameaca.webp",
@@ -5698,7 +5698,7 @@
         }
       ],
       "effects": [],
-      "folder": "yysqoqgXPwAdl1Cs",
+      "folder": "9HgaAILGTvxfYVMl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -5809,7 +5809,7 @@
       }
     },
     {
-      "_id": "h98STqYB6EMZ3bTF",
+      "_id": "2H88iNX2mJuUmiGd",
       "name": "Horda de Lacedons",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-19/tokens/horda-de-lacedons.webp",
@@ -6986,7 +6986,7 @@
         }
       ],
       "effects": [],
-      "folder": "yysqoqgXPwAdl1Cs",
+      "folder": "9HgaAILGTvxfYVMl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -7097,7 +7097,7 @@
       }
     },
     {
-      "_id": "BS3CjM0tm96lGV84",
+      "_id": "0juTmolIxniryI7W",
       "name": "Horda de Kallyagrai das Trevas",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -8071,7 +8071,7 @@
         }
       ],
       "effects": [],
-      "folder": "yysqoqgXPwAdl1Cs",
+      "folder": "9HgaAILGTvxfYVMl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -8182,7 +8182,7 @@
       }
     },
     {
-      "_id": "ibukgUGJBVBFdLWq",
+      "_id": "IXFAg9dYTR0qaaTk",
       "name": "Razza’kham",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-19/tokens/razza-khan.webp",
@@ -9387,7 +9387,7 @@
         }
       ],
       "effects": [],
-      "folder": "yysqoqgXPwAdl1Cs",
+      "folder": "9HgaAILGTvxfYVMl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -9498,7 +9498,7 @@
       }
     },
     {
-      "_id": "6iXuc3FAUsYLq4BS",
+      "_id": "qrND6tE6luxzFXdv",
       "name": "Saragi Dokuzawa",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-19/tokens/saragi-ameaca.webp",
@@ -12787,7 +12787,7 @@
         }
       ],
       "effects": [],
-      "folder": "yysqoqgXPwAdl1Cs",
+      "folder": "9HgaAILGTvxfYVMl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -12898,7 +12898,7 @@
       }
     },
     {
-      "_id": "cRnV2LaqMYnkKq2R",
+      "_id": "yU8gjSZj7F4tyjWQ",
       "name": "Verme do Pântano",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-19/tokens/verme-do-pantano.webp",
@@ -13930,7 +13930,7 @@
         }
       ],
       "effects": [],
-      "folder": "yysqoqgXPwAdl1Cs",
+      "folder": "9HgaAILGTvxfYVMl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14041,7 +14041,7 @@
       }
     },
     {
-      "_id": "cImKJlo4ibNtYZVc",
+      "_id": "FgZabxTS5N5FWt3T",
       "name": "Bando de Vermes do Pântano",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-19/tokens/verme-do-pantano.webp",
@@ -15073,7 +15073,7 @@
         }
       ],
       "effects": [],
-      "folder": "yysqoqgXPwAdl1Cs",
+      "folder": "9HgaAILGTvxfYVMl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -15184,7 +15184,7 @@
       }
     },
     {
-      "_id": "CmNmlJeDjtPsJlob",
+      "_id": "nWzFVx50BpkHBxOF",
       "name": "Zadbblein (Rainha das Florestas)",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-19/tokens/zadbblein.webp",
@@ -16902,7 +16902,7 @@
         }
       ],
       "effects": [],
-      "folder": "yysqoqgXPwAdl1Cs",
+      "folder": "9HgaAILGTvxfYVMl",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -17058,7 +17058,7 @@
           }
         }
       ],
-      "folder": "nCmKm2oG8hK0wXbj",
+      "folder": "ca7CuNkZ4vyF4SwK",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -17118,7 +17118,7 @@
           }
         }
       ],
-      "folder": "nCmKm2oG8hK0wXbj",
+      "folder": "ca7CuNkZ4vyF4SwK",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -17178,7 +17178,7 @@
           }
         }
       ],
-      "folder": "nCmKm2oG8hK0wXbj",
+      "folder": "ca7CuNkZ4vyF4SwK",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -17238,7 +17238,7 @@
           }
         }
       ],
-      "folder": "nCmKm2oG8hK0wXbj",
+      "folder": "ca7CuNkZ4vyF4SwK",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -17259,7 +17259,7 @@
   ],
   "scenes": [
     {
-      "folder": "AFkBS4dgPs4gCyK1",
+      "folder": "tcpUFPegQQAUxhLn",
       "name": "Covil",
       "navigation": false,
       "thumb": null,
@@ -17415,7 +17415,7 @@
       }
     },
     {
-      "folder": "AFkBS4dgPs4gCyK1",
+      "folder": "tcpUFPegQQAUxhLn",
       "name": "Floresta",
       "navigation": false,
       "thumb": null,
@@ -17571,7 +17571,7 @@
       }
     },
     {
-      "folder": "AFkBS4dgPs4gCyK1",
+      "folder": "tcpUFPegQQAUxhLn",
       "name": "Pântano",
       "navigation": false,
       "thumb": null,
@@ -17738,7 +17738,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "cvngXpCNIRo2Y2sZ",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -17756,55 +17800,11 @@
     },
     {
       "type": "Actor",
-      "folder": "cvngXpCNIRo2Y2sZ",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "19 - As Trevas Jazem Além da Floresta",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "yysqoqgXPwAdl1Cs",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "ZEP7Ec1hFkMmZHRz",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "ZEP7Ec1hFkMmZHRz",
-      "name": "19 - As Trevas Jazem Além da Floresta",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "AFkBS4dgPs4gCyK1",
+      "_id": "9HgaAILGTvxfYVMl",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -17822,13 +17822,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "19 - As Trevas Jazem Além da Floresta",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "ZGXR6gTVsl0AnsPD",
+      "_id": "ca7CuNkZ4vyF4SwK",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -17843,12 +17843,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "ZGXR6gTVsl0AnsPD",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "19 - As Trevas Jazem Além da Floresta",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "nCmKm2oG8hK0wXbj",
+      "_id": "tcpUFPegQQAUxhLn",
       "description": "",
       "sort": 100000,
       "flags": {},
