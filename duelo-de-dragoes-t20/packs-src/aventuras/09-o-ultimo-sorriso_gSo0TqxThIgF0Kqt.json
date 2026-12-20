@@ -1,12 +1,12 @@
 {
   "_key": "!adventures!gSo0TqxThIgF0Kqt",
   "name": "O Último Sorriso",
-  "img": "https://i.imgur.com/L7bk1Zw.png",
+  "img": "modules/duelo-de-dragoes-t20/assets/aventura-09/capa.webp",
   "caption": "Revista T20, Edição 09, Duelo de Dragões - O Último Sorriso",
   "description": "<p style=\"text-align:justify\">O Último Sorriso é uma aventura projetada para quatro personagens de 8º nível, mas pode ser ajustada para grupos maiores ou menores. Caso precise fazer ajustes, veja a caixa “Equilíbrio”, na p. 6.</p>",
   "actors": [
     {
-      "_id": "IDCBbQ7TFYvN7sWK",
+      "_id": "8Zpn5v3lNd7zkaK5",
       "name": "Acácia",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/acacia.webp",
@@ -1294,7 +1294,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1405,7 +1405,7 @@
       }
     },
     {
-      "_id": "h9Pt5gf9aikkd1sX",
+      "_id": "go3mPF4TqvuyfRaX",
       "name": "Alvolis",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/alvolis.webp",
@@ -2295,7 +2295,7 @@
           "_id": "ONO561SOHxn3hidX"
         },
         {
-          "name": "harpa angelical aprimorada (tem o",
+          "name": "Harpa angelical aprimorada",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -5017,7 +5017,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -5128,7 +5128,7 @@
       }
     },
     {
-      "_id": "juAqdaddeTtQfOeA",
+      "_id": "Svlk3Jwe5gGDuo5r",
       "name": "Amarthanaradan",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -6243,7 +6243,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -6354,7 +6354,7 @@
       }
     },
     {
-      "_id": "6oCo5S4glxdINGaU",
+      "_id": "SDuErAZk65mNJ0YD",
       "name": "Ária / Aranzirius",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/aranzirius.webp",
@@ -9377,7 +9377,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -9488,7 +9488,7 @@
       }
     },
     {
-      "_id": "chb0r56OYZz2sX0D",
+      "_id": "Divvu6l0RZmgMZ9z",
       "name": "Jagunço",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -10769,7 +10769,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -10880,7 +10880,7 @@
       }
     },
     {
-      "_id": "11xekLiwO1o46Umm",
+      "_id": "uInEJuhTmYo0Sodm",
       "name": "Gatuno Mestre",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -11803,7 +11803,7 @@
           "_id": "TMawDygcKH9ozvhM"
         },
         {
-          "name": "porrete",
+          "name": "Porrete",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -12233,7 +12233,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -12344,7 +12344,7 @@
       }
     },
     {
-      "_id": "YECr9cWaneMvYumQ",
+      "_id": "r9TAd4ubfsL8kBTT",
       "name": "Sacerdote de Hyninn",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -15289,7 +15289,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -15400,7 +15400,7 @@
       }
     },
     {
-      "_id": "ZFpGRmE3lsrk1ETN",
+      "_id": "0A4tKe5xYSrx5tPG",
       "name": "Capitão Tabalinn",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/capitao-tabalinn.webp",
@@ -16524,7 +16524,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -16635,7 +16635,7 @@
       }
     },
     {
-      "_id": "RC3zsihZYpxOJdHX",
+      "_id": "DZr0tL1V6GiEgi8Y",
       "name": "Dame Lia",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/dame-lia-3.webp",
@@ -18322,7 +18322,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -18433,7 +18433,7 @@
       }
     },
     {
-      "_id": "AhR3S8f4Eafyz2pk",
+      "_id": "FJW9hR5VbJ3ExOTh",
       "name": "Moggo Navalha",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-09/tokens/moggo-navalha.webp",
@@ -19100,7 +19100,7 @@
         {
           "name": "Navalha x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -19118,9 +19118,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -19179,7 +19179,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -19187,11 +19187,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -19548,7 +19548,7 @@
           "_id": "CBnvAYfjiU2ayCvg"
         },
         {
-          "name": "sapa-tos de camurça aprimorados",
+          "name": "Sapatos de camurça aprimorados",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -20546,7 +20546,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -20657,7 +20657,7 @@
       }
     },
     {
-      "_id": "C9SzkCKPoCbtOksR",
+      "_id": "62S6kuusU67atMTq",
       "name": "Trina",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-09/tokens/trina.webp",
@@ -22543,7 +22543,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -22654,7 +22654,7 @@
       }
     },
     {
-      "_id": "uvdqW0xvtNrNBH42",
+      "_id": "H4QvRmuxjJrxmz4N",
       "name": "Zakkrad",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-09/tokens/zakkrad.webp",
@@ -23326,7 +23326,7 @@
         {
           "name": "Pistola-punhal x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -23344,9 +23344,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -23405,7 +23405,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -23413,11 +23413,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -23477,7 +23477,7 @@
         {
           "name": "Pistola-punhal",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -23495,9 +23495,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -23556,7 +23556,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -23564,11 +23564,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -23887,7 +23887,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -23998,7 +23998,7 @@
       }
     },
     {
-      "_id": "ROSaKuoibYcBSKE5",
+      "_id": "C4onTMezgdvgvN0O",
       "name": "Zakkrad (Aliado)",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-09/tokens/zakkrad-aliado.webp",
@@ -24670,7 +24670,7 @@
         {
           "name": "Pistola-punhal x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -24688,9 +24688,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -24749,7 +24749,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -24757,11 +24757,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -24821,7 +24821,7 @@
         {
           "name": "Pistola-punhal",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -24839,9 +24839,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -24900,7 +24900,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -24908,11 +24908,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -25231,7 +25231,7 @@
         }
       ],
       "effects": [],
-      "folder": "XaEw0UcvOrv8whQX",
+      "folder": "E7uFOVYOD2Mr9geu",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -25387,7 +25387,7 @@
           }
         }
       ],
-      "folder": "OkKAMEeBughJSCxO",
+      "folder": "3bf7pIbi0xb0yp5n",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -25447,7 +25447,7 @@
           }
         }
       ],
-      "folder": "OkKAMEeBughJSCxO",
+      "folder": "3bf7pIbi0xb0yp5n",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -25507,7 +25507,7 @@
           }
         }
       ],
-      "folder": "OkKAMEeBughJSCxO",
+      "folder": "3bf7pIbi0xb0yp5n",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -25528,7 +25528,7 @@
   ],
   "scenes": [
     {
-      "folder": "xMHSEcc1WMpTYQvU",
+      "folder": "AHVksOhYs0zJs4xP",
       "name": "Arena",
       "navigation": false,
       "thumb": null,
@@ -25684,7 +25684,7 @@
       }
     },
     {
-      "folder": "xMHSEcc1WMpTYQvU",
+      "folder": "AHVksOhYs0zJs4xP",
       "name": "Porto",
       "navigation": false,
       "thumb": null,
@@ -25840,7 +25840,7 @@
       }
     },
     {
-      "folder": "xMHSEcc1WMpTYQvU",
+      "folder": "AHVksOhYs0zJs4xP",
       "name": "Salão",
       "navigation": false,
       "thumb": null,
@@ -26003,28 +26003,6 @@
   "folders": [
     {
       "type": "Actor",
-      "folder": "Z4CcsmApPPryXYtp",
-      "name": "09 - O Último Sorriso",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "XaEw0UcvOrv8whQX",
-      "description": "",
-      "sort": 200000,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": "Folder.XaEw0UcvOrv8whQX",
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.351",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1773362583905,
-        "modifiedTime": 1773367314506,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
-      }
-    },
-    {
-      "type": "Actor",
       "folder": null,
       "name": "Duelo de Dragões",
       "color": "#8c1946",
@@ -26046,12 +26024,12 @@
       }
     },
     {
-      "type": "Scene",
+      "type": "JournalEntry",
       "folder": null,
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "s1p8FOj0A19OLWCO",
+      "_id": "OkYDJW80uJ5oBFVV",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -26069,11 +26047,55 @@
     },
     {
       "type": "Scene",
-      "folder": "s1p8FOj0A19OLWCO",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "09 - O Último Sorriso",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "xMHSEcc1WMpTYQvU",
+      "_id": "E7uFOVYOD2Mr9geu",
+      "description": "",
+      "sort": 200000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Folder.XaEw0UcvOrv8whQX",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "createdTime": 1773362583905,
+        "modifiedTime": 1773367314506,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "09 - O Último Sorriso",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "3bf7pIbi0xb0yp5n",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -26090,34 +26112,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "wNUIzC7O6jf47mGR",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "JournalEntry",
-      "folder": "wNUIzC7O6jf47mGR",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "09 - O Último Sorriso",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "OkKAMEeBughJSCxO",
+      "_id": "AHVksOhYs0zJs4xP",
       "description": "",
       "sort": 100000,
       "flags": {},

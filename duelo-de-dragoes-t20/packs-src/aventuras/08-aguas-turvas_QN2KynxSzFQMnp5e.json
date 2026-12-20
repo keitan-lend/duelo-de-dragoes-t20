@@ -1,12 +1,12 @@
 {
   "_key": "!adventures!QN2KynxSzFQMnp5e",
   "name": "Águas Turvas",
-  "img": "https://i.imgur.com/hIZEvec.png",
+  "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/capa.webp",
   "caption": "Revista T20, Edição 08, Duelo de Dragões - Águas Turvas",
   "description": "<p style=\"text-align:justify\">Águas Turvas é a continuação da nossa campanha Duelo de Dragões. Esta aventura se divide em combate, exploração e intriga entre personagens importantes, além de um toque “piratesco” especial — muito en- contrado nas famosas histórias de cobrel.</p><p style=\"text-align:justify\">Ela é projetada para quatro personagens de 8º nível, mas pode ser facilmente ajustada para grupos maiores ou menores. Caso precise fazer ajustes, veja a caixa “Equilíbrio”, na página 6, para mais detalhes.</p>",
   "actors": [
     {
-      "_id": "IDCBbQ7TFYvN7sWK",
+      "_id": "Ea9WYRWP2SqxlNoz",
       "name": "Acácia",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/acacia.webp",
@@ -1360,7 +1360,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1471,7 +1471,7 @@
       }
     },
     {
-      "_id": "h9Pt5gf9aikkd1sX",
+      "_id": "HzlWQH9dsX0k3uc0",
       "name": "Alvolis",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/alvolis.webp",
@@ -4941,7 +4941,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -5052,7 +5052,7 @@
       }
     },
     {
-      "_id": "HTwwdQKUJtk88xXi",
+      "_id": "WgF20lyMHZxUll6d",
       "name": "Ária / Aranzirius",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/aranzirius.webp",
@@ -8075,7 +8075,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -8186,7 +8186,7 @@
       }
     },
     {
-      "_id": "6oCo5S4glxdINGaU",
+      "_id": "zcfDNkpWFBgbeEQ8",
       "name": "Bárbaro dos Ermos Púrpuras",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/barbaro-dos-ermos-purpuras.webp",
@@ -9157,7 +9157,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -9268,7 +9268,7 @@
       }
     },
     {
-      "_id": "DKeXEJb06szrv51L",
+      "_id": "pvwbyIr4k1GMZcvt",
       "name": "Capitão Tabalinn",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/capitao-tabalinn.webp",
@@ -10392,7 +10392,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -10503,7 +10503,7 @@
       }
     },
     {
-      "_id": "fuISeOvueJB8inO7",
+      "_id": "Knj7Y6lhWztkWAfv",
       "name": "Dame Lia",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/dame-lia-3.webp",
@@ -12190,7 +12190,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -12301,7 +12301,7 @@
       }
     },
     {
-      "_id": "aBTtISUdDlZZfrxb",
+      "_id": "yATcIVfIxiHVs9ot",
       "name": "Homem-Piranha",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/homem-piranha.webp",
@@ -13241,7 +13241,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -13352,7 +13352,7 @@
       }
     },
     {
-      "_id": "dTSIp4acOsf0BHCB",
+      "_id": "gB7llHJhoUji52v7",
       "name": "Serpe",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-08/tokens/serpe.webp",
@@ -14045,7 +14045,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -14063,9 +14063,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -14124,7 +14124,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -14132,11 +14132,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -14196,7 +14196,7 @@
         {
           "name": "Ferrão",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -14214,9 +14214,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -14276,7 +14276,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -14284,11 +14284,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -14472,7 +14472,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14583,7 +14583,7 @@
       }
     },
     {
-      "_id": "cRnV2LaqMYnkKq2R",
+      "_id": "4vvuTTYnB8OSjYZN",
       "name": "Veskaranda",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -15762,7 +15762,7 @@
         }
       ],
       "effects": [],
-      "folder": "HCgBulrP0NEF2n5Z",
+      "folder": "5jnYnowYCEwThvDj",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -15918,7 +15918,7 @@
           }
         }
       ],
-      "folder": "R74Fah0fyxg7837X",
+      "folder": "jRMwkELnQ6wfSnGJ",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -15978,7 +15978,7 @@
           }
         }
       ],
-      "folder": "R74Fah0fyxg7837X",
+      "folder": "jRMwkELnQ6wfSnGJ",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -16038,7 +16038,7 @@
           }
         }
       ],
-      "folder": "R74Fah0fyxg7837X",
+      "folder": "jRMwkELnQ6wfSnGJ",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -16098,7 +16098,7 @@
           }
         }
       ],
-      "folder": "R74Fah0fyxg7837X",
+      "folder": "jRMwkELnQ6wfSnGJ",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -16158,7 +16158,7 @@
           }
         }
       ],
-      "folder": "R74Fah0fyxg7837X",
+      "folder": "jRMwkELnQ6wfSnGJ",
       "sort": 500000,
       "ownership": {
         "default": 0
@@ -16218,7 +16218,7 @@
           }
         }
       ],
-      "folder": "R74Fah0fyxg7837X",
+      "folder": "jRMwkELnQ6wfSnGJ",
       "sort": 600000,
       "ownership": {
         "default": 0
@@ -16278,7 +16278,7 @@
           }
         }
       ],
-      "folder": "R74Fah0fyxg7837X",
+      "folder": "jRMwkELnQ6wfSnGJ",
       "sort": 700000,
       "ownership": {
         "default": 0
@@ -16299,7 +16299,7 @@
   ],
   "scenes": [
     {
-      "folder": "b5RWT8KHtLVuXIyu",
+      "folder": "4zGmhdTR0ZKp0XTl",
       "name": "Céu",
       "navigation": false,
       "thumb": null,
@@ -16455,7 +16455,7 @@
       }
     },
     {
-      "folder": "b5RWT8KHtLVuXIyu",
+      "folder": "4zGmhdTR0ZKp0XTl",
       "name": "Navio",
       "navigation": false,
       "thumb": null,
@@ -16611,7 +16611,7 @@
       }
     },
     {
-      "folder": "b5RWT8KHtLVuXIyu",
+      "folder": "4zGmhdTR0ZKp0XTl",
       "name": "Rio",
       "navigation": false,
       "thumb": null,
@@ -16774,27 +16774,6 @@
   "folders": [
     {
       "type": "Actor",
-      "folder": "Z4CcsmApPPryXYtp",
-      "name": "08 - Águas Turvas",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "HCgBulrP0NEF2n5Z",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": "Folder.HCgBulrP0NEF2n5Z",
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.351",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "modifiedTime": 1773367238046
-      }
-    },
-    {
-      "type": "Actor",
       "folder": null,
       "name": "Duelo de Dragões",
       "color": "#8c1946",
@@ -16816,12 +16795,12 @@
       }
     },
     {
-      "type": "Scene",
+      "type": "JournalEntry",
       "folder": null,
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "MDBCvQ2qVnRyqLbd",
+      "_id": "OkYDJW80uJ5oBFVV",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -16839,11 +16818,54 @@
     },
     {
       "type": "Scene",
-      "folder": "MDBCvQ2qVnRyqLbd",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "08 - Águas Turvas",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "b5RWT8KHtLVuXIyu",
+      "_id": "5jnYnowYCEwThvDj",
+      "description": "",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Folder.HCgBulrP0NEF2n5Z",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "lastModifiedBy": "G5EaYf87n6aQWlD8",
+        "modifiedTime": 1773367238046
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "08 - Águas Turvas",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "jRMwkELnQ6wfSnGJ",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -16860,34 +16882,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "dr2m8e1IXQ5Q1pNX",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "JournalEntry",
-      "folder": "dr2m8e1IXQ5Q1pNX",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "08 - Águas Turvas",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "R74Fah0fyxg7837X",
+      "_id": "4zGmhdTR0ZKp0XTl",
       "description": "",
       "sort": 100000,
       "flags": {},

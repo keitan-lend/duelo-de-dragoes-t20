@@ -13,6 +13,7 @@ for f in sorted(glob.glob(str(root / 'packs-src' / '*' / '*_*.json'))):
     d = json.load(open(f, encoding='utf-8'))
     if not d.get('_key', '').startswith('!adventures!'): continue
     n = d['name']
+    add(d.get('img'), f"{n}: capa")
     for a in d['actors']:
         add(a.get('img'), f"{n}: ator {a['name']}"); add(a.get('prototypeToken', {}).get('texture', {}).get('src'), f"{n}: token de {a['name']}")
     for s in d['scenes']:

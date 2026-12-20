@@ -1,12 +1,12 @@
 {
   "_key": "!adventures!0tky17Ia4sbWMvFS",
   "name": "Contos de Durtras",
-  "img": null,
-  "caption": "",
-  "description": "",
+  "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/capa.webp",
+  "caption": "Revista T20, Edição 14, Duelo de Dragões - Contos de Durtras",
+  "description": "<p style=\"text-align:justify\">Contos de Durtras é uma aventura de intriga na cidade de Durtras. Khaltass, o governante, pede que os heróis investiguem dois nobres suspeitos de traição, e o grupo precisa desvendar a rede de segredos do Shizarad para descobrir quem realmente é o inimigo. Ela é projetada para quatro personagens de 14º nível, mas pode ser ajustada para grupos maiores ou menores (veja a caixa “Equilíbrio”, na p. 6).</p>",
   "actors": [
     {
-      "_id": "u8yHC92S78jxQkEk",
+      "_id": "ctGnrwqalhkLOzEJ",
       "name": "Capanga de Elite",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/capanga-de-elite.webp",
@@ -1214,7 +1214,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1325,7 +1325,7 @@
       }
     },
     {
-      "_id": "IztHIErgkMbaPoC8",
+      "_id": "E90aHyVWrJagbuWa",
       "name": "Hassaram",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/hassaram.webp",
@@ -2489,7 +2489,7 @@
           "_id": "N9WOlW2jeAmBlRls"
         },
         {
-          "name": "2d6 poções de 1° e",
+          "name": "2d6 poções de 1°",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -5166,7 +5166,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -5277,7 +5277,7 @@
       }
     },
     {
-      "_id": "z2ElK2bWH6JkFpcf",
+      "_id": "p3VfiOOrGKWoA9q3",
       "name": "Khaltass",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/khaltass.webp",
@@ -6570,7 +6570,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -6681,7 +6681,7 @@
       }
     },
     {
-      "_id": "6oCo5S4glxdINGaU",
+      "_id": "2neRY8Kto4lW7vU2",
       "name": "Lorde Seyrus",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -10046,7 +10046,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -10157,7 +10157,7 @@
       }
     },
     {
-      "_id": "rVXsbLjV9VUAvfXR",
+      "_id": "cZoTYkbGeRcBqab0",
       "name": "Lorde Zayrren",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -10978,7 +10978,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -10996,9 +10996,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -11057,7 +11057,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -11065,11 +11065,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -11204,7 +11204,7 @@
           "_id": "2yRXYDkoiMFOJUxY"
         },
         {
-          "name": "traje de corte",
+          "name": "Traje de corte",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -11481,7 +11481,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11592,7 +11592,7 @@
       }
     },
     {
-      "_id": "OWssTdMB5COFM8QX",
+      "_id": "HMgRKNHNHFpzm8Lg",
       "name": "Mari Labareda",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-13/tokens/mari-labareda.webp",
@@ -12491,7 +12491,7 @@
           "_id": "zyov1ItOdztsljki"
         },
         {
-          "name": "escama da honra",
+          "name": "Escama da honra",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -12907,7 +12907,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -13018,7 +13018,7 @@
       }
     },
     {
-      "_id": "6iXuc3FAUsYLq4BS",
+      "_id": "QHbYtdCju1jCfBHR",
       "name": "Mari Lanceira",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-13/tokens/mari-labareda.webp",
@@ -13913,7 +13913,7 @@
           "_id": "HmdVlHRa3Q4kwZ6N"
         },
         {
-          "name": "escama da honra",
+          "name": "Escama da honra",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -14394,7 +14394,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14505,7 +14505,7 @@
       }
     },
     {
-      "_id": "nu1nE6ePn640Tba5",
+      "_id": "rMoUke3NIFS2wzI9",
       "name": "Serpe de Fogo",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -15199,7 +15199,7 @@
           "_id": "aPEkekAUeWSKw17R",
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -15278,7 +15278,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -15286,11 +15286,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -15350,7 +15350,7 @@
           "_id": "iiLooDMJujLgaIv5",
           "name": "E Ferrão",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -15429,7 +15429,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -15437,11 +15437,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -15689,7 +15689,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -15800,7 +15800,7 @@
       }
     },
     {
-      "_id": "a8urC5OwNyxDZp2W",
+      "_id": "TtEYt7Hd8ZEurMi9",
       "name": "Sir Daran Jamak",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/sir-daran.webp",
@@ -17955,7 +17955,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -18066,7 +18066,7 @@
       }
     },
     {
-      "_id": "E8B6D8XYqHtN9GFa",
+      "_id": "eeQoXrCfZrFlbSts",
       "name": "Stridnix",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-13/tokens/stridnix.webp",
@@ -19037,249 +19037,6 @@
           "_id": "lryf6E6MtPO6jiI4"
         },
         {
-          "name": "a escultora O bardo humano",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "a escultora O bardo humano Sarvikk levava sua filha a grandes tavernas<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 400000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "lV0R3UwOP2Bb9tUT"
-        },
-        {
-          "name": "onde tocava seu bandolim com",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "onde tocava seu bandolim com esmero e Contos de Durtras um sorriso no rosto O público aplaudia e elogiava a menina medusa que o acompanhava<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 500000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "loQcDsTvLxhPuSj0"
-        },
-        {
-          "name": "sempre sentada próxima ao palco",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "sempre sentada próxima ao palco<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 600000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "Xsy6rVlZtNmZoAyk"
-        },
-        {
           "name": "Forma Dracônica",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -19346,7 +19103,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -19457,7 +19214,7 @@
       }
     },
     {
-      "_id": "foqV2oJaiSwq458e",
+      "_id": "RuOsFkt4ExCm9Khi",
       "name": "Teluris",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/teluris.webp",
@@ -22235,7 +21992,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -22346,7 +22103,7 @@
       }
     },
     {
-      "_id": "iVAJ8IHkxbBSOwIb",
+      "_id": "xL9c6FCWQ24uGTGY",
       "name": "Amazona de Pedra",
       "type": "npc",
       "img": "icons/svg/mystery-man.svg",
@@ -23036,7 +22793,7 @@
         {
           "name": "Espada de pedra x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -23054,9 +22811,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -23115,7 +22872,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -23123,11 +22880,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -23251,7 +23008,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -23362,7 +23119,7 @@
       }
     },
     {
-      "_id": "Y4Bqpa8GJ88A5Mls",
+      "_id": "2aGVvzFMzwQ6MHzD",
       "name": "Kazirim",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-14/tokens/kazirim.webp",
@@ -24526,7 +24283,7 @@
           "_id": "YeXfPwg7X3EdzBp4"
         },
         {
-          "name": "2d6 poções de 1° e",
+          "name": "2d6 poções de 1°",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -27203,7 +26960,7 @@
         }
       ],
       "effects": [],
-      "folder": "ZSALEga3nWKUjpH4",
+      "folder": "S6439DED92pLdxYC",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -27359,7 +27116,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -27419,7 +27176,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -27479,7 +27236,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -27539,7 +27296,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -27599,7 +27356,7 @@
           }
         }
       ],
-      "folder": "14zhFn07dLXCZR60",
+      "folder": "D9A6bYwsHmntbytQ",
       "sort": 500000,
       "ownership": {
         "default": 0
@@ -27620,7 +27377,7 @@
   ],
   "scenes": [
     {
-      "folder": "FwGBfcv4ZI3Ll7Lo",
+      "folder": "bpKQqYplpjWm0l9I",
       "name": "Ateliê",
       "navigation": false,
       "thumb": null,
@@ -27776,7 +27533,7 @@
       }
     },
     {
-      "folder": "FwGBfcv4ZI3Ll7Lo",
+      "folder": "bpKQqYplpjWm0l9I",
       "name": "Escritório",
       "navigation": false,
       "thumb": null,
@@ -27932,7 +27689,7 @@
       }
     },
     {
-      "folder": "FwGBfcv4ZI3Ll7Lo",
+      "folder": "bpKQqYplpjWm0l9I",
       "name": "Museu",
       "navigation": false,
       "thumb": null,
@@ -28099,7 +27856,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "GapqcBBRNNlD8GFq",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -28117,55 +27918,11 @@
     },
     {
       "type": "Actor",
-      "folder": "GapqcBBRNNlD8GFq",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "14 - Contos de Durtras",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "ZSALEga3nWKUjpH4",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "jxJvHXIpl6pdWrDO",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "jxJvHXIpl6pdWrDO",
-      "name": "14 - Contos de Durtras",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "FwGBfcv4ZI3Ll7Lo",
+      "_id": "S6439DED92pLdxYC",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -28183,13 +27940,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "14 - Contos de Durtras",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "DUhXnIHoe3eUUVE3",
+      "_id": "D9A6bYwsHmntbytQ",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -28204,12 +27961,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "DUhXnIHoe3eUUVE3",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "14 - Contos de Durtras",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "14zhFn07dLXCZR60",
+      "_id": "bpKQqYplpjWm0l9I",
       "description": "",
       "sort": 100000,
       "flags": {},

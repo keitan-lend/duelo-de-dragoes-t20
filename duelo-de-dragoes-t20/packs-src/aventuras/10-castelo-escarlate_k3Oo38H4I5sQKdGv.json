@@ -1,12 +1,12 @@
 {
   "_key": "!adventures!k3Oo38H4I5sQKdGv",
   "name": "Castelo Escarlate",
-  "img": "https://i.imgur.com/TujwbjT.png",
+  "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/capa.webp",
   "caption": "Revista T20, Edição 10, Duelo de Dragões - Castelo Escarlate",
   "description": "<p style=\"text-align:justify\">Castelo Escarlate é uma aventura projetada para quatro personagens de 10º nível, mas pode ser ajustada para grupos maiores ou menores. Caso precise fazer ajustes, veja a caixa “Equilíbrio”, na p. 6.</p>",
   "actors": [
     {
-      "_id": "9bKAUC3icdgmBANY",
+      "_id": "IYRikK2rg6QOU7TV",
       "name": "Clériga de Kallyadranoch",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/clerigos-de-kallyadranoch.webp",
@@ -3825,7 +3825,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -3936,7 +3936,7 @@
       }
     },
     {
-      "_id": "5BCOlDjbour6LU0J",
+      "_id": "XZphX79tYZFCGGvx",
       "name": "Dame Lia",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/dame-lia.webp",
@@ -5623,7 +5623,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -5734,7 +5734,7 @@
       }
     },
     {
-      "_id": "r8qcyRoakocT8ZMv",
+      "_id": "kzk7tVWUpSEZGS4P",
       "name": "Dracomante",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/dracomante.webp",
@@ -6491,7 +6491,7 @@
           "_id": "RhG9lELNzukL8m6k"
         },
         {
-          "name": "pergaminho de Explosão de Chamas",
+          "name": "Pergaminho de Explosão de Chamas",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -6572,7 +6572,7 @@
           "_id": "sp6yOU1nbBQFPMsN"
         },
         {
-          "name": "pergaminho de Bola de Fogo",
+          "name": "Pergaminho de Bola de Fogo",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -8489,7 +8489,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -8600,7 +8600,7 @@
       }
     },
     {
-      "_id": "oKs6SZRcphu5nQlA",
+      "_id": "eQp0mZ3KSlVY1DqL",
       "name": "Duplo Cultista",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/duplo-cultista.webp",
@@ -9708,7 +9708,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -9819,7 +9819,7 @@
       }
     },
     {
-      "_id": "NlbkBbybZp646HO9",
+      "_id": "a7GALpGKeTDBZ9BJ",
       "name": "Kallyagrai do Fogo Inferior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/kallyagrai-do-fogo-inferior.webp",
@@ -10780,7 +10780,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -10891,7 +10891,7 @@
       }
     },
     {
-      "_id": "EPNhITNb20wSJ75k",
+      "_id": "8vJfAFeRBK0yul7B",
       "name": "Kallyagrai do Fogo Superior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/kallyagrai-do-fogo-superior.webp",
@@ -11852,7 +11852,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11963,7 +11963,7 @@
       }
     },
     {
-      "_id": "lIkLkkywAu0NYv3G",
+      "_id": "qVImUgI07JtsJJWw",
       "name": "Kann’drazu",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/kann-drazu.webp",
@@ -12646,9 +12646,9 @@
       },
       "items": [
         {
-          "name": "Mordida espectral +30 (4d12 trevas,",
+          "name": "Mordida espectral",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -12666,9 +12666,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -12705,8 +12705,8 @@
                 "type": "dano",
                 "parts": [
                   [
-                    "4d10+8",
-                    "perfuracao",
+                    "4d12",
+                    "trevas",
                     "weapon"
                   ],
                   [
@@ -12727,7 +12727,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -12735,11 +12735,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -12928,7 +12928,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -13039,7 +13039,7 @@
       }
     },
     {
-      "_id": "aBTtISUdDlZZfrxb",
+      "_id": "cHbr37mEO7af55PQ",
       "name": "Mari Labareda",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/mari-labareda.webp",
@@ -13936,7 +13936,7 @@
           "_id": "OYI2Pddo9lM79mwJ"
         },
         {
-          "name": "escama da honra",
+          "name": "Escama da honra",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -14352,7 +14352,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -14463,7 +14463,7 @@
       }
     },
     {
-      "_id": "qcn5mCyntWqzeJKm",
+      "_id": "l4FuyAfNx1gRsWh4",
       "name": "Sorriso",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/sorriso.webp",
@@ -15498,7 +15498,7 @@
         }
       ],
       "effects": [],
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -15609,10 +15609,10 @@
       }
     },
     {
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "name": "Jornada para tyros",
       "type": "hazard",
-      "_id": "RebG7w126O0OqQiS",
+      "_id": "VEvtS4CtYkvdGi80",
       "img": "icons/svg/hazard.svg",
       "system": {
         "attributes": {
@@ -15738,10 +15738,10 @@
       }
     },
     {
-      "folder": "LejoBQ4mveVZJ7C3",
+      "folder": "cTacUK7UAGNTdLRH",
       "name": "Zarllach Fariell",
       "type": "npc",
-      "_id": "6dsNpsYLqcIb30nX",
+      "_id": "abHCjLIzxuUbMzoo",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-10/tokens/zarllach-fariell.webp",
       "system": {
         "atributos": {
@@ -16692,7 +16692,7 @@
           }
         }
       ],
-      "folder": "5IC7wHDZRN076CtN",
+      "folder": "lj5nNtMiScz36ip7",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -16752,7 +16752,7 @@
           }
         }
       ],
-      "folder": "5IC7wHDZRN076CtN",
+      "folder": "lj5nNtMiScz36ip7",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -16812,7 +16812,7 @@
           }
         }
       ],
-      "folder": "5IC7wHDZRN076CtN",
+      "folder": "lj5nNtMiScz36ip7",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -16872,7 +16872,7 @@
           }
         }
       ],
-      "folder": "5IC7wHDZRN076CtN",
+      "folder": "lj5nNtMiScz36ip7",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -16932,7 +16932,7 @@
           }
         }
       ],
-      "folder": "5IC7wHDZRN076CtN",
+      "folder": "lj5nNtMiScz36ip7",
       "sort": 500000,
       "ownership": {
         "default": 0
@@ -16953,7 +16953,7 @@
   ],
   "scenes": [
     {
-      "folder": "VPOd8qOk2mPgrMLl",
+      "folder": "cuO7w4Mx8Er0mVNA",
       "name": "Câmara",
       "navigation": false,
       "thumb": null,
@@ -17109,7 +17109,7 @@
       }
     },
     {
-      "folder": "VPOd8qOk2mPgrMLl",
+      "folder": "cuO7w4Mx8Er0mVNA",
       "name": "Praça de Tyros",
       "navigation": false,
       "thumb": null,
@@ -17265,7 +17265,7 @@
       }
     },
     {
-      "folder": "VPOd8qOk2mPgrMLl",
+      "folder": "cuO7w4Mx8Er0mVNA",
       "name": "Túneis",
       "navigation": false,
       "thumb": null,
@@ -17428,28 +17428,6 @@
   "folders": [
     {
       "type": "Actor",
-      "folder": "Z4CcsmApPPryXYtp",
-      "name": "10 - Castelo Escarlate",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "LejoBQ4mveVZJ7C3",
-      "description": "",
-      "sort": 300000,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": "Folder.LejoBQ4mveVZJ7C3",
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.351",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1773362595543,
-        "modifiedTime": 1773367373444,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
-      }
-    },
-    {
-      "type": "Actor",
       "folder": null,
       "name": "Duelo de Dragões",
       "color": "#8c1946",
@@ -17471,12 +17449,12 @@
       }
     },
     {
-      "type": "Scene",
+      "type": "JournalEntry",
       "folder": null,
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "h6pSVnBP2bkODPtY",
+      "_id": "OkYDJW80uJ5oBFVV",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -17494,11 +17472,55 @@
     },
     {
       "type": "Scene",
-      "folder": "h6pSVnBP2bkODPtY",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "10 - Castelo Escarlate",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "VPOd8qOk2mPgrMLl",
+      "_id": "cTacUK7UAGNTdLRH",
+      "description": "",
+      "sort": 300000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Folder.LejoBQ4mveVZJ7C3",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "createdTime": 1773362595543,
+        "modifiedTime": 1773367373444,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "10 - Castelo Escarlate",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "lj5nNtMiScz36ip7",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -17515,34 +17537,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "Tf9fo1jnOyoUwmDC",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "JournalEntry",
-      "folder": "Tf9fo1jnOyoUwmDC",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "10 - Castelo Escarlate",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "5IC7wHDZRN076CtN",
+      "_id": "cuO7w4Mx8Er0mVNA",
       "description": "",
       "sort": 100000,
       "flags": {},

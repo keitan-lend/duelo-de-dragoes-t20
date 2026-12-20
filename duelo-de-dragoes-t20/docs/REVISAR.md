@@ -33,3 +33,6 @@ Gerado a partir dos PDFs com o parser de fichas do sistema (veja `ATORES.md`). A
 - **Saqueadores (01):** não deu para saber qual token é o do escudo e qual é o das machadinhas; ficaram "saqueador" para as machadinhas e "saqueadora" para o escudo. Trocar se estiver invertido.
 - **Mapas:** nas revistas 2, 3, 4 e 10 a versão "sem grid" tem só 608 px de largura, então o conversor usa a versão de impressão (2534 px) e apaga a grade. Na 01 nenhum mapa tem grade impressa detectável (usei 300 px e o deslocamento padrão). Na 07 a "Masmorra (Mestre)" assume a mesma grade fina (≈38 px) da versão de jogadores.
 - **Hanalendariana (06 e 07):** aparece nas duas, como no texto das revistas.
+
+## Capas
+Todas as 20 aventuras usam a capa da própria revista (página 1 do PDF, renderizada em `assets/aventura-NN/capa.webp`). Elas já vêm no módulo; para refazê-las use `python scripts/make-covers.py originais`.

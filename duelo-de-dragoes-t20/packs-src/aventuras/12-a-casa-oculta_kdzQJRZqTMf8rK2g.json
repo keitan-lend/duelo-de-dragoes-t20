@@ -1,12 +1,12 @@
 {
   "_key": "!adventures!kdzQJRZqTMf8rK2g",
   "name": "A Casa Oculta",
-  "img": null,
-  "caption": "",
-  "description": "",
+  "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/capa.webp",
+  "caption": "Revista T20, Edição 12, Duelo de Dragões - A Casa Oculta",
+  "description": "<p style=\"text-align:justify\">A Casa Oculta segue a campanha Duelo de Dragões. Depois de enfrentar as criaturas que os atacam no caminho, os heróis conhecem Violeta, druida da Casa Oculta, que os leva até uma pequena ilha no centro de Allinthonarid, onde vivem as druidas do lugar, a maioria dahllan. Ela é projetada para quatro personagens de 12º nível, mas pode ser ajustada para grupos maiores ou menores (veja a caixa “Equilíbrio”, na p. 6).</p>",
   "actors": [
     {
-      "_id": "GMr6RMwFHl7Pz8WJ",
+      "_id": "bM91W6LpvOjXijMF",
       "name": "Açucena de Allihanna",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/acucena.webp",
@@ -2650,7 +2650,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -2761,7 +2761,7 @@
       }
     },
     {
-      "_id": "fS6GbUOOXRvf33X6",
+      "_id": "9QjeUyNKQCzyXNuW",
       "name": "Açucena de Kallyadranoch",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/acucena-ameaca.webp",
@@ -4373,7 +4373,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -4484,7 +4484,7 @@
       }
     },
     {
-      "_id": "GmqmkvDmj4Amoe5M",
+      "_id": "J2XvdXQpU4r7eJMr",
       "name": "Cavaleiro de Kallyadranoch",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/cavaleiro-de-kally.webp",
@@ -5159,73 +5159,6 @@
         "name": "Cavaleiro de Kallyadranoch ND 8"
       },
       "items": [
-        {
-          "name": "corpo a corpo.",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "PyT9LpJIVb7UwQ2L"
-        },
         {
           "name": "Lança montada",
           "type": "arma",
@@ -5921,7 +5854,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -6032,7 +5965,7 @@
       }
     },
     {
-      "_id": "ZYUmhDvNbYPJkq7S",
+      "_id": "Hrh8tGPxexHqepre",
       "name": "Clérigo de Kally",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/cleriga-de-kally.webp",
@@ -9851,7 +9784,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -9962,7 +9895,7 @@
       }
     },
     {
-      "_id": "EPNhITNb20wSJ75k",
+      "_id": "ugirzcOAbXpvFuwP",
       "name": "Kallyagrai do Ácido Superior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/kallyagrai-do-acido-superior.webp",
@@ -10652,7 +10585,7 @@
           "_id": "GgmPX8YlsBuMwqRT",
           "name": "Pancada",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -10731,7 +10664,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -10739,11 +10672,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -10996,7 +10929,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -11107,7 +11040,7 @@
       }
     },
     {
-      "_id": "lIkLkkywAu0NYv3G",
+      "_id": "nGi8H4lMVmlFkG3H",
       "name": "Kallyagrai do Fogo Superior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/kallyagrai-do-fogo-superior.webp",
@@ -12068,7 +12001,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -12179,7 +12112,7 @@
       }
     },
     {
-      "_id": "VzUHrLXJlUoZeqMw",
+      "_id": "ddsdWXlhn9qnI2lQ",
       "name": "Kallyagrai do Veneno Superior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/kallyagrai-do-veneno-superior.webp",
@@ -12870,7 +12803,7 @@
         {
           "name": "Garras x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -12888,9 +12821,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -12949,7 +12882,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -12957,11 +12890,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -13021,7 +12954,7 @@
         {
           "name": "Cauda",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -13039,9 +12972,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -13100,7 +13033,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -13108,11 +13041,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -13491,7 +13424,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -13602,7 +13535,7 @@
       }
     },
     {
-      "_id": "vIlVXBo56xL1BtyY",
+      "_id": "ktuf9QC3GSoA0fxU",
       "name": "Violeta",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/violeta.webp",
@@ -14641,7 +14574,7 @@
           "_id": "EQfvffRpbBu7Jmfz"
         },
         {
-          "name": "incensos para Oração (T$ 700)",
+          "name": "Incensos para Oração (T$ 700)",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -17151,7 +17084,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -17262,7 +17195,7 @@
       }
     },
     {
-      "_id": "v81bAorpGw2xppLh",
+      "_id": "BivKj9lQpNgatEXM",
       "name": "Opala",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-12/tokens/opala.webp",
@@ -17946,7 +17879,7 @@
         {
           "name": "Língua",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -17964,9 +17897,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -18026,7 +17959,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -18034,11 +17967,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -18352,7 +18285,7 @@
         }
       ],
       "effects": [],
-      "folder": "s3UdazMwy00JRKhZ",
+      "folder": "noizmVAJSp0HFRNf",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -18508,7 +18441,7 @@
           }
         }
       ],
-      "folder": "tKNGp9wdSw8UbQox",
+      "folder": "gMSw4Zf3x0zKUxXp",
       "sort": 100000,
       "ownership": {
         "default": 0
@@ -18568,7 +18501,7 @@
           }
         }
       ],
-      "folder": "tKNGp9wdSw8UbQox",
+      "folder": "gMSw4Zf3x0zKUxXp",
       "sort": 200000,
       "ownership": {
         "default": 0
@@ -18628,7 +18561,7 @@
           }
         }
       ],
-      "folder": "tKNGp9wdSw8UbQox",
+      "folder": "gMSw4Zf3x0zKUxXp",
       "sort": 300000,
       "ownership": {
         "default": 0
@@ -18688,7 +18621,7 @@
           }
         }
       ],
-      "folder": "tKNGp9wdSw8UbQox",
+      "folder": "gMSw4Zf3x0zKUxXp",
       "sort": 400000,
       "ownership": {
         "default": 0
@@ -18748,7 +18681,7 @@
           }
         }
       ],
-      "folder": "tKNGp9wdSw8UbQox",
+      "folder": "gMSw4Zf3x0zKUxXp",
       "sort": 500000,
       "ownership": {
         "default": 0
@@ -18769,7 +18702,7 @@
   ],
   "scenes": [
     {
-      "folder": "kDHNGbbMzBIhlVtb",
+      "folder": "rWWlCDCX1AsuaOIm",
       "name": "Casa",
       "navigation": false,
       "thumb": null,
@@ -18925,7 +18858,7 @@
       }
     },
     {
-      "folder": "kDHNGbbMzBIhlVtb",
+      "folder": "rWWlCDCX1AsuaOIm",
       "name": "Pântano",
       "navigation": false,
       "thumb": null,
@@ -19081,7 +19014,7 @@
       }
     },
     {
-      "folder": "kDHNGbbMzBIhlVtb",
+      "folder": "rWWlCDCX1AsuaOIm",
       "name": "Plantação",
       "navigation": false,
       "thumb": null,
@@ -19248,7 +19181,51 @@
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "YWt3sLzjV3GYIjvB",
+      "_id": "Z4CcsmApPPryXYtp",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "OkYDJW80uJ5oBFVV",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -19266,55 +19243,11 @@
     },
     {
       "type": "Actor",
-      "folder": "YWt3sLzjV3GYIjvB",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "12 - A Casa Oculta",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "s3UdazMwy00JRKhZ",
-      "description": "",
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "QzcxvaDpMfcLhDGz",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "Scene",
-      "folder": "QzcxvaDpMfcLhDGz",
-      "name": "12 - A Casa Oculta",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "kDHNGbbMzBIhlVtb",
+      "_id": "noizmVAJSp0HFRNf",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -19332,13 +19265,13 @@
     },
     {
       "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "12 - A Casa Oculta",
+      "color": "#c01c28",
       "sorting": "a",
-      "_id": "RB09LxjQsfvyanjz",
+      "_id": "gMSw4Zf3x0zKUxXp",
       "description": "",
-      "sort": 0,
+      "sort": 100000,
       "flags": {},
       "_stats": {
         "coreVersion": "14.370",
@@ -19353,12 +19286,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": "RB09LxjQsfvyanjz",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "12 - A Casa Oculta",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "tKNGp9wdSw8UbQox",
+      "_id": "rWWlCDCX1AsuaOIm",
       "description": "",
       "sort": 100000,
       "flags": {},

@@ -1,12 +1,12 @@
 {
   "_key": "!adventures!0hta8HhjmeRpJbZa",
   "name": "Inverno Inesperado",
-  "img": "https://i.imgur.com/45nt2zl.png",
+  "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/capa.webp",
   "caption": "Revista T20, Edição 01, Duelo de Dragões - Inverno Inesperado.",
   "description": "<p style=\"text-align:justify\">Inverno Inesperado é o começo de uma grande saga. É uma aventura repleta de ação, exploração e oportunidades para interação social com os personagens que acompanham o grupo na caravana. Adequa-se tanto a jogadores iniciantes quanto a veteranos; as cenas iniciais servem como apresentação dos fundamentos do sistema, enquanto as revelações graduais sobre o cenário deixam os veteranos cientes do escopo de sua missão maior. Em média, a aventura deve levar quatro sessões para ser concluída. Ela é projetada para quatro personagens de 1º nível, mas pode ser facilmente ajustada para grupos maiores ou menores (veja a caixa “Equilíbrio”, na página 6, para mais detalhes).</p>",
   "actors": [
     {
-      "_id": "owFRdwWIbNpAKZo8",
+      "_id": "UsY9PPV5sZcYiIEm",
       "name": "Glop de Gelo",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/glop-de-gelo.webp",
@@ -698,7 +698,7 @@
         {
           "name": "Pancada",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -716,9 +716,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -781,7 +781,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -789,11 +789,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -852,7 +852,7 @@
         }
       ],
       "effects": [],
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -963,7 +963,7 @@
       }
     },
     {
-      "_id": "1uQGngetiRKxqU5k",
+      "_id": "XbYEP97yjrxvq9Ab",
       "name": "Saqueador das Uivantes (Machadinhas)",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/saqueador-das-uivantes.webp",
@@ -1878,7 +1878,7 @@
         }
       ],
       "effects": [],
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -1989,7 +1989,7 @@
       }
     },
     {
-      "_id": "u8yHC92S78jxQkEk",
+      "_id": "tkDdBz7bZuVIxzgE",
       "name": "Saqueador das Uivantes (Escudo)",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/saqueadora-das-uivantes.webp",
@@ -2980,7 +2980,7 @@
         }
       ],
       "effects": [],
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -3091,7 +3091,7 @@
       }
     },
     {
-      "_id": "JibIZfc7ousBUuog",
+      "_id": "sNIrW3P1tFZPahdn",
       "name": "Kallyagrai do Frio Inferior",
       "type": "npc",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/kallyagrai-do-frio-inferior.webp",
@@ -3783,7 +3783,7 @@
         {
           "name": "Garras x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -3801,9 +3801,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -3862,7 +3862,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -3870,11 +3870,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -3934,7 +3934,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -3952,9 +3952,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -4013,7 +4013,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -4021,11 +4021,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -4279,7 +4279,7 @@
         }
       ],
       "effects": [],
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "sort": 0,
       "flags": {},
       "ownership": {
@@ -4390,10 +4390,10 @@
       }
     },
     {
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "name": "Doce",
       "type": "simple",
-      "_id": "SIMghKOzF48jo48j",
+      "_id": "yn0GNq2ejfEpc5Gz",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/doce.webp",
       "system": {
         "atributos": {
@@ -5276,10 +5276,10 @@
       }
     },
     {
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "name": "Nicanor",
       "type": "simple",
-      "_id": "AhKCIIYE9MhudT2f",
+      "_id": "ph1jLx4awOESCy6Q",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/nicanor.webp",
       "system": {
         "atributos": {
@@ -6162,10 +6162,10 @@
       }
     },
     {
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "name": "Orendir",
       "type": "simple",
-      "_id": "z5A93U8dpmfExR9k",
+      "_id": "OGSUWykEqsgLfUvL",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/orendir.webp",
       "system": {
         "atributos": {
@@ -7048,10 +7048,10 @@
       }
     },
     {
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "name": "Safira",
       "type": "simple",
-      "_id": "8O9eprEet40Tu9Ls",
+      "_id": "0wuioD4humBJMyLY",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/safira.webp",
       "system": {
         "atributos": {
@@ -7934,10 +7934,10 @@
       }
     },
     {
-      "folder": "QQRWXI3O8U52k2o0",
+      "folder": "BDcB6K9zWdTo7fTT",
       "name": "Zaldrin",
       "type": "simple",
-      "_id": "0Y17UW6XOvyGxuJY",
+      "_id": "7KCWcTWyfxABmuoB",
       "img": "modules/duelo-de-dragoes-t20/assets/aventura-01/tokens/zaldrin.webp",
       "system": {
         "atributos": {
@@ -8825,7 +8825,7 @@
   "journal": [],
   "scenes": [
     {
-      "folder": "OIOWXws1LGeICUXo",
+      "folder": "uCWsIYkUa3XD7lBO",
       "name": "Esgoto",
       "navigation": false,
       "thumb": null,
@@ -8981,7 +8981,7 @@
       }
     },
     {
-      "folder": "OIOWXws1LGeICUXo",
+      "folder": "uCWsIYkUa3XD7lBO",
       "name": "Estrada de Neve",
       "navigation": false,
       "thumb": null,
@@ -9137,7 +9137,7 @@
       }
     },
     {
-      "folder": "OIOWXws1LGeICUXo",
+      "folder": "uCWsIYkUa3XD7lBO",
       "name": "Torre",
       "navigation": false,
       "thumb": null,
@@ -9300,28 +9300,6 @@
   "folders": [
     {
       "type": "Actor",
-      "folder": "Z4CcsmApPPryXYtp",
-      "name": "01 - Inverno Inesperado",
-      "color": "#c01c28",
-      "sorting": "a",
-      "_id": "QQRWXI3O8U52k2o0",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": "Folder.QQRWXI3O8U52k2o0",
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.351",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.014",
-        "createdTime": 1772151171508,
-        "modifiedTime": 1773366889783,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
-      }
-    },
-    {
-      "type": "Actor",
       "folder": null,
       "name": "Duelo de Dragões",
       "color": "#8c1946",
@@ -9343,12 +9321,12 @@
       }
     },
     {
-      "type": "Scene",
+      "type": "JournalEntry",
       "folder": null,
       "name": "Duelo de Dragões",
       "color": "#6b0606",
       "sorting": "a",
-      "_id": "ctqeKqK0MGdTQ5rN",
+      "_id": "OkYDJW80uJ5oBFVV",
       "description": "",
       "sort": 0,
       "flags": {},
@@ -9366,11 +9344,55 @@
     },
     {
       "type": "Scene",
-      "folder": "ctqeKqK0MGdTQ5rN",
+      "folder": null,
+      "name": "Duelo de Dragões",
+      "color": "#6b0606",
+      "sorting": "a",
+      "_id": "CrQayKHx3TBurroL",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": "Z4CcsmApPPryXYtp",
       "name": "01 - Inverno Inesperado",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "OIOWXws1LGeICUXo",
+      "_id": "BDcB6K9zWdTo7fTT",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Folder.QQRWXI3O8U52k2o0",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.014",
+        "createdTime": 1772151171508,
+        "modifiedTime": 1773366889783,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "OkYDJW80uJ5oBFVV",
+      "name": "01 - Inverno Inesperado",
+      "color": "#c01c28",
+      "sorting": "a",
+      "_id": "wfaHl7bUfMnBBseR",
       "description": "",
       "sort": 100000,
       "flags": {},
@@ -9387,34 +9409,12 @@
       }
     },
     {
-      "type": "JournalEntry",
-      "folder": null,
-      "name": "Duelo de Dragões",
-      "color": "#6b0606",
-      "sorting": "a",
-      "_id": "MDV4z3ZopF4itokz",
-      "description": "",
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.370",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      }
-    },
-    {
-      "type": "JournalEntry",
-      "folder": "MDV4z3ZopF4itokz",
+      "type": "Scene",
+      "folder": "CrQayKHx3TBurroL",
       "name": "01 - Inverno Inesperado",
       "color": "#c01c28",
       "sorting": "a",
-      "_id": "OyH0HrltF2hYzO7G",
+      "_id": "uCWsIYkUa3XD7lBO",
       "description": "",
       "sort": 100000,
       "flags": {},

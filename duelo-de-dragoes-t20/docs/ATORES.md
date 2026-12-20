@@ -14,6 +14,8 @@ As revistas 1 a 11 usam títulos de habilidade em **caixa alta** (ex.: "ESCUDO D
 
 Para as aventuras 1 a 10, `scripts/dev/update_old_adventure.py` aplica o mesmo fluxo sobre o documento original: regenera as fichas, mantém os atores sem bloco, liga os tokens locais, cria cenas e diários e corrige a grafia da pasta da aventura 10. `scripts/dev/map_cfg_old.py` mede a grade dos mapas dessas aventuras.
 
+Depois de gerar as aventuras, `scripts/dev/polish_actors.py` faz a limpeza final (idempotente): ataques naturais sem as propriedades da Adaga, nomes com hifenização ou texto truncado, e itens espúrios de tesouro. `normalize_ids.py` garante ids únicos entre as aventuras.
+
 ## O que vem pronto
 Atributos, PV, PM, Defesa, resistências (FORT/REF/VON), perícias, deslocamento, tipo e tamanho, ataques (arma do compêndio quando existe), equipamento, tesouro, habilidades com a descrição da revista e magias do compêndio do sistema.
 

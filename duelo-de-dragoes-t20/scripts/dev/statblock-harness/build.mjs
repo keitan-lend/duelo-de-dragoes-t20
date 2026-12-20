@@ -127,6 +127,8 @@ function fallbackWeapons(line,s,parser,items){
     const base=PACKS['equipamentos'].find(i=>i.type==='arma'&&i.name==='Adaga'); const d=newItemBase(base);
     d.name=titleCase(nome); d.img='systems/tormenta20/icons/itens/equipamentos/adaga.webp'; d.system.description={value:'',unidentified:''};
     d.system.preco=0; d.system.espacos=0; d.system.equipado=1; if(qtd>1) d.system.qtd=qtd;
+    for(const k of Object.keys(d.system.propriedades||{})) d.system.propriedades[k]=false;   // ataque natural: sem as propriedades da Adaga
+    d.img='icons/svg/combat.svg';
     const dm=m[4].split(',')[0].match(/(\d+d\d+(?:[+-]\d+)?)/); const crit=(m[4].split(',')[1]||'').trim().match(/(\d+)?\/?(x\d+)?/);
     const dano=d.system.rolls.find(r=>r.type==='dano'); if(dano&&dm) dano.parts=[[dm[1],'corte','weapon'],['','','']];
     d.system.criticoM=crit&&crit[1]?Number(crit[1]):20; d.system.criticoX=crit&&crit[2]?Number(crit[2].slice(1)):2;
