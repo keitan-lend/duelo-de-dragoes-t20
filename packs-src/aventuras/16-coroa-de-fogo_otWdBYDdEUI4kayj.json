@@ -1043,249 +1043,6 @@
           "_id": "nTuorcSF8WNDliHG"
         },
         {
-          "name": "mais antigos e mais poderosos",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "mais antigos e mais poderosos de toda Arton Entre eles<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 500000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "7MLPF0pPJdfgBR2B"
-        },
-        {
-          "name": "um se destaca ainda mais",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "um se destaca ainda mais É um exemplo do que é conside rado um dragão — poderoso<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 600000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "0RHPlPdmEYwOs4Fi"
-        },
-        {
-          "name": "orgulhoso",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "orgulhoso<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 700000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "tZ4PDrY46u5IG78w"
-        },
-        {
           "name": "Ataque Furtivo",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/ameacas/ataque-furtivo.webp",
@@ -1705,7 +1462,10 @@
             "condi": 0
           },
           "sentidos": {
-            "value": [],
+            "value": [
+              "cegas",
+              "escuro"
+            ],
             "custom": ""
           },
           "conjuracao": "int",
@@ -1732,18 +1492,18 @@
         },
         "detalhes": {
           "biography": {
-            "value": "<p>Magias Como um conjurador arcano de 20º nível (CD 55, limite de PM 32).</p>",
+            "value": "<p><strong>Magias.</strong> Como um conjurador arcano de 20º nível (CD 55, limite de PM 32).</p>",
             "public": ""
           },
           "raca": "Dragão",
           "tipo": "mon",
           "divindade": "",
           "equipamento": "",
-          "resistencias": "imunidade a encan-tamento e fogo; redução de dano 20; resistência a magia +5; vulnerabilidade a frio",
+          "resistencias": "imunidade a encantamento e fogo, redução de dano 20, resistência a magia +5, vulnerabilidade a frio",
           "tesouro": "10 peças de couro de dragão (CD 35 para extrair).",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Mordida +66 (10d20+60, 16) e duas garras +61 (10d20+60, 16). Aqui Está, Aqui Pertence Uma criatura em alcance longo que use habilidades de transporte planar (como Teletransporte) deve fazer um teste de Vontade (CD 55). Se falhar a habili dade não tem efeito, mas os PM são gastos mesmo assim. Aura Aterradora Vontade CD 55 evita (Tormenta20, p. 311). Uma criatura que falha no teste de Vontade contra a Aura",
+          "ataquescac": "Mordida +66 (10d20+60, 16) e duas garras +61 (10d20+60, 16).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -2277,78 +2037,12 @@
       },
       "items": [
         {
-          "name": "Sckhar",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
+          "name": "Mordida",
+          "type": "arma",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "ND S+",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "YOnH7IhveMieY4wE"
-        },
-        {
-          "name": "Mordida",
-          "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -2363,9 +2057,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -2424,7 +2118,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -2432,11 +2126,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -2496,10 +2190,10 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
-          "sort": 300000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -2514,9 +2208,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -2575,7 +2269,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -2583,11 +2277,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -2645,17 +2339,17 @@
           "_id": "YSzwpaaO8arGjbJK"
         },
         {
-          "name": "Aterradora de",
+          "name": "Aqui Está, Aqui Pertence",
           "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>Sckhar sofre 8d6 pontos de dano psíquico.</p>",
+              "value": "<p>Uma criatura em alcance longo que use habilidades de transporte planar (como Teletransporte) deve fazer um teste de Vontade (CD 55). Se falhar a habilidade não tem efeito, mas os PM são gastos mesmo assim.</p>",
               "unidentified": ""
             },
             "source": "",
             "ativacao": {
-              "execucao": "",
+              "execucao": "action",
               "custo": 0,
               "qtd": "",
               "condicao": "",
@@ -2672,15 +2366,15 @@
             },
             "efeito": "",
             "alcance": "none",
-            "area": "",
+            "area": "cubo 3m de lado",
             "resistencia": {
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos Metade"
             },
             "rolls": [],
-            "tipo": "ability",
+            "tipo": "racial",
             "subtipo": "",
             "origin": "",
             "tags": [],
@@ -2702,7 +2396,72 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "NJHdAI6uWr46AAvb",
+          "_id": "msyOq6dwldoOo9n9",
+          "folder": null,
+          "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Aura Aterradora",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
+          "system": {
+            "description": {
+              "value": "<p>Vontade CD 55 evita (Tormenta20, p. 311). Uma criatura que falha no teste de Vontade contra a Aura Aterradora de Sckhar sofre 8d6 pontos de dano psíquico.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "cubo 3m de lado",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos Metade"
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "QUQ5jY9HWjILirD7",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -2780,7 +2539,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando Sckhar faz um teste de perícia (exceto de ataque), passa automati camente neste teste.</p>",
+              "value": "<p>Uma vez por rodada, quando Sckhar faz um teste de perícia (exceto de ataque), passa automaticamente neste teste.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -2977,7 +2736,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Sckhar pode manter dois efeitos sustenta-dos simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).</p>",
+              "value": "<p>Sckhar pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 38",
@@ -3179,7 +2938,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quan-do lança uma magia com execução de ação completa ou menor, Sckhar muda sua execução para livre.</p>",
+              "value": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Sckhar muda sua execução para livre.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 131",
@@ -3340,8 +3099,8 @@
                 "type": "dano",
                 "parts": [
                   [
-                    "6d12",
-                    "perda",
+                    "30d12",
+                    "fogo",
                     ""
                   ]
                 ],
@@ -3808,7 +3567,7 @@
             "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
             "ativacao": {
               "execucao": "action",
-              "custo": 3,
+              "custo": 27,
               "qtd": "",
               "condicao": "",
               "special": ""
@@ -3845,7 +3604,7 @@
                 "type": "dano",
                 "parts": [
                   [
-                    "6d6",
+                    "18d10",
                     "fogo",
                     ""
                   ]
@@ -4325,8 +4084,8 @@
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 183",
             "ativacao": {
-              "execucao": "action",
-              "custo": 3,
+              "execucao": "reaction",
+              "custo": 11,
               "qtd": "",
               "condicao": "",
               "special": ""
@@ -4530,12 +4289,12 @@
                 "parts": [
                   [
                     "15d6",
-                    "fogo",
+                    "impacto",
                     ""
                   ],
                   [
-                    "15d6",
-                    "impacto",
+                    "15d10",
+                    "fogo",
                     ""
                   ]
                 ],
@@ -4721,7 +4480,7 @@
             "source": "Tormenta20 — Edição Jogo do Ano, p. 184",
             "ativacao": {
               "execucao": "action",
-              "custo": 6,
+              "custo": 16,
               "qtd": "",
               "condicao": "",
               "special": ""
@@ -4758,7 +4517,7 @@
                 "type": "dano",
                 "parts": [
                   [
-                    "6d6",
+                    "16d10",
                     "fogo",
                     ""
                   ],
@@ -5520,7 +5279,7 @@
             "source": "Tormenta20 — Edição Jogo do Ano, p. 196",
             "ativacao": {
               "execucao": "action",
-              "custo": 6,
+              "custo": 15,
               "qtd": "",
               "condicao": "",
               "special": ""
@@ -5528,7 +5287,7 @@
             "duracao": {
               "value": 0,
               "units": "sust",
-              "special": ""
+              "special": "Sustentada"
             },
             "range": {
               "value": null,
@@ -5841,7 +5600,7 @@
             "source": "Tormenta20 — Edição Jogo do Ano, p. 195",
             "ativacao": {
               "execucao": "action",
-              "custo": 6,
+              "custo": 9,
               "qtd": "",
               "condicao": "",
               "special": ""
@@ -6380,7 +6139,7 @@
             "source": "Tormenta20 — Edição Jogo do Ano, p. 205",
             "ativacao": {
               "execucao": "action",
-              "custo": 15,
+              "custo": 25,
               "qtd": "",
               "condicao": "",
               "special": ""
@@ -6725,13 +6484,13 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Sckhar pode exe-cutar uma ação padrão adicional por turno.</p>",
+              "value": "<p>Sckhar pode executar uma ação padrão adicional por turno.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 210",
             "ativacao": {
               "execucao": "action",
-              "custo": 3,
+              "custo": 10,
               "qtd": "",
               "condicao": "",
               "special": ""
@@ -6739,7 +6498,7 @@
             "duracao": {
               "value": 0,
               "units": "sust",
-              "special": ""
+              "special": "Sustentada"
             },
             "range": {
               "value": null,
@@ -6998,6 +6757,7 @@
           },
           "sentidos": {
             "value": [
+              "escuro",
               "faro"
             ],
             "custom": ""
@@ -7029,12 +6789,12 @@
             "value": "",
             "public": ""
           },
-          "raca": "Média",
+          "raca": "Kallyanach",
           "tipo": "mon",
           "divindade": "",
-          "equipamento": "",
-          "resistencias": "imunidade a atordo-amento, cansaço, fogo, metamorfose e paralisia; redução de dano 5; resistência a magia +2",
-          "tesouro": "Dobro. Vorgorr Anões costumam gostar de manter os pés no chão, mas nunca foi assim com Vorgorr. Nascido em Sckhar shantallas, desde jovem aprendeu a montar cavalos e rinocerontes, mas ansiava por mais. Um dia, voltando para a fazenda dos pais após uma visita à cidade, en controu uma serpe ferida. Cuidou de seus ferimentos, adotou-a como animal de estimação e descobriu sua vocação ao voar pelos céus em seu dorso. Coroa de Fogo Existe certo estigma quanto a ginetes de serpe em Sckharshantallas. É a montaria preferida de muitos bandoleiros que vivem assolando as fronteiras, afinal. Vorgorr sempre se incomodou com o estereótipo e por isso ficou especialmente feliz quando avançou o bastante no serviço da coroa para ser apresentado às serpes de fogo. Por participar de muitas missões perigosas, Vorgorr já perdeu várias montarias. Ele se entristece imensamente sempre que uma de suas serpes se vai, mas se mantém firme ao dever. Por isso, também, evita chamá-las pelo nome na presença de outras pessoas. Sua montaria atual tem o nome carinhoso de Alfafa, mas confrontado a respeito ele se irrita e diz ser mentira. Vorgorr tem estatura mediana e físico poderoso. Seus ombros são quase tão largos quanto ele é alto! Veste uma armadura extremamente imponente, de aço-rubi, com espigões nos ombros, punhos e cotovelo. Não usa elmo, exibindo a cabeça completamente careca, brilhando sob o sol ainda mais que a armadura. Sua barba castanha é mantida em duas tranças grossas. Tem um olhar firme e compenetrado nos olhos castanhos. O tempo de sela empresta agilidade incomum a seus gestos, parecendo sempre em movimento. Ele é ami gável e extremamente leal. Gosta muito de Stridnix, tratando-a quase como uma filha, embora ela nunca tenha aprendido de verdade a montar serpes.",
+          "equipamento": "Adaga formidável, traje da corte.",
+          "resistencias": "imunidade a atordoamento, cansaço, fogo, metamorfose e paralisia, redução de dano 5, resistência a magia +2",
+          "tesouro": "Dobro.",
           "role": "solo",
           "origem": "",
           "ataquescac": "Adaga x2 +24 (2d4+10, 19).",
@@ -7042,7 +6802,7 @@
           "ataquesad": ""
         },
         "tracos": {
-          "tamanho": "gra",
+          "tamanho": "med",
           "resistencias": {
             "perda": {
               "value": 0,
@@ -7332,8 +7092,8 @@
           },
           "inti": {
             "atributo": "car",
-            "outros": 0,
-            "treinado": false,
+            "outros": 12,
+            "treinado": true,
             "st": false,
             "pda": false,
             "size": false,
@@ -7582,78 +7342,12 @@
       },
       "items": [
         {
-          "name": "Monstro",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "Média",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "iLsb8iJuFNIu1bCI"
-        },
-        {
           "name": "Adaga",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
           "effects": [],
           "folder": null,
-          "sort": 200000,
+          "sort": 100000,
           "flags": {},
           "system": {
             "description": {
@@ -7804,11 +7498,11 @@
           "img": "systems/tormenta20/icons/itens/gerais/traje-da-corte.webp",
           "effects": [],
           "folder": null,
-          "sort": 300000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
-              "value": "traje da corte<br><p style=\"text-align:justify\">Roupas de luxo, feitas sob medida e adequadas à nobreza e realeza. Inclui algumas joias, como aneis e colares. Em certos ambientes (um baile, um salão de palácio), um personagem que não esteja vestindo este item sofre –5 em perícias baseadas em Carisma.</p>",
+              "value": "<p style=\"text-align:justify\">Roupas de luxo, feitas sob medida e adequadas à nobreza e realeza. Inclui algumas joias, como aneis e colares. Em certos ambientes (um baile, um salão de palácio), um personagem que não esteja vestindo este item sofre –5 em perícias baseadas em Carisma.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 159",
@@ -7881,7 +7575,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Stridnix se transforma em um dragão do fogo. Nesta forma, suas estatísticas mudam para</p>",
+              "value": "<p>Stridnix se transforma em um dragão do fogo. Nessa forma, suas estatísticas mudam para Defesa 35; deslocamento 12m (8q), voo 18m (12q); corpo a corpo: mordida +27 (2d6+16, 19) e duas garras +27 (1d8+16, 19); For 7. Além disso, ela recebe a habilidade a seguir. • Sopro (Padrão) Todas as criaturas em um cone de 9m sofrem 6d12+6 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). Recarga (movimento). Stridnix pode voltar à forma kallyanach com uma ação de movimento. Contudo, ela ainda não controla totalmente sua transformação. Se rolar 1 natural em qualquer teste enquanto estiver na forma dracônica, ela reverte à forma kallyanach no final do turno e não pode se transformar novamente na mesma cena.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -7910,7 +7604,22 @@
               "bonus": 0,
               "txt": ""
             },
-            "rolls": [],
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "6d12+6",
+                    "fogo",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
             "tipo": "ability",
             "subtipo": "",
             "origin": "",
@@ -7935,7 +7644,7 @@
           },
           "_id": "BS3CjM0tm96lGV84",
           "folder": null,
-          "sort": 400000,
+          "sort": 300000,
           "ownership": {
             "default": 0
           }

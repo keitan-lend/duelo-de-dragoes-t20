@@ -1,7 +1,7 @@
 {
   "_key": "!adventures!VmZJkRUmWSH0utlN",
   "name": "Sombra do Deus Dragão",
-  "img": "https://imgur.com/xmo9NXB.png",
+  "img": "modules/duelo-de-dragoes-t20/assets/aventura-07/capa.webp",
   "caption": "Revista T20, Edição 07, Duelo de Dragões - Sombra do Deus Dragão",
   "description": "<p style=\"text-align:justify\">Sombra do Deus Dragão é a continuação da nossa campanha, Duelo de Dragões. É uma aventura diferente das apresentadas até o momento: trata-se de uma masmorra, a forma mais clássica de aventura de RPG. Explorando o covil dos cultistas no seu próprio ritmo, o grupo precisa tomar cuidado para não chamar atenção de seus inimigos. Ela é projetada para quatro personagens de 7º nível, mas pode ser facilmente ajustada para grupos maiores ou menores (veja a caixa de texto “Equilíbrio”, na página 6, para mais detalhes).</p>",
   "actors": [
@@ -6320,7 +6320,7 @@
         {
           "name": "Pústula asquerosa",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -6338,9 +6338,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -6399,7 +6399,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -6407,11 +6407,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -7507,7 +7507,7 @@
         {
           "name": "Espada enigma de mitral precisa",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -7525,9 +7525,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -7586,7 +7586,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -7594,11 +7594,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -8808,7 +8808,7 @@
         {
           "name": "Garras x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -8826,9 +8826,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -8887,7 +8887,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -8895,11 +8895,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -8959,7 +8959,7 @@
         {
           "name": "Cauda",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -8977,9 +8977,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -9038,7 +9038,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -9046,11 +9046,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -10041,7 +10041,7 @@
         {
           "name": "Garras x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -10059,9 +10059,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -10120,7 +10120,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -10128,11 +10128,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -10192,7 +10192,7 @@
         {
           "name": "Cauda",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -10210,9 +10210,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -10271,7 +10271,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -10279,11 +10279,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -11617,7 +11617,7 @@
           "_id": "1QxkKWvOHr6LPASP"
         },
         {
-          "name": "escudo grande",
+          "name": "Escudo grande",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -15072,7 +15072,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -15090,9 +15090,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -15151,7 +15151,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -15159,11 +15159,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -15223,7 +15223,7 @@
         {
           "name": "Ferrão",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -15241,9 +15241,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -15303,7 +15303,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -15311,11 +15311,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -16305,7 +16305,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -16323,9 +16323,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -16384,7 +16384,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -16392,11 +16392,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -16456,7 +16456,7 @@
         {
           "name": "Ferrão",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -16474,9 +16474,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -16536,7 +16536,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -16544,11 +16544,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -18367,24 +18367,86 @@
           }
         },
         {
-          "type": "magia",
+          "_id": "HTwwdQKUJtk88xXi",
           "name": "Crânio Voador de Vladislav",
-          "img": "icons/svg/book.svg",
+          "type": "magia",
+          "img": "icons/svg/skull.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 700000,
+          "flags": {},
           "system": {
             "description": {
               "value": "<p>Um crânio de energia negativa causa 4d8+6 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).</p>",
               "unidentified": ""
             },
-            "rolls": []
+            "source": "",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 3,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "1 criatura",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Fortitude reduz à metade"
+            },
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "4d8+6",
+                    "trevas",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "nec",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
           },
-          "effects": [],
-          "_id": "HTwwdQKUJtk88xXi",
-          "folder": null,
-          "sort": 700000,
           "ownership": {
             "default": 0
           },
-          "flags": {},
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",

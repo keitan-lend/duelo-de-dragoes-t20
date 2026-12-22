@@ -5160,73 +5160,6 @@
       },
       "items": [
         {
-          "name": "corpo a corpo.",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "PyT9LpJIVb7UwQ2L"
-        },
-        {
           "name": "Lança montada",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/lanca-montada.webp",
@@ -10652,7 +10585,7 @@
           "_id": "GgmPX8YlsBuMwqRT",
           "name": "Pancada",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -10731,7 +10664,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -10739,11 +10672,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -12870,7 +12803,7 @@
         {
           "name": "Garras x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -12888,9 +12821,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -12949,7 +12882,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -12957,11 +12890,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -13021,7 +12954,7 @@
         {
           "name": "Cauda",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -13039,9 +12972,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -13100,7 +13033,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -13108,11 +13041,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -14641,7 +14574,7 @@
           "_id": "EQfvffRpbBu7Jmfz"
         },
         {
-          "name": "incensos para Oração (T$ 700)",
+          "name": "Incensos para Oração (T$ 700)",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -16332,24 +16265,86 @@
           }
         },
         {
-          "type": "magia",
+          "_id": "UKHB5U00lFecPFjZ",
           "name": "Dardo Gélido",
-          "img": "icons/svg/book.svg",
+          "type": "magia",
+          "img": "icons/svg/ice-aura.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 1200000,
+          "flags": {},
           "system": {
             "description": {
               "value": "<p>Uma criatura em alcance curto sofre 4d6+4 pontos de dano de frio e fica lento por 1 rodada. (Ref reduz à metade e evita a condição). Veja Ameaças de Arton, p. 404, para saber mais sobre a magia.</p>",
               "unidentified": ""
             },
-            "rolls": []
+            "source": "",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 3,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "short",
+            "alvo": "1 criatura (até 5 com aprimoramento)",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "4d6+4",
+                    "frio",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
           },
-          "effects": [],
-          "_id": "UKHB5U00lFecPFjZ",
-          "folder": null,
-          "sort": 1200000,
           "ownership": {
             "default": 0
           },
-          "flags": {},
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -17946,7 +17941,7 @@
         {
           "name": "Língua",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -17964,9 +17959,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -18026,7 +18021,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -18034,11 +18029,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false

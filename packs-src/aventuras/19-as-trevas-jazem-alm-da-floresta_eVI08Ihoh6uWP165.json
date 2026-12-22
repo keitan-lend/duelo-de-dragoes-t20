@@ -682,7 +682,7 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -700,9 +700,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -761,7 +761,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -769,11 +769,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -833,7 +833,7 @@
         {
           "name": "Chifres",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -851,9 +851,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -912,7 +912,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -920,11 +920,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -1385,7 +1385,7 @@
           "_id": "BDpMVqvWWFb7KQMa"
         },
         {
-          "name": "ar-madura de ossos defensora sob",
+          "name": "Armadura de ossos defensora",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -1464,87 +1464,6 @@
             "default": 0
           },
           "_id": "X2KX7TUiCBa4RJqp"
-        },
-        {
-          "name": "p 395)",
-          "type": "tesouro",
-          "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
-          "system": {
-            "description": {
-              "value": "p 395)<br>",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 162",
-            "carregado": true,
-            "peso": 0,
-            "espacos": 0,
-            "qtd": 1,
-            "preco": 30,
-            "pv": {
-              "value": 0,
-              "max": 0
-            },
-            "rd": 0,
-            "container": false,
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "rolls": [],
-            "chatGif": "",
-            "ativacao": {
-              "custo": 0,
-              "condicao": "",
-              "execucao": "",
-              "qtd": "",
-              "special": ""
-            },
-            "consume": {
-              "amount": 0,
-              "mpMultiplier": false,
-              "target": "",
-              "type": ""
-            },
-            "duracao": {
-              "units": "inst",
-              "value": 0,
-              "special": ""
-            },
-            "range": {
-              "units": "",
-              "value": 0
-            },
-            "alcance": "",
-            "alvo": "",
-            "area": "",
-            "efeito": "",
-            "resistencia": {
-              "txt": "",
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0
-            },
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "folder": null,
-          "sort": 500000,
-          "ownership": {
-            "default": 0
-          },
-          "_id": "AOV3rRkr8MUTvxDc"
         },
         {
           "_id": "owFRdwWIbNpAKZo8",
@@ -6494,7 +6413,7 @@
         {
           "name": "[Bando] Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -6512,9 +6431,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -6574,7 +6493,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -6582,11 +6501,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -6646,7 +6565,7 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -6664,9 +6583,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -6725,7 +6644,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -6733,11 +6652,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -7791,7 +7710,7 @@
         {
           "name": "Garras x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -7809,9 +7728,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -7870,7 +7789,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -7878,11 +7797,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -8876,7 +8795,7 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -8894,9 +8813,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -8955,7 +8874,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -8963,11 +8882,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -9027,7 +8946,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -9045,9 +8964,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -9106,7 +9025,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -9114,11 +9033,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -10166,7 +10085,7 @@
         {
           "name": "Clemência x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -10184,9 +10103,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -10245,7 +10164,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -10253,11 +10172,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -10317,7 +10236,7 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -10335,9 +10254,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -10396,7 +10315,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -10404,11 +10323,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -10468,7 +10387,7 @@
         {
           "name": "Shuriken x4",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 300000,
@@ -10486,9 +10405,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -10548,7 +10467,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -10556,11 +10475,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -10875,7 +10794,7 @@
           "_id": "yuSBKfkvEIaTEGPj"
         },
         {
-          "name": "shuriken x20",
+          "name": "Shuriken x20",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -13590,7 +13509,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -13608,9 +13527,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -13669,7 +13588,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -13677,11 +13596,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -14733,7 +14652,7 @@
         {
           "name": "[Bando] Mordida x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -14751,9 +14670,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -14812,7 +14731,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -14820,11 +14739,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -15228,7 +15147,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 50,
           "pv": {
             "value": 2200,
             "min": -500,
@@ -15306,18 +15225,18 @@
         },
         "detalhes": {
           "biography": {
-            "value": "",
+            "value": "<p><strong>Magias.</strong> Como um conjurador arcano de 20º nível (CD 50).</p>",
             "public": ""
           },
           "raca": "Dragão",
           "tipo": "mon",
           "divindade": "",
           "equipamento": "",
-          "resistencias": "imunidade a veneno; redução de dano 20; resistência a magia +5; vulnerabilidade a dano psíquico",
+          "resistencias": "imunidade a veneno, redução de dano 20, resistência a magia +5, vulnerabilidade a dano psíquico",
           "tesouro": "Triplo mais 10 peças de couro de dragão (CD 35 para extrair).",
           "role": "solo",
           "origem": "",
-          "ataquescac": "Mordida +54 (4d20+40, 18), duas garras +54 (4d20+40, 18) e cauda +54 (4d20+40, 18). Aura Aterradora Vontade CD 50 evita. Uma criatura que fa lhe no teste de Vontade sofre 4d6 pontos de dano psíquico.",
+          "ataquescac": "Mordida +54 (4d20+40, 18), duas garras +54 (4d20+40, 18) e cauda +54 (4d20+40, 18).",
           "movimento": "",
           "ataquesad": ""
         },
@@ -15435,7 +15354,7 @@
             "dano": {
               "value": 0,
               "imunidade": false,
-              "vulnerabilidade": true,
+              "vulnerabilidade": false,
               "base": 20,
               "bonus": [],
               "excecao": 0,
@@ -15611,8 +15530,8 @@
           },
           "inti": {
             "atributo": "car",
-            "outros": 0,
-            "treinado": false,
+            "outros": 26,
+            "treinado": true,
             "st": false,
             "pda": false,
             "size": false,
@@ -15853,78 +15772,12 @@
       },
       "items": [
         {
-          "name": "Zadbblein",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
+          "name": "Mordida",
+          "type": "arma",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "ND S+",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "vOc2WylhJpLkQMv7"
-        },
-        {
-          "name": "Mordida",
-          "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -15939,9 +15792,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -16000,7 +15853,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -16008,11 +15861,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -16072,10 +15925,10 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
-          "sort": 300000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -16090,9 +15943,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -16151,7 +16004,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -16159,11 +16012,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -16223,10 +16076,10 @@
         {
           "name": "Cauda",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
-          "sort": 400000,
+          "sort": 300000,
           "flags": {},
           "system": {
             "description": {
@@ -16241,9 +16094,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -16302,7 +16155,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -16310,11 +16163,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -16370,6 +16223,71 @@
             "exportSource": null
           },
           "_id": "5gYDerHwdKHAsdlp"
+        },
+        {
+          "name": "Aura Aterradora",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
+          "system": {
+            "description": {
+              "value": "<p>Vontade CD 50 evita. Uma criatura que falhe no teste de Vontade sofre 4d6 pontos de dano psíquico.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "cubo 3m de lado",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos Metade"
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "eg0N7jKLmBySiYp4",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
         },
         {
           "_id": "3SyQGQhrIruehpcw",
@@ -16569,7 +16487,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Zadbblein pode manter duas magias susten-tadas simultaneamente com apenas uma ação livre (mas pagando o custo de cada uma).</p>",
+              "value": "<p>Zadbblein pode manter duas magias sustentadas simultaneamente com apenas uma ação livre (mas pagando o custo de cada uma).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 38",
@@ -16706,7 +16624,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Zadbblein muda a execução dela para livre. As Trevas Jazem Além da Floresta</p>",
+              "value": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Zadbblein muda a execução dela para livre.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 131",
@@ -16766,7 +16684,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>Todas as criaturas em um cone de 18m perdem 10d12 pontos de vida por veneno e ficam envenenadas, perdendo 6d12 pontos de vida por 1d4 rodadas (Fort CD 50 reduz a perda à metade e evita o envenenamento). Recarga (movimento). Magia Como um conjurador arcano de 20º nível (CD 50). • Campo de Força (Reação, 7 PM) Quando sofre dano, Zadbblein recebe redução de dano 50 contra este dano. • Controlar Plantas (Padrão, 2 PM) Uma área quadrada de 9m de lado de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Fortitude evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Dissipar Magia (Padrão, 3 PM) Zadbblein escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Fúria do Panteão (Sustentada, 15 PM) Zadbblein invoca uma nuvem de tempestade violenta que atinge um cubo de 90m em alcance longo, com efeitos variados (veja Tormenta20, p. 194). • Segunda Chance (Padrão, 20 PM) Uma criatura adjacente cura 300 PV e condições (veja Tormenta20, p. 205). • Tempestade Divina (Completa, 9 PM, sustentada) Esta magia só pode ser lançada em ambientes abertos. Uma tempestade preenche um cilindro de 15m de raio e 15m de altura. Nessa área, ataques à distância e testes de percepção sofrem pena lidade de -5, chamas são apagadas, névoas são dissipadas, a silhuetas de criaturas invisíveis são reveladas, criaturas Médias ou menores ficam lentas e criaturas voadoras pre cisam passar num teste de Atletismo por rodada ou caem ao solo (mas podem fazer testes de Acrobacia para reduzir o dano de queda). Além disso, criaturas na área sofrem 2d6 pontos de dano de frio no início de seus turnos. • Terremoto (Padrão, 10 PM) Um tremor de terra que rasga o solo afeta uma esfera com 30m de raio em alcance longo. O terremoto dura 1 rodada, durante a qual criaturas sobre o solo ficam atordoadas (apenas uma vez por cena). Barreiras físicas não interrompem a área do terremoto. O efeito exato depende do terreno (veja Tormenta20, p. 209). • Velocidade (Padrão, 10 PM, sustentada) Zadbblein pode executar uma ação padrão adicional por turno.</p>",
+              "value": "<p>Todas as criaturas em um cone de 18m perdem 10d12 pontos de vida por veneno e ficam envenenadas, perdendo 6d12 pontos de vida por 1d4 rodadas (Fort CD 50 reduz a perda à metade e evita o envenenamento). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -16898,6 +16816,645 @@
           "sort": 800000,
           "ownership": {
             "default": 0
+          }
+        },
+        {
+          "_id": "4i1cx0CGajqrvnO3",
+          "name": "Campo de Força",
+          "type": "magia",
+          "img": "systems/tormenta20/icons/magias/bola-de-fogo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 900000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Quando sofre dano, Zadbblein recebe redução de dano 50 contra este dano.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+            "ativacao": {
+              "execucao": "reaction",
+              "custo": 7,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "",
+            "area": "esfera com 6m de raio",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "Efwlu7c7cZ4Bwy7S",
+          "name": "Controlar Plantas",
+          "type": "magia",
+          "img": "systems/tormenta20/icons/magias/bola-de-fogo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 1000000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Uma área quadrada de 9m de lado de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Fortitude evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 2,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "",
+            "area": "esfera com 6m de raio",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "dyalfTZXmchtcsoh",
+          "name": "Dissipar Magia",
+          "type": "magia",
+          "img": "systems/tormenta20/icons/magias/bola-de-fogo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 1100000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Zadbblein escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 3,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "",
+            "area": "esfera com 6m de raio",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "G41n3Wjkevf3HOG5",
+          "name": "Fúria do Panteão",
+          "type": "magia",
+          "img": "systems/tormenta20/icons/magias/bola-de-fogo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 1200000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Zadbblein invoca uma nuvem de tempestade violenta que atinge um cubo de 90m em alcance longo, com efeitos variados (veja Tormenta20, p. 194).</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 15,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": "Sustentada"
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "",
+            "area": "esfera com 6m de raio",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "KoXg2NK9TStjWksx",
+          "name": "Segunda Chance",
+          "type": "magia",
+          "img": "systems/tormenta20/icons/magias/bola-de-fogo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 1300000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Uma criatura adjacente cura 300 PV e condições (veja Tormenta20, p. 205).</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 20,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "",
+            "area": "esfera com 6m de raio",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "KZyzvxe7Xw4eGqn4",
+          "name": "Tempestade Divina",
+          "type": "magia",
+          "img": "systems/tormenta20/icons/magias/bola-de-fogo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 1400000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Esta magia só pode ser lançada em ambientes abertos. Uma tempestade preenche um cilindro de 15m de raio e 15m de altura. Nessa área, ataques à distância e testes de percepção sofrem penalidade de –5, chamas são apagadas, névoas são dissipadas, a silhuetas de criaturas invisíveis são reveladas, criaturas Médias ou menores ficam lentas e criaturas voadoras precisam passar num teste de Atletismo por rodada ou caem ao solo (mas podem fazer testes de Acrobacia para reduzir o dano de queda). Além disso, criaturas na área sofrem 2d6 pontos de dano de frio no início de seus turnos.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 9,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": "Sustentada"
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "",
+            "area": "esfera com 6m de raio",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "2d6",
+                    "frio",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "Q5FPQu4r35ge61oT",
+          "name": "Terremoto",
+          "type": "magia",
+          "img": "systems/tormenta20/icons/magias/bola-de-fogo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 1500000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Um tremor de terra que rasga o solo afeta uma esfera com 30m de raio em alcance longo. O terremoto dura 1 rodada, durante a qual criaturas sobre o solo ficam atordoadas (apenas uma vez por cena). Barreiras físicas não interrompem a área do terremoto. O efeito exato depende do terreno (veja Tormenta20, p. 209).</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 10,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "",
+            "area": "esfera com 6m de raio",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "TuZLLMtts2nEZEHx",
+          "name": "Velocidade",
+          "type": "magia",
+          "img": "systems/tormenta20/icons/magias/bola-de-fogo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 1600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Zadbblein pode executar uma ação padrão adicional por turno.</p>",
+              "unidentified": ""
+            },
+            "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 10,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": "Sustentada"
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "medium",
+            "alvo": "",
+            "area": "esfera com 6m de raio",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos reduz à metade"
+            },
+            "rolls": [],
+            "tipo": "arc",
+            "circulo": 2,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
           }
         }
       ],

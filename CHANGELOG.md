@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 1.0.2
+- **Fichas dos dragões e de Stridnix refeitas** a partir dos blocos das revistas: Stridnix (14, 16), Sckhar (16, 20), Benthos (18), Zadbblein (19), as três Beluhga e Edauros (20). Atributos, perícias, sentidos, imunidades, redução de dano, tesouro, habilidades (incluindo Aura Aterradora e as que faltavam) e magias com custo de PM e execução corretos.
+- **Nova ficha:** Beluhga, a Dragoa-Rainha do Gelo (20).
+- **Magias customizadas completas:** Dardo Gélido, Talho Invisível de Edauros, Crânio Voador de Vladislav e Transformação em Dragão deixam de ser itens genéricos.
+- Script `scripts/dev/fix_fichas.py` (idempotente) para repetir a correção depois de reconstruir as aventuras.
+
 ## 1.0.0
 Primeira versão completa da campanha **Duelo de Dragões** (Revista Tormenta20, edições 1 a 20) para Foundry VTT v14 com o sistema Tormenta20 1.6.7.
 

@@ -5567,7 +5567,7 @@
           "_id": "rvzAa1Y70RHj8Ih8"
         },
         {
-          "name": "pergaminho de Transformação em Dragão",
+          "name": "Pergaminho de Transformação em Dragão",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -7301,24 +7301,86 @@
           }
         },
         {
-          "type": "magia",
+          "_id": "MXEQ7QungmpOE2jt",
           "name": "Talho Invisível de Edauros",
-          "img": "icons/svg/book.svg",
+          "type": "magia",
+          "img": "icons/svg/blood.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 1100000,
+          "flags": {},
           "system": {
             "description": {
               "value": "<p>Criaturas em um cone de 9m sofrem 10d8+8 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição).</p>",
               "unidentified": ""
             },
-            "rolls": []
+            "source": "",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 10,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "self",
+            "alvo": "",
+            "area": "cone de 9m",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Fortitude reduz à metade"
+            },
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "10d8+8",
+                    "corte",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "tipo": "arc",
+            "circulo": 3,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
           },
-          "effects": [],
-          "_id": "MXEQ7QungmpOE2jt",
-          "folder": null,
-          "sort": 1100000,
           "ownership": {
             "default": 0
           },
-          "flags": {},
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -7332,24 +7394,86 @@
           }
         },
         {
-          "type": "magia",
-          "name": "Transformação em Dragão",
-          "img": "icons/svg/book.svg",
-          "system": {
-            "description": {
-              "value": "<p>O draco-mante recebe +2 em Força, Constituição, Inteligência e Carisma, +5 na Defesa, redução de fogo 30, deslocamento de voo 18m e um ataque de mordida (ataque +30, dano 1d6+15, 19/x3) que pode ser usado com sua adaga. Além disso, uma vez por rodada, pode gastar uma ação padrão para soprar fogo, causando 10d6+10 pontos de dano de fogo em um cone de 9m (Ref reduz à metade).</p>",
-              "unidentified": ""
-            },
-            "rolls": []
-          },
-          "effects": [],
           "_id": "6bhPBqi1NFbMmToR",
+          "name": "Transformação em Dragão",
+          "type": "magia",
+          "img": "icons/svg/wing.svg",
+          "effects": [],
           "folder": null,
           "sort": 1200000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>O dracomante recebe +2 em Força, Constituição, Inteligência e Carisma, +5 na Defesa, redução de fogo 30, deslocamento de voo 18m e um ataque de mordida (ataque +30, dano 1d6+15, 19/x3) que pode ser usado com sua adaga. Além disso, uma vez por rodada, pode gastar uma ação padrão para soprar fogo, causando 10d6+10 pontos de dano de fogo em um cone de 9m (Ref reduz à metade).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "full",
+              "custo": 23,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "self",
+            "alvo": "você",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "10d6+10",
+                    "fogo",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "tipo": "arc",
+            "circulo": 5,
+            "preparada": false,
+            "escola": "tra",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
+          },
           "ownership": {
             "default": 0
           },
-          "flags": {},
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -8490,7 +8614,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -8508,9 +8632,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -8569,7 +8693,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -8577,11 +8701,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -8641,7 +8765,7 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -8659,9 +8783,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -8720,7 +8844,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -8728,11 +8852,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -12395,7 +12519,7 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -12413,9 +12537,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -12474,7 +12598,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -12482,11 +12606,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -16898,24 +17022,86 @@
           }
         },
         {
-          "type": "magia",
+          "_id": "iuoTWUuArZht8WMD",
           "name": "Talho Invisível de Edauros",
-          "img": "icons/svg/book.svg",
+          "type": "magia",
+          "img": "icons/svg/blood.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 2400000,
+          "flags": {},
           "system": {
             "description": {
               "value": "<p>Criaturas em um cone de 9m sofrem 10d8+6 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição).</p>",
               "unidentified": ""
             },
-            "rolls": []
+            "source": "",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 10,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "consume": {
+              "type": "",
+              "target": "",
+              "amount": null,
+              "mpMultiplier": false
+            },
+            "efeito": "",
+            "alcance": "self",
+            "alvo": "",
+            "area": "cone de 9m",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Fortitude reduz à metade"
+            },
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "10d8+6",
+                    "corte",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
+            "tipo": "arc",
+            "circulo": 3,
+            "preparada": false,
+            "escola": "evo",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": [],
+            "equipado2": {
+              "slot": 0,
+              "type": ""
+            }
           },
-          "effects": [],
-          "_id": "iuoTWUuArZht8WMD",
-          "folder": null,
-          "sort": 2400000,
           "ownership": {
             "default": 0
           },
-          "flags": {},
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -17865,7 +18051,7 @@
           "_id": "kw58iqv4c9TaFmtr"
         },
         {
-          "name": "Barril gigante (vinte doses de",
+          "name": "Barril gigante",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -19153,7 +19339,7 @@
         {
           "name": "Presas",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -19171,9 +19357,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -19232,7 +19418,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -19240,11 +19426,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -19304,7 +19490,7 @@
         {
           "name": "Tromba",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -19322,9 +19508,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -19384,7 +19570,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -19392,11 +19578,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -20658,7 +20844,7 @@
         {
           "name": "Chifres",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -20676,9 +20862,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -20737,7 +20923,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -20745,11 +20931,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -21876,7 +22062,7 @@
         {
           "name": "Bola de neve x4",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -21894,9 +22080,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -21955,7 +22141,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -21963,11 +22149,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -23235,7 +23421,7 @@
         {
           "name": "Espada",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -23253,9 +23439,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -23314,7 +23500,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -23322,11 +23508,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -24567,7 +24753,7 @@
         {
           "name": "Arpão x2",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -24585,9 +24771,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -24646,7 +24832,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -24654,11 +24840,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -24867,7 +25053,7 @@
           "_id": "emBR44pG1pM5nNJV"
         },
         {
-          "name": "arpão cruel maciço de gelo",
+          "name": "Arpão cruel maciço de gelo",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -27729,7 +27915,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -27747,9 +27933,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -27812,7 +27998,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -27820,11 +28006,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false

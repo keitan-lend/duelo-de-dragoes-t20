@@ -2,11 +2,10 @@
 
 Gerado a partir dos PDFs com o parser de fichas do sistema (veja `ATORES.md`). A 11 e a 12 já foram testadas no Foundry v14 (cenas, mapas, atores). As demais seguem o mesmo fluxo, mas ainda não foram abertas no Foundry.
 
-## Fichas com leitura incompleta
-- **14, Stridnix:** não foi possível ler a linha de atributos (bloco extenso). Conferir atributos e perícias.
-- **16, Sckhar (Dragão-Rei do Fogo), 18, Benthos e 19, Zadbblein:** ND "S" ou "S+" gravado à mão; conferir atributos e perícias de cada dragão-rei.
-- **20, Beluhga (a Voz de Kallyadranoch):** atributos e tesouro não foram lidos.
-- **20, Dragoa-Rainha e Edauros:** magias "Dardo Gélido" e "Talho Invisível" não existem no compêndio do sistema e entraram como itens genéricos.
+## Fichas conferidas na 1.0.2
+- **14 e 16, Stridnix; 16 e 20, Sckhar; 18, Benthos; 19, Zadbblein; 20, Beluhga (três versões) e Edauros:** refeitas a partir do bloco do PDF com `scripts/dev/fix_fichas.py` (atributos, perícias, Defesa, PV/PM, sentidos, imunidades, RD, ataques, tesouro, habilidades e magias com custo e execução da revista). Conferir apenas os números de rolagem no Foundry.
+- **20, Beluhga, a Dragoa-Rainha do Gelo (ND S, 2.400 PV):** ficha nova, que faltava. A Voz de Kallyadranoch usa as mesmas magias dela, como diz o bloco.
+- **Magias da revista sem equivalente no sistema** (Dardo Gélido, Talho Invisível de Edauros, Crânio Voador de Vladislav e Transformação em Dragão) agora são itens `magia` completos, com custo, execução, dano e resistência lidos da revista. **Círculo, escola e alcance foram estimados** (Dardo Gélido e Crânio Voador 2º, Talho Invisível 3º, Transformação em Dragão 5º); ajuste se tiver o valor oficial.
 - **Nomes deduzidos** (o PDF trunca o título em alguns blocos): 20, "Beluhga, Dragoa-Rainha do Gelo e da Luz" e "Edauros, Dragão de Kallyadranoch"; 19, "Zadbblein (Rainha das Florestas)"; 16, "Sckhar (Dragão-Rei do Fogo)".
 
 ## Fichas deixadas de fora
@@ -33,3 +32,6 @@ Gerado a partir dos PDFs com o parser de fichas do sistema (veja `ATORES.md`). A
 - **Saqueadores (01):** não deu para saber qual token é o do escudo e qual é o das machadinhas; ficaram "saqueador" para as machadinhas e "saqueadora" para o escudo. Trocar se estiver invertido.
 - **Mapas:** nas revistas 2, 3, 4 e 10 a versão "sem grid" tem só 608 px de largura, então o conversor usa a versão de impressão (2534 px) e apaga a grade. Na 01 nenhum mapa tem grade impressa detectável (usei 300 px e o deslocamento padrão). Na 07 a "Masmorra (Mestre)" assume a mesma grade fina (≈38 px) da versão de jogadores.
 - **Hanalendariana (06 e 07):** aparece nas duas, como no texto das revistas.
+
+## Capas
+Todas as 20 aventuras usam a capa da própria revista (página 1 do PDF, renderizada em `assets/aventura-NN/capa.webp`). Elas já vêm no módulo; para refazê-las use `python scripts/make-covers.py originais`.

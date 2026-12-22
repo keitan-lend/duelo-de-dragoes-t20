@@ -50,7 +50,7 @@
           }
         },
         "attributes": {
-          "cd": 20,
+          "cd": 51,
           "pv": {
             "value": 3200,
             "min": -500,
@@ -99,6 +99,7 @@
           },
           "sentidos": {
             "value": [
+              "cegas",
               "escuro"
             ],
             "custom": ""
@@ -130,11 +131,11 @@
             "value": "",
             "public": ""
           },
-          "raca": "Menor",
+          "raca": "Dragão",
           "tipo": "mon",
           "divindade": "",
           "equipamento": "",
-          "resistencias": "imunidade a ácido, eletricidade, encantamento e precipitações (veja Tormen ta20, p. 267); redução de dano 20; resistência a magia +5",
+          "resistencias": "imunidade a ácido, eletricidade, encantamento e precipitações (veja Tormenta20, p. 267), redução de dano 20, resistência a magia +5",
           "tesouro": "Triplo mais 10 peças de couro de dragão (CD 35 para extrair).",
           "role": "solo",
           "origem": "",
@@ -550,8 +551,8 @@
           },
           "sobr": {
             "atributo": "sab",
-            "outros": 0,
-            "treinado": false,
+            "outros": 30,
+            "treinado": true,
             "st": false,
             "pda": false,
             "size": false,
@@ -672,78 +673,12 @@
       },
       "items": [
         {
-          "name": "Benthos",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/classes/conjuradores/alta-arcana.webp",
+          "name": "Mordida",
+          "type": "arma",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
-          "flags": {},
-          "system": {
-            "description": {
-              "value": "ND S",
-              "unidentified": ""
-            },
-            "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
-            "ativacao": {
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "Arcanista",
-            "chatFlavor": "",
-            "tags": [
-              "Arcanista"
-            ],
-            "origin": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "ownership": {
-            "default": 0
-          },
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "0OEsE5ibO7RVUChR"
-        },
-        {
-          "name": "Mordida",
-          "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
-          "effects": [],
-          "folder": null,
-          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -758,9 +693,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -819,7 +754,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -827,11 +762,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -891,10 +826,10 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
-          "sort": 300000,
+          "sort": 200000,
           "flags": {},
           "system": {
             "description": {
@@ -909,9 +844,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -970,7 +905,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -978,11 +913,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -1042,10 +977,10 @@
         {
           "name": "Cauda",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
-          "sort": 400000,
+          "sort": 300000,
           "flags": {},
           "system": {
             "description": {
@@ -1060,9 +995,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -1121,7 +1056,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -1129,11 +1064,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -1189,131 +1124,6 @@
             "exportSource": null
           },
           "_id": "75FWT4PegesaYHyq"
-        },
-        {
-          "name": "Agarrar Aprimorado",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
-          "system": {
-            "description": {
-              "value": "<p>Mordida (teste +67). Aura Aterradora Vontade CD 51 evita. Uma criatura que fa lhe no teste de Vontade sofre 4d6 pontos de dano psíquico. Criaturas</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "free",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [
-            {
-              "origin": null,
-              "tint": "#ffffff",
-              "flags": {
-                "tormenta20": {}
-              },
-              "duration": {
-                "value": 1,
-                "units": "rounds",
-                "expiry": "turnStart",
-                "expired": false
-              },
-              "disabled": false,
-              "_id": "G5cCM3rn2Ppq9UBy",
-              "transfer": false,
-              "name": "Agarrado",
-              "img": "systems/tormenta20/icons/conditions/agarrado.svg",
-              "type": "base",
-              "system": {
-                "changes": [],
-                "targets": [],
-                "status": null,
-                "onuse": false,
-                "abilityUse": {
-                  "description": "",
-                  "automatic": false,
-                  "aumenta": false,
-                  "custo": 0,
-                  "names": [],
-                  "types": []
-                },
-                "aura": {
-                  "isAura": false,
-                  "range": 0
-                },
-                "identifier": "",
-                "upgrade": {
-                  "type": null,
-                  "itemType": []
-                }
-              },
-              "description": "",
-              "statuses": [],
-              "sort": 0,
-              "start": null,
-              "showIcon": 1,
-              "folder": null,
-              "_stats": {
-                "coreVersion": "14.370",
-                "systemId": "tormenta20",
-                "systemVersion": "1.6.7",
-                "createdTime": null,
-                "modifiedTime": null,
-                "lastModifiedBy": null,
-                "compendiumSource": null,
-                "duplicateSource": null,
-                "exportSource": null
-              }
-            }
-          ],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "owFRdwWIbNpAKZo8",
-          "folder": null,
-          "sort": 500000,
-          "ownership": {
-            "default": 0
-          }
         },
         {
           "name": "Coração da Tempestade",
@@ -1375,7 +1185,7 @@
           },
           "_id": "u8yHC92S78jxQkEk",
           "folder": null,
-          "sort": 600000,
+          "sort": 400000,
           "ownership": {
             "default": 0
           }
@@ -1455,7 +1265,7 @@
           },
           "_id": "X5ab9XCyP7TEzj3U",
           "folder": null,
-          "sort": 700000,
+          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -1495,7 +1305,22 @@
               "bonus": 0,
               "txt": ""
             },
-            "rolls": [],
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "1d6",
+                    "impacto",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
             "tipo": "ability",
             "subtipo": "",
             "origin": "",
@@ -1520,7 +1345,7 @@
           },
           "_id": "NJHdAI6uWr46AAvb",
           "folder": null,
-          "sort": 800000,
+          "sort": 600000,
           "ownership": {
             "default": 0
           }
@@ -1531,7 +1356,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Benthos faz uma investida com sua mordida enquanto projeta relâmpagos por onde passa. Criaturas a até 9m do caminho percorrido por Benthos sofrem 10d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 51 reduz à é metade e evita a condição). Recarga (movimento).</p>",
+              "value": "<p>Benthos faz uma investida com sua mordida enquanto projeta relâmpagos por onde passa. Criaturas a até 9m do caminho percorrido por Benthos sofrem 10d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 51 reduz à metade e evita a condição). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1560,7 +1385,22 @@
               "bonus": 0,
               "txt": ""
             },
-            "rolls": [],
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "10d12",
+                    "eletricidade",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
             "tipo": "ability",
             "subtipo": "",
             "origin": "",
@@ -1585,7 +1425,7 @@
           },
           "_id": "J8Ds9SMBLh6ZamIb",
           "folder": null,
-          "sort": 900000,
+          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -1625,7 +1465,22 @@
               "bonus": 0,
               "txt": ""
             },
-            "rolls": [],
+            "rolls": [
+              {
+                "name": "Dano",
+                "key": "dano0",
+                "type": "dano",
+                "parts": [
+                  [
+                    "10d12",
+                    "impacto",
+                    ""
+                  ]
+                ],
+                "versatil": "",
+                "adaptavel": ""
+              }
+            ],
             "tipo": "ability",
             "subtipo": "",
             "origin": "",
@@ -1650,7 +1505,7 @@
           },
           "_id": "JibIZfc7ousBUuog",
           "folder": null,
-          "sort": 1000000,
+          "sort": 800000,
           "ownership": {
             "default": 0
           }
@@ -1790,7 +1645,7 @@
           },
           "_id": "xMUX9Xs0gOcelUtP",
           "folder": null,
-          "sort": 1100000,
+          "sort": 900000,
           "ownership": {
             "default": 0
           }
@@ -1854,6 +1709,196 @@
             "exportSource": null
           },
           "_id": "sE7frWEDU1BPlLi9",
+          "folder": null,
+          "sort": 1000000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Agarrar Aprimorado",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
+          "system": {
+            "description": {
+              "value": "<p>Mordida (teste +67).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "free",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [
+            {
+              "origin": null,
+              "tint": "#ffffff",
+              "flags": {
+                "tormenta20": {}
+              },
+              "duration": {
+                "value": 1,
+                "units": "rounds",
+                "expiry": "turnStart",
+                "expired": false
+              },
+              "disabled": false,
+              "_id": "G5cCM3rn2Ppq9UBy",
+              "transfer": false,
+              "name": "Agarrado",
+              "img": "systems/tormenta20/icons/conditions/agarrado.svg",
+              "type": "base",
+              "system": {
+                "changes": [],
+                "targets": [],
+                "status": null,
+                "onuse": false,
+                "abilityUse": {
+                  "description": "",
+                  "automatic": false,
+                  "aumenta": false,
+                  "custo": 0,
+                  "names": [],
+                  "types": []
+                },
+                "aura": {
+                  "isAura": false,
+                  "range": 0
+                },
+                "identifier": "",
+                "upgrade": {
+                  "type": null,
+                  "itemType": []
+                }
+              },
+              "description": "",
+              "statuses": [],
+              "sort": 0,
+              "start": null,
+              "showIcon": 1,
+              "folder": null,
+              "_stats": {
+                "coreVersion": "14.370",
+                "systemId": "tormenta20",
+                "systemVersion": "1.6.7",
+                "createdTime": null,
+                "modifiedTime": null,
+                "lastModifiedBy": null,
+                "compendiumSource": null,
+                "duplicateSource": null,
+                "exportSource": null
+              }
+            }
+          ],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "owFRdwWIbNpAKZo8",
+          "folder": null,
+          "sort": 1100000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Aura Aterradora",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
+          "system": {
+            "description": {
+              "value": "<p>Vontade CD 51 evita. Uma criatura que falhe no teste de Vontade sofre 4d6 pontos de dano psíquico.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "action",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "cubo 3m de lado",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Reflexos Metade"
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "X5VSu652ZsbvCsdz",
           "folder": null,
           "sort": 1200000,
           "ownership": {
@@ -4198,7 +4243,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -4216,9 +4261,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -4277,7 +4322,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -4285,11 +4330,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -4349,7 +4394,7 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -4367,9 +4412,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -4428,7 +4473,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -4436,11 +4481,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -5692,7 +5737,7 @@
         {
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -5710,9 +5755,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -5771,7 +5816,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -5779,11 +5824,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -5843,7 +5888,7 @@
         {
           "name": "Garra",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 200000,
@@ -5861,9 +5906,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 2,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -5922,7 +5967,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -5930,11 +5975,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -5994,7 +6039,7 @@
         {
           "name": "Cauda",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 300000,
@@ -6012,9 +6057,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -6073,7 +6118,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -6081,11 +6126,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -9730,7 +9775,7 @@
           "_id": "oKs6SZRcphu5nQlA",
           "name": "Mordida",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -9809,7 +9854,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -9817,11 +9862,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -11171,7 +11216,7 @@
           "_id": "c0jZwT6dgO6qXg9z"
         },
         {
-          "name": "lamento de Dagara (lança pungente",
+          "name": "Lamento de Dagara",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -11252,7 +11297,7 @@
           "_id": "tmsZxQ4VbsKgayYH"
         },
         {
-          "name": "traje selako (veja Ameaças de",
+          "name": "Traje selako",
           "type": "tesouro",
           "img": "systems/tormenta20/icons/itens/gerais/alforge.webp",
           "system": {
@@ -12462,7 +12507,7 @@
         {
           "name": "Espada titânica",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -12480,9 +12525,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -12541,7 +12586,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -12549,11 +12594,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
@@ -15257,7 +15302,7 @@
         {
           "name": "[Bando] Mordida x4",
           "type": "arma",
-          "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+          "img": "icons/svg/combat.svg",
           "effects": [],
           "folder": null,
           "sort": 100000,
@@ -15275,9 +15320,9 @@
             },
             "carregado": true,
             "peso": 0.5,
-            "espacos": 1,
+            "espacos": 0,
             "qtd": 1,
-            "preco": 2,
+            "preco": 0,
             "pv": {
               "value": 0,
               "max": 0
@@ -15336,7 +15381,7 @@
               "ada": false,
               "agi": false,
               "alo": false,
-              "arr": true,
+              "arr": false,
               "dst": false,
               "dup": false,
               "mun": false,
@@ -15344,11 +15389,11 @@
               "adaptavel": false,
               "agil": false,
               "alongada": false,
-              "arremesso": true,
+              "arremesso": false,
               "ataqueDistancia": false,
               "duasMaos": false,
               "dupla": false,
-              "leve": true,
+              "leve": false,
               "municao": false,
               "versatil": false,
               "des": false
