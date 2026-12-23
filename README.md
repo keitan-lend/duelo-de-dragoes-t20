@@ -4,6 +4,13 @@
 
 Módulo para o sistema [Tormenta20](https://gitlab.com/vizael/Tormenta20/) no [Foundry Virtual Tabletop](https://foundryvtt.com/) com o material de apoio da campanha **Duelo de Dragões**, publicada na Revista Tormenta20: atores (NPCs e criaturas), tokens, cenas (mapas) e handouts, organizados por aventura.
 
+> [!IMPORTANT]
+> **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
+> Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
+> Este módulo não substitui as revistas — seja um apoiador em https://site.jamboeditora.com.br/dragao-brasil/.
+>
+> **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
+
 ## Versão
 Versão atual: **1.0.0** (veja o `CHANGELOG.md`).
 
