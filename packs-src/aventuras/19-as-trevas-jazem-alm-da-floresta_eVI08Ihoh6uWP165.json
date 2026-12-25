@@ -5854,7 +5854,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "mon",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "",
@@ -6870,8 +6870,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 18,
+              "txt": "Vontade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -6915,8 +6915,8 @@
         "flags": {},
         "name": "Horda de Lacedons",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -7890,8 +7890,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 18,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -7955,8 +7955,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 18,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -8000,8 +8000,8 @@
         "flags": {},
         "name": "Horda de Kallyagrai das Trevas",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -10907,7 +10907,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -11177,7 +11177,7 @@
               "pericia": "",
               "atributo": "sab",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "classe",
@@ -15002,8 +15002,8 @@
         "flags": {},
         "name": "Bando de Vermes do Pântano",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -17469,8 +17469,8 @@
         "flags": {},
         "name": "Zadbblein (Rainha das Florestas)",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,

@@ -35,3 +35,10 @@ Gerado a partir dos PDFs com o parser de fichas do sistema (veja `ATORES.md`). A
 
 ## Capas
 Todas as 20 aventuras usam a capa da própria revista (página 1 do PDF, renderizada em `assets/aventura-NN/capa.webp`). Elas já vêm no módulo; para refazê-las use `python scripts/make-covers.py originais`.
+
+## Pendências da 1.0.3 (precisam da revista)
+- Recarga sem a condição: Cultista de Kallyadranoch (02 e 07), Kallyagrai do Ácido Superior (12), Kallyagrai da Eletricidade (15).
+- Sir Jann Marlinor e a versão Traidor (06): descrição de Raio Arcano.
+- Golem de Kallyagrai (15): o texto de Coração de Dragão termina cortado.
+- Ogra Escravizada (05): o nome da habilidade "Vontade" está truncado.
+- Stridnix (14, 16): Médio com token 2×2; conferir se é intencional.

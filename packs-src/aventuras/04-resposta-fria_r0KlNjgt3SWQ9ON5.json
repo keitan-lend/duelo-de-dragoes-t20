@@ -1060,7 +1060,72 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Quando Borr faz um acerto crítico, seus compatriotas gritam para que ele dê uma cabeçada em seus inimigos. Ele faz um ataque desarmado como uma ação livre e, caso acerte, a vítima fica atordoada por 1 rodada (Fort CD 14 evita a condição). Resposta Fria Depois de um funeral simples, mas sincero, para Zaldrin, os aventureiros se despedem dos amigos caravaneiros e começam a jornada para Villent, na fronteira com a Supremacia Purista. Recompensas da Aventura Zaldrin fará falta, mas os heróis não podem parar agora. Os estudos do sckharjagar não podem ter sido em vão! Todos os personagens sobem para o 5º nível. Novos horizontes os aguardam em Víbora Enjaulada. riaturas Vaidoso Se alguma criatura em alcance curto de Borr tiver ofendido sua aparência, principalmente falando de sua calvície, ele escolhe essa criatura como alvo de seus ataques e recebe +2 nos testes de ataque e nas rolagens de dano contra ela.</p>",
+              "value": "<p>Quando Borr faz um acerto crítico, seus compatriotas gritam para que ele dê uma cabeçada em seus inimigos. Ele faz um ataque desarmado como uma ação livre e, caso acerte, a vítima fica atordoada por 1 rodada (Fort CD 14 evita a condição).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": -6,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "owFRdwWIbNpAKZo8",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Vaidoso",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Se alguma criatura em alcance curto de Borr tiver ofendido sua aparência, principalmente falando de sua calvície, ele escolhe essa criatura como alvo de seus ataques e recebe +2 nos testes de ataque e nas rolagens de dano contra ela.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1112,7 +1177,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "owFRdwWIbNpAKZo8",
+          "_id": "321iblYTstNOp94s",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -3629,8 +3694,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -7,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -5150,7 +5215,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. Resposta Fria Frisiano: Todo dia, um malandro e um otário saem nas Uivantes</p>",
+              "value": "<p>Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 184",
@@ -7602,8 +7667,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -2,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -7873,7 +7938,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "mon",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "",

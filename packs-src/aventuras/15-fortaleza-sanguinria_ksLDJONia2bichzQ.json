@@ -1047,7 +1047,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/ataque-furtivo.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, Açucena causa +8d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando. Fortaleza Sanguinária riaturas</p>",
+              "value": "<p>Uma vez por rodada, Açucena causa +8d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -8959,7 +8959,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando usa seu Raio Arcano ou lança uma magia com execução de ação completa ou menor, Alastor muda a execução dela para livre. Fortaleza Sanguinária</p>",
+              "value": "<p>Uma vez por rodada, quando usa seu Raio Arcano ou lança uma magia com execução de ação completa ou menor, Alastor muda a execução dela para livre.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 131",
@@ -11872,7 +11872,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>O dragão usa um dos sopros abaixo. • Esfera Elétrica. O dragão dispara raios em uma esfera de 9m em alcance médio. Criaturas nessa área sofrem 12d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 33 reduz à metade e evita a condição).</p>",
+              "value": "<p>O dragão usa um dos sopros abaixo. • Esfera Elétrica. O dragão dispara raios em uma esfera de 9m em alcance médio. Criaturas nessa área sofrem 12d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 33 reduz à metade e evita a condição). • Nuvem Cáustica. Uma nuvem de ácido cobre um cubo de 9m por 2 rodadas. Criaturas que comecem seus turnos na área sofrem 12d6 pontos de dano de ácido e ficam vulneráveis por 1d4 rodadas (Fort CD 33 reduz à metade e evita a condição). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -11898,7 +11898,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": 13,
               "txt": "Reflexos Metade"
             },
             "rolls": [
@@ -12002,71 +12002,6 @@
           "_id": "qcn5mCyntWqzeJKm",
           "folder": null,
           "sort": 400000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>. • Nuvem Cáustica. Uma nuvem de ácido cobre um cubo de 9m por 2 rodadas. Criaturas que comecem seus turnos na área sofrem 12d6 pontos de dano de ácido e ficam vulneráveis por 1d4 rodadas (Fort CD 33 reduz à metade e evita a condição). Recarga (movimento).</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "move",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "aPEkekAUeWSKw17R",
-          "folder": null,
-          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -12310,7 +12245,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "mon",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "imunidade a ator-doado, eletricidade, metamorfose e paralisia; redução de corte frio e perfuração 10; redução de dano 10",
@@ -13271,7 +13206,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": 14,
               "txt": "Reflexos Metade"
             },
             "rolls": [
@@ -14541,7 +14476,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Quando usa seu sopro ou lança uma magia que causa dano de eletricidade, Ullgrivizztan pode gastar 1 PM para escolher uma criatura dentro do seu alcance curto e fora da área do sopro ou da magia. Essa criatura sofre o efeito do sopro ou da magia. Digo-te não (Reação) Uma vez por rodada, Ullgrivizztan faz uma contramágica lançando Dissipar Magia. Se a magia for um efeito de eletricidade, Ullgrivizztan recebe +10 no teste de Misticismo.</p>",
+              "value": "<p>Quando usa seu sopro ou lança uma magia que causa dano de eletricidade, Ullgrivizztan pode gastar 1 PM para escolher uma criatura dentro do seu alcance curto e fora da área do sopro ou da magia. Essa criatura sofre o efeito do sopro ou da magia.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -14594,6 +14529,71 @@
             "exportSource": null
           },
           "_id": "c5j4lGfOqSVSRjpk",
+          "folder": null,
+          "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Digo-te não",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>(Reação) Uma vez por rodada, Ullgrivizztan faz uma contramágica lançando Dissipar Magia. Se a magia for um efeito de eletricidade, Ullgrivizztan recebe +10 no teste de Misticismo.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "reaction",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "tQtKoRwjhJliXinZ",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -14741,7 +14741,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>Todas as criaturas em uma linha de 15m sofrem 16d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento). Magia Ullgrivizztan lança magias como um conjurador arcano de 15º nível (CD 40). • Armadura Arcana (Reação, 10 PM) Quando sofre um ataque Ullgrivizztan recebe +9 na Defesa contra esse ataque. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Dissipar Magia (Padrão, 3 PM) Ullgrivizztan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 14 PM) Ullgrivizztan causa 14d8 pon tos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade). • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação 2 não tem efeito, mas os PM são gastos mesmo assim. • Toque Chocante (Padrão, 3 PM) Uma criatura adjacente 4 sofre 4d8+4 pontos de dano de eletricidade (Fort reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Ullgrivizztan pode executar uma ação padrão adicional por turno.</p>",
+              "value": "<p>Todas as criaturas em uma linha de 15m sofrem 16d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -14767,7 +14767,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": 20,
               "txt": "Reflexos Metade"
             },
             "rolls": [
@@ -14869,6 +14869,71 @@
             "exportSource": null
           },
           "_id": "JmeQUPhKT1eYcxz8",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Magias",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
+          "system": {
+            "description": {
+              "value": "<p>Ullgrivizztan lança magias como um conjurador arcano de 15º nível (CD 40). • Armadura Arcana (Reação, 10 PM) Quando sofre um ataque Ullgrivizztan recebe +9 na Defesa contra esse ataque. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Dissipar Magia (Padrão, 3 PM) Ullgrivizztan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 14 PM) Ullgrivizztan causa 14d8 pon tos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade). • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Toque Chocante (Padrão, 3 PM) Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fort reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Ullgrivizztan pode executar uma ação padrão adicional por turno.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "cubo 3m de lado",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "waf1T71LCvOaNRhe",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -15839,7 +15904,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
           "system": {
             "description": {
-              "value": "<p>Quando o golem acerta um ataque de garras, pode usar a manobra agarrar (teste +45). Coração de Dragão Quatro corações de dragão implantados nas costas blindadas do golem concedem um fluxo cons Fortaleza Sanguinária tante de energia elemental. A blindagem metálica pode ser removida com uma manobra de desarme se o golem estiver agarrado, atordoado ou paralisado; também pode ser destruída (Defesa 50, RD 10, 200 PV). Cada coração tem</p>",
+              "value": "<p>Quando o golem acerta um ataque de garras, pode usar a manobra agarrar (teste +45).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -15959,6 +16024,71 @@
           }
         },
         {
+          "name": "Coração de Dragão",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quatro corações de dragão implantados nas costas blindadas do golem concedem um fluxo cons tante de energia elemental. A blindagem metálica pode ser removida com uma manobra de desarme se o golem estiver agarrado, atordoado ou paralisado; também pode ser destruída (Defesa 50, RD 10, 200 PV). Cada coração tem</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "a7QjzciSZTffKAp6",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
           "name": "Mordida Ventral",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -15990,8 +16120,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 20,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -16120,8 +16250,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 20,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -17263,8 +17393,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -17302,7 +17432,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O kallyagrai se desloca para qualquer ponto em uma linha de 9m. Todas as criaturas na área percorrida sofrem 8d6+12 pontos de dano de ele tricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 24 reduz à metade e evita a condição). Se atacar no mesmo turno, o kallyagrai recebe os benefícios de uma investida.</p>",
+              "value": "<p>O kallyagrai se desloca para qualquer ponto em uma linha de 9m. Todas as criaturas na área percorrida sofrem 8d6+12 pontos de dano de ele tricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 24 reduz à metade e evita a condição). Se atacar no mesmo turno, o kallyagrai recebe os benefícios de uma investida. Recarga (condição a conferir na revista).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -17328,8 +17458,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -17357,71 +17487,6 @@
           "_id": "RC3zsihZYpxOJdHX",
           "folder": null,
           "sort": 400000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "RCBwHdD1gU3zQLrF",
-          "folder": null,
-          "sort": 500000,
           "ownership": {
             "default": 0
           }
@@ -20114,8 +20179,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 15,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -25249,7 +25314,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste Fortaleza Sanguinária de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim.</p>",
+              "value": "<p>Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 205",
@@ -27194,7 +27259,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Caso Daran se rebaixe ao nível dos covar-des, se beneficiando do bônus de flanquear ou atacando um inimigo caído, desprevenido ou incapaz de lutar, ele perde todos os seus PM e só pode recuperá-los a partir do próximo dia. Danificar as Asas Quando faz um ataque, Daran pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.</p>",
+              "value": "<p>Caso Daran se rebaixe ao nível dos covar-des, se beneficiando do bônus de flanquear ou atacando um inimigo caído, desprevenido ou incapaz de lutar, ele perde todos os seus PM e só pode recuperá-los a partir do próximo dia.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 53",
@@ -27220,6 +27285,71 @@
             "resistencia": {
               "pericia": "",
               "atributo": "sab",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "Cavaleiro",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "izXpdTEcKoxA0a8u",
+          "name": "Danificar as Asas",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/classes/combatentes/codigo-honra.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Quando faz um ataque, Daran pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
               "bonus": 0,
               "txt": ""
             },
@@ -27563,8 +27693,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 18,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",

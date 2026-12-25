@@ -1043,12 +1043,12 @@
           }
         },
         {
-          "name": "Céu",
+          "name": "O Céu é Tudo Aquilo Acima do Chão",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>É TUDO AQUILO ACIMA DO CHÃO (Movimento) Aegoron pode fazer um teste de Acrobacia com CD igual à Defesa de um inimigo em alcance curto. Caso tenha sucesso, até o final da rodada, todos os seus ataques contra esse inimigo recebem os benefícios de uma investida, sem que precise usar a ação investida. Recarga (movimento). Proteger Sempre Quando Aegoron encerra seu turno a até 1,5m de quaisquer aliados, esses aliados recebem +2 na Defesa e em Reflexos por uma rodada. Vendaval Aegoron cavalga Vendaval, um cavalo de guerra. Enquanto estiver montado, seu deslocamento se torna 15m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo. Voar é Viver Enquanto Sir Aegoron está montado em Vendaval, o cavalo desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência a mental +5.</p>",
+              "value": "<p>(Movimento) Aegoron pode fazer um teste de Acrobacia com CD igual à Defesa de um inimigo em alcance curto. Caso tenha sucesso, até o final da rodada, todos os seus ataques contra esse inimigo recebem os benefícios de uma investida, sem que precise usar a ação investida. Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -1101,6 +1101,201 @@
             "exportSource": null
           },
           "_id": "u8yHC92S78jxQkEk",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Proteger Sempre",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando Aegoron encerra seu turno a até 1,5m de quaisquer aliados, esses aliados recebem +2 na Defesa e em Reflexos por uma rodada.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "KVOxOAeMgCOLw493",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Vendaval",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Aegoron cavalga Vendaval, um cavalo de guerra. Enquanto estiver montado, seu deslocamento se torna 15m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "CXVaGqjR07T5QRhg",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Voar é Viver",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Enquanto Sir Aegoron está montado em Vendaval, o cavalo desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência a mental +5.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "Wfg2g4jnYXsCHQLx",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -3589,7 +3784,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 13 reduz à metade e evita a condição).</p>",
+              "value": "<p>Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 13 reduz à metade e evita a condição). Recarga (condição a conferir na revista).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -3615,8 +3810,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -7,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -3644,71 +3839,6 @@
           "_id": "xMUX9Xs0gOcelUtP",
           "folder": null,
           "sort": 300000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "sE7frWEDU1BPlLi9",
-          "folder": null,
-          "sort": 400000,
           "ownership": {
             "default": 0
           }
@@ -5332,7 +5462,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente. Nascida na Sela Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida monta da, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.</p>",
+              "value": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 53",
@@ -5358,6 +5488,71 @@
             "resistencia": {
               "pericia": "",
               "atributo": "sab",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "Cavaleiro",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "aCZPZwx1yqcPaFUl",
+          "name": "Nascida na Sela",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/classes/combatentes/duelo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 500000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida monta da, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
               "bonus": 0,
               "txt": ""
             },
@@ -5457,7 +5652,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita). Veneno Perde 1d12 pontos de vida. Víbora Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo. Voar é Viver Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência mental +5.</p>",
+              "value": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 29",
@@ -5483,8 +5678,203 @@
             "resistencia": {
               "pericia": "",
               "atributo": "car",
-              "bonus": 0,
+              "bonus": 2,
               "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "SeKzsjCL0ImBIBEf",
+          "name": "Veneno",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Perde 1d12 pontos de vida.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "eyxkn4hoF2oeRHBN",
+          "name": "Víbora",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "E3blD7Epm6ZuOzP6",
+          "name": "Voar é Viver",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência mental +5.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
             },
             "rolls": [],
             "tipo": "racial",
@@ -6539,7 +6929,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O elemental ignora imunidade a veneno de todas as criaturas, exceto servos e devotos de Kallyadranoch. Não deve ter um cheiro bom... Sombra do Deus Dragão</p>",
+              "value": "<p>O elemental ignora imunidade a veneno de todas as criaturas, exceto servos e devotos de Kallyadranoch. Não deve ter um cheiro bom...</p>",
               "unidentified": ""
             },
             "source": "",
@@ -6630,7 +7020,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": -2,
               "txt": "Fortitude evita"
             },
             "rolls": [],
@@ -7815,12 +8205,77 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Todas as criaturas em alcance curto sofrem 6d6 pontos de dano de impacto e ficam caí das devido aos ventos fortes (Ref CD 44 reduz à metade e evita a condição). Recarga (passar uma rodada sem voar). Mestra dos Enigmas Hana passa automaticamente em tes tes de Conhecimento para mudar a forma de uma espada enigma. Ela pode mudar as formas como uma ação livre e, quando a arremessa em forma de lua crescente, a arma retorna para a sua mão imediatamente depois do ataque.</p>",
+              "value": "<p>Todas as criaturas em alcance curto sofrem 6d6 pontos de dano de impacto e ficam caí das devido aos ventos fortes (Ref CD 44 reduz à metade e evita a condição). Recarga (passar uma rodada sem voar).</p>",
               "unidentified": ""
             },
             "source": "",
             "ativacao": {
               "execucao": "action",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 24,
+              "txt": "Reflexos"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "fS6GbUOOXRvf33X6",
+          "folder": null,
+          "sort": 400000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Mestra dos Enigmas",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Hana passa automaticamente em tes tes de Conhecimento para mudar a forma de uma espada enigma. Ela pode mudar as formas como uma ação livre e, quando a arremessa em forma de lua crescente, a arma retorna para a sua mão imediatamente depois do ataque.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
               "custo": 0,
               "qtd": "",
               "condicao": "",
@@ -7867,7 +8322,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "fS6GbUOOXRvf33X6",
+          "_id": "lG7NPkj5nYDXEBJG",
           "folder": null,
           "sort": 400000,
           "ownership": {
@@ -7940,12 +8395,12 @@
           }
         },
         {
-          "name": "Recarga",
+          "name": "Relâmpago e Trovão",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>. Relâmpago e Trovão Quando Hana faz um acerto crítico com sua espada enigma, a vítima fica atordoada por uma rodada (Fort CD 44 evita) e um raio é disparado da vítima até outro inimigo em alcance curto. Esse inimigo sofre 8d6 pontos de dano de eletricidade (Ref CD 44 reduz à metade).</p>",
+              "value": "<p>Quando Hana faz um acerto crítico com sua espada enigma, a vítima fica atordoada por uma rodada (Fort CD 44 evita) e um raio é disparado da vítima até outro inimigo em alcance curto. Esse inimigo sofre 8d6 pontos de dano de eletricidade (Ref CD 44 reduz à metade).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -7971,8 +8426,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 24,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -9139,8 +9594,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -6,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -9204,8 +9659,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -6,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -10372,8 +10827,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -10536,7 +10991,72 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Quando um kallyagrai é reduzido a 0 PV, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m ao redor dele perdem 6d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz a perda de vida à metade e evita a condição). Traiçoeiro O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre Sombra do Deus Dragão redução em seu deslocamento por manter uma criatura agarrada com sua cauda.</p>",
+              "value": "<p>Quando um kallyagrai é reduzido a 0 PV, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m ao redor dele perdem 6d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz a perda de vida à metade e evita a condição).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 2,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "z2ElK2bWH6JkFpcf",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Traiçoeiro",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com sua cauda.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -10588,7 +11108,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "z2ElK2bWH6JkFpcf",
+          "_id": "n05FR9yw52zjyvnF",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -15404,8 +15924,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -3,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -16638,7 +17158,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -17680,7 +18200,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando vê uma magia ser lançada, Uriel faz uma con Sombra do Deus Dragão tramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado. Dracomancia Quando lança uma magia ou usa Raio Arcano, Uriel recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno.</p>",
+              "value": "<p>Uma vez por rodada, quando vê uma magia ser lançada, Uriel faz uma con tramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -17733,6 +18253,71 @@
             "exportSource": null
           },
           "_id": "DDzbPdKX9rWl5hPQ",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Dracomancia",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando lança uma magia ou usa Raio Arcano, Uriel recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "uq57AL1iQ0hhYWgG",
           "folder": null,
           "sort": 200000,
           "ownership": {
@@ -17944,7 +18529,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma criatura em alcance médio sofre 2d12+6 pontos de dano de trevas e não pode curar PV por uma rodada (Ref CD 24 reduz à metade e evita a restrição de cura). Sombra do Deus Dragão</p>",
+              "value": "<p>Uma criatura em alcance médio sofre 2d12+6 pontos de dano de trevas e não pode curar PV por uma rodada (Ref CD 24 reduz à metade e evita a restrição de cura).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
@@ -17970,7 +18555,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": -1,
               "txt": "Reflexos"
             },
             "rolls": [

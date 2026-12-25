@@ -964,7 +964,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Acácia transfor-ma sua pele em casca de árvore, recebendo +2 na Defe sa até o fim da cena. O Último Sorriso</p>",
+              "value": "<p>Acácia transfor-ma sua pele em casca de árvore, recebendo +2 na Defe sa até o fim da cena.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -7345,7 +7345,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -9316,7 +9316,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/metamorfose-draconica.webp",
           "system": {
             "description": {
-              "value": "<p>Ária pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Se morta, reverte à sua forma original. O Último Sorriso Petreaoxina Quando usa a magia Relâmpago, Ária pode gastar 1 PM para, uma vez por cena, deixar um alvo in consciente por 1d6 dias.</p>",
+              "value": "<p>Ária pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Se morta, reverte à sua forma original.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -9369,6 +9369,71 @@
             "exportSource": null
           },
           "_id": "GgmPX8YlsBuMwqRT",
+          "folder": null,
+          "sort": 1200000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Petreaoxina",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/metamorfose-draconica.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando usa a magia Relâmpago, Ária pode gastar 1 PM para, uma vez por cena, deixar um alvo in consciente por 1d6 dias.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "KXq1t69y5BJSQPGT",
           "folder": null,
           "sort": 1200000,
           "ownership": {
@@ -12039,7 +12104,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O gatuno mestre prepara e arremessa uma bomba de fumaça em um ponto em al cance curto. A bomba libera uma fumaça espessa em um raio de 6m a partir do impacto; a fumaça obscurece toda O Último Sorriso a visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m e dura até o fim da cena. Pancada na Cabeça Uma criatura atingida por um ataque furtivo do gatuno mestre fica inconsciente e caída ou, se estiver envolvida em combate ou outra situação perigosa, fica exausta por 1 rodada, depois fatigada até o fim da cena (em ambos os casos, Fort CD 19 reduz para fatigada por 1d4 rodadas).</p>",
+              "value": "<p>O gatuno mestre prepara e arremessa uma bomba de fumaça em um ponto em al cance curto. A bomba libera uma fumaça espessa em um raio de 6m a partir do impacto; a fumaça obscurece toda a visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m e dura até o fim da cena.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -12092,6 +12157,71 @@
             "exportSource": null
           },
           "_id": "EPNhITNb20wSJ75k",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Pancada na Cabeça",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Uma criatura atingida por um ataque furtivo do gatuno mestre fica inconsciente e caída ou, se estiver envolvida em combate ou outra situação perigosa, fica exausta por 1 rodada, depois fatigada até o fim da cena (em ambos os casos, Fort CD 19 reduz para fatigada por 1d4 rodadas).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": -1,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "Svgw00QYJGiH3dIE",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -18141,7 +18271,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente. Nascida na Sela Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual (causa +2d8 pontos de dano em cada um deles) e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu</p>",
+              "value": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 53",
@@ -18167,6 +18297,71 @@
             "resistencia": {
               "pericia": "",
               "atributo": "sab",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "Cavaleiro",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "d2k1HEKLzMCFTad5",
+          "name": "Nascida na Sela",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/classes/combatentes/duelo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 500000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual (causa +2d8 pontos de dano em cada um deles) e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
               "bonus": 0,
               "txt": ""
             },
@@ -18266,7 +18461,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita). Veneno Perde 1d12 pontos de vida. Víbora Lia cavalga Víbora, seu cavalo de guerra. Enquanto esti ver montada, seu deslocamento se torna 15m (10q), ela rece be uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo. Voar é Viver Enquanto Lia está montada em Víbora, a égua recebe um par de asas mágicas brilhantes, concedendo</p>",
+              "value": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 29",
@@ -18292,8 +18487,203 @@
             "resistencia": {
               "pericia": "",
               "atributo": "car",
-              "bonus": 0,
+              "bonus": 2,
               "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "BypUn4h4VV55lS9u",
+          "name": "Veneno",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Perde 1d12 pontos de vida.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "zIgURwtfbqNlipwL",
+          "name": "Víbora",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Lia cavalga Víbora, seu cavalo de guerra. Enquanto esti ver montada, seu deslocamento se torna 15m (10q), ela rece be uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "1q1jk8mTftkYPzpN",
+          "name": "Voar é Viver",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Enquanto Lia está montada em Víbora, a égua recebe um par de asas mágicas brilhantes, concedendo</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
             },
             "rolls": [],
             "tipo": "racial",
@@ -20485,7 +20875,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, quando é afetado por um ataque ou efeito, Moggo faz com que um aliado adjacente seja o alvo em seu lugar. O Último Sorriso</p>",
+              "value": "<p>Uma vez por rodada, quando é afetado por um ataque ou efeito, Moggo faz com que um aliado adjacente seja o alvo em seu lugar.</p>",
               "unidentified": ""
             },
             "source": "",

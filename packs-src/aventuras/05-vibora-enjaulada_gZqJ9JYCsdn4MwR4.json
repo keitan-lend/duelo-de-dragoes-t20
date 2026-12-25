@@ -4857,12 +4857,77 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Se o corcel iniciar seu turno com 20 PV ou menos, o piloto é alvo da magia Teletransporte com o aprimoramento de santuário, sem custo em PM. Em seguida, o corcel começa a emitir um alarme agudo e fica imóvel por 2 turnos — no fim do segundo turno, ele explode, causando 4d6 pontos de dano de fogo e 4d6 pontos de dano de perfuração em todas as criaturas em alcance curto (Ref CD 19 reduz à metade). Uma palavra de comando pode impedir a explosão. Piloto O corcel é mais eficiente quando controlado por um piloto, como um arcano de guerra. Pilotar exige uma ação de movimento do piloto a cada rodada e permite que o corcel use os valores de Iniciativa, Reflexos e ataque do piloto ou os seus, os que forem maiores. O piloto é considerado uma ameaça adicional para efeitos de ND.</p>",
+              "value": "<p>Se o corcel iniciar seu turno com 20 PV ou menos, o piloto é alvo da magia Teletransporte com o aprimoramento de santuário, sem custo em PM. Em seguida, o corcel começa a emitir um alarme agudo e fica imóvel por 2 turnos — no fim do segundo turno, ele explode, causando 4d6 pontos de dano de fogo e 4d6 pontos de dano de perfuração em todas as criaturas em alcance curto (Ref CD 19 reduz à metade). Uma palavra de comando pode impedir a explosão.</p>",
               "unidentified": ""
             },
             "source": "",
             "ativacao": {
               "execucao": "full",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": -1,
+              "txt": "Reflexos"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "PRbs99zjzksMYLre",
+          "folder": null,
+          "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Piloto",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O corcel é mais eficiente quando controlado por um piloto, como um arcano de guerra. Pilotar exige uma ação de movimento do piloto a cada rodada e permite que o corcel use os valores de Iniciativa, Reflexos e ataque do piloto ou os seus, os que forem maiores. O piloto é considerado uma ameaça adicional para efeitos de ND.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
               "custo": 0,
               "qtd": "",
               "condicao": "",
@@ -4909,7 +4974,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "PRbs99zjzksMYLre",
+          "_id": "hsqP75VeSYLEpUxE",
           "folder": null,
           "sort": 300000,
           "ownership": {
@@ -7757,7 +7822,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente. Nascida na Sela Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida monta da, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.</p>",
+              "value": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 53",
@@ -7783,6 +7848,71 @@
             "resistencia": {
               "pericia": "",
               "atributo": "sab",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "Cavaleiro",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "Z11RqU34fSWwhBJx",
+          "name": "Nascida na Sela",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/classes/combatentes/duelo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 500000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida monta da, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
               "bonus": 0,
               "txt": ""
             },
@@ -7882,7 +8012,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita). Veneno Perde 1d12 pontos de vida. Vista de Villent para a Garganta do Troll Víbora Enjaulada Víbora Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo. Voar é Viver Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, conce dendo deslocamento de voo 18m e resistência mental +5.</p>",
+              "value": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 29",
@@ -7908,8 +8038,203 @@
             "resistencia": {
               "pericia": "",
               "atributo": "car",
-              "bonus": 0,
+              "bonus": 2,
               "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "8boI90UZM4TrbBcx",
+          "name": "Veneno",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Perde 1d12 pontos de vida.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "Q8V6LofxQd9Ic1WB",
+          "name": "Víbora",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "dGwu6TnENrjJ9xZD",
+          "name": "Voar é Viver",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, conce dendo deslocamento de voo 18m e resistência mental +5.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
             },
             "rolls": [],
             "tipo": "racial",

@@ -1303,7 +1303,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude"
             },
             "rolls": [
               {
@@ -1383,7 +1383,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos"
             },
             "rolls": [
               {
@@ -1463,7 +1463,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude"
             },
             "rolls": [
               {
@@ -1917,8 +1917,8 @@
         "flags": {},
         "name": "Benthos (Dragão-Rei dos Mares)",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -4574,8 +4574,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 20,
+              "txt": "Vontade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -4813,7 +4813,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>Todas as criaturas em um cone de 15m sofrem 16d12 pontos de dano de essência e ficam alque bradas por 1 rodada (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento). Magia O dragão lança magias como um conjurador arcano de 15º nível (CD 40). • Campo de Força (Reação, 7 PM) Quando sofre dano, o dragão recebe redução de dano 50 contra esse dano. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada). • Dissipar Magia (Padrão, 3 PM) O dragão escolhe uma cria tura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 10 PM, sustentada) O dragão é envolto por uma esfera mágica de 3m que detém qualquer magia de 3º círculo ou menor. • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Velocidade (Padrão, 10 PM, sustentada) O dragão pode executar uma ação padrão adicional por turno.</p>",
+              "value": "<p>Todas as criaturas em um cone de 15m sofrem 16d12 pontos de dano de essência e ficam alque bradas por 1 rodada (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -4839,7 +4839,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": 20,
               "txt": "Reflexos Metade"
             },
             "rolls": [
@@ -4941,6 +4941,71 @@
             "exportSource": null
           },
           "_id": "8BgfFrYUAO4ycS6g",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Magias",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
+          "system": {
+            "description": {
+              "value": "<p>O dragão lança magias como um conjurador arcano de 15º nível (CD 40). • Campo de Força (Reação, 7 PM) Quando sofre dano, o dragão recebe redução de dano 50 contra esse dano. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada). • Dissipar Magia (Padrão, 3 PM) O dragão escolhe uma cria tura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 10 PM, sustentada) O dragão é envolto por uma esfera mágica de 3m que detém qualquer magia de 3º círculo ou menor. • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Velocidade (Padrão, 10 PM, sustentada) O dragão pode executar uma ação padrão adicional por turno.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "cubo 3m de lado",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "UgvAeyxP0nw5n8JG",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -6522,7 +6587,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>Todas as criaturas em uma linha de 18m sofrem 16d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total.</p>",
+              "value": "<p>Todas as criaturas em uma linha de 18m sofrem 16d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -6652,71 +6717,6 @@
           "_id": "yHqTq9QdNIQjaTZw",
           "folder": null,
           "sort": 700000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "move",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "GmqmkvDmj4Amoe5M",
-          "folder": null,
-          "sort": 800000,
           "ownership": {
             "default": 0
           }
@@ -9923,12 +9923,12 @@
           }
         },
         {
-          "name": "Agarrar Aprimorado Mordida",
+          "name": "Bando",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>. Bando A horda é formada por um grupo de dez kallyagrai da eletricidade. Se um ataque da horda exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque da horda errar, ela ainda assim causa metade do dano. A horda é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área. Um personagem com o poder Trespassar que acerte a horda pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).</p>",
+              "value": "<p>A horda é formada por um grupo de dez kallyagrai da eletricidade. Se um ataque da horda exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque da horda errar, ela ainda assim causa metade do dano. A horda é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área. Um personagem com o poder Trespassar que acerte a horda pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -9988,6 +9988,71 @@
           }
         },
         {
+          "name": "Agarrar Aprimorado",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Mordida.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "C42f2g3NRpiQXezy",
+          "folder": null,
+          "sort": 200000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
           "name": "Fim Voltaico",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -10019,8 +10084,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 13,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -10084,8 +10149,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 13,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -12726,7 +12791,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/fumos-toxicos.webp",
           "system": {
             "description": {
-              "value": "<p>Uma criatura que comece seu turno em al-cance curto do colosso perde 4d6 PV e fica enjoada (Fort CD 38 evita). Veneno. Goblins Consertadores Goblins especialmente pequenos rastejam por dentro dos dutos do colosso fazendo repa ros, sendo a fonte da cura acelerada do construto. Por estarem dentro do colosso, os goblins são imunes a dano, mas ainda podem ser afetados por efeitos mentais. Eles possuem Vontade +3 (mas recebem a resistência a magia do colosso) e, se forem afetados por qualquer condição, a cura acelerada deixa de funcionar.</p>",
+              "value": "<p>Uma criatura que comece seu turno em al-cance curto do colosso perde 4d6 PV e fica enjoada (Fort CD 38 evita). Veneno.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -12752,7 +12817,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": 18,
               "txt": "Fortitude evita"
             },
             "rolls": [],
@@ -12846,6 +12911,71 @@
           }
         },
         {
+          "name": "Goblins Consertadores",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/fumos-toxicos.webp",
+          "system": {
+            "description": {
+              "value": "<p>Goblins especialmente pequenos rastejam por dentro dos dutos do colosso fazendo repa ros, sendo a fonte da cura acelerada do construto. Por estarem dentro do colosso, os goblins são imunes a dano, mas ainda podem ser afetados por efeitos mentais. Eles possuem Vontade +3 (mas recebem a resistência a magia do colosso) e, se forem afetados por qualquer condição, a cura acelerada deixa de funcionar.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "short",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "wzGL3oXucWAmUUJG",
+          "folder": null,
+          "sort": 300000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
           "name": "Jato de Chamas",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
@@ -12877,8 +13007,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 18,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -12942,8 +13072,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 18,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -13052,8 +13182,8 @@
         "flags": {},
         "name": "Colosso Supremo",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -14438,7 +14568,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O soldado recebe +10 em testes de manobras. Além disso, uma vez por rodada, quando acerta um ataque desarmado, o soldado pode fazer uma manobra de combate (teste +57) contra a criatura atingida como uma ação livre. Super Soldado Quando o soldado é reduzido a 570 PV ou menos, entra em um frenesi de combate. Seus ataques mudam para ataque desarmado x4 +57 (3d12+30, 17/ x3), sua Defesa se torna 60, seu deslocamento aumenta para 18m e ele passa a poder executar uma ação padrão adicional por turno. Entretanto, ele se torna vulnerável a todos os tipos de dano e sofre -5 em Vontade.</p>",
+              "value": "<p>O soldado recebe +10 em testes de manobras. Além disso, uma vez por rodada, quando acerta um ataque desarmado, o soldado pode fazer uma manobra de combate (teste +57) contra a criatura atingida como uma ação livre.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -14491,6 +14621,71 @@
             "exportSource": null
           },
           "_id": "iiLooDMJujLgaIv5",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Super Soldado",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Quando o soldado é reduzido a 570 PV ou menos, entra em um frenesi de combate. Seus ataques mudam para ataque desarmado x4 +57 (3d12+30, 17/ x3), sua Defesa se torna 60, seu deslocamento aumenta para 18m e ele passa a poder executar uma ação padrão adicional por turno. Entretanto, ele se torna vulnerável a todos os tipos de dano e sofre -5 em Vontade.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "GmDlm4iQVN0YHSkP",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -15765,8 +15960,8 @@
         "flags": {},
         "name": "Cardume de Mega-Selakos",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,

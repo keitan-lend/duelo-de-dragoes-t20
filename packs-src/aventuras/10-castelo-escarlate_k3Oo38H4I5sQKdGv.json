@@ -2255,7 +2255,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>O clérigo chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas causam +1d6 pontos de dano de fogo. O Último Sorriso riaturas</p>",
+              "value": "<p>O clérigo chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas causam +1d6 pontos de dano de fogo.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 187",
@@ -5442,7 +5442,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente. Nascida na Sela Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual (causa +2d8 pontos de dano em cada um deles) e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu</p>",
+              "value": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 53",
@@ -5468,6 +5468,71 @@
             "resistencia": {
               "pericia": "",
               "atributo": "sab",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "Cavaleiro",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "kT6XRroIkDcsuovb",
+          "name": "Nascida na Sela",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/classes/combatentes/duelo.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 500000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual (causa +2d8 pontos de dano em cada um deles) e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
               "bonus": 0,
               "txt": ""
             },
@@ -5567,7 +5632,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita). Veneno Perde 1d12 pontos de vida. Víbora Lia cavalga Víbora, seu cavalo de guerra. Enquanto esti ver montada, seu deslocamento se torna 15m (10q), ela rece be uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo. Voar é Viver Enquanto Lia está montada em Víbora, a égua recebe um par de asas mágicas brilhantes, concedendo</p>",
+              "value": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 29",
@@ -5593,8 +5658,203 @@
             "resistencia": {
               "pericia": "",
               "atributo": "car",
-              "bonus": 0,
+              "bonus": 2,
               "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "VQVxvDWkp5FJVnB4",
+          "name": "Veneno",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Perde 1d12 pontos de vida.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "zgOLz8ECEG3yMNDN",
+          "name": "Víbora",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Lia cavalga Víbora, seu cavalo de guerra. Enquanto esti ver montada, seu deslocamento se torna 15m (10q), ela rece be uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "Medusa",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "wgip0MuGi2cLpMjD",
+          "name": "Voar é Viver",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/racas/medusa.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Enquanto Lia está montada em Víbora, a égua recebe um par de asas mágicas brilhantes, concedendo</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
             },
             "rolls": [],
             "tipo": "racial",
@@ -9582,7 +9842,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>O duplo detecta constantemente os pensamentos superficiais de todas as criaturas inteli O Último Sorriso gentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma, e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 32). Se passar, esconde seus pensamentos até o fim da cena.</p>",
+              "value": "<p>O duplo detecta constantemente os pensamentos superficiais de todas as criaturas inteli gentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma, e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 32). Se passar, esconde seus pensamentos até o fim da cena.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -9608,8 +9868,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 12,
+              "txt": "Vontade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -10745,8 +11005,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -3,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -11817,8 +12077,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -12089,7 +12349,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "mon",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "incorpóreo, imuni-dade a trevas e fogo; redução de dano 10; resistência a magia +3; vulnerabilidade a luz",
@@ -12828,8 +13088,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 10,
+              "txt": "Vontade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -12893,8 +13153,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 10,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",

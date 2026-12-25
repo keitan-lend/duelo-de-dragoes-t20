@@ -6563,8 +6563,8 @@
         "flags": {},
         "name": "Sckhar (Dragão-Rei do Fogo)",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -7601,8 +7601,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 6,
+              "txt": "Reflexos"
             },
             "rolls": [
               {
@@ -8950,7 +8950,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Vorgorr não gasta o dobro do movi-mento para subir (Tormenta20, p. 238). Além disso, caso caia de qualquer altura enquanto pode realizar ações, Coroa de Fogo pode invocar um efeito de Queda Suave como uma reação. Essa habilidade não é mágica, advindo de sua grande experiência com quedas… e cabeça extremamente dura.</p>",
+              "value": "<p>Vorgorr não gasta o dobro do movi-mento para subir (Tormenta20, p. 238). Além disso, caso caia de qualquer altura enquanto pode realizar ações, pode invocar um efeito de Queda Suave como uma reação. Essa habilidade não é mágica, advindo de sua grande experiência com quedas… e cabeça extremamente dura.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -10633,7 +10633,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por cena, o mestre assassino se movimenta com tanta velocidade que de saparece da visão. Ele fica invisível por 1d4+1 rodadas. Mão na Boca O mestre assassino recebe +2 em testes de agarrar (modificador total +27). Quando faz um ataque furtivo contra uma criatura desprevenida, ele pode fazer um teste de agarrar como uma ação livre. A criatura não poderá falar enquanto estiver agarrada dessa forma. Veneno Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 30 reduz a duração para 1 rodada).</p>",
+              "value": "<p>Uma vez por cena, o mestre assassino se movimenta com tanta velocidade que de saparece da visão. Ele fica invisível por 1d4+1 rodadas.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -10686,6 +10686,136 @@
             "exportSource": null
           },
           "_id": "chb0r56OYZz2sX0D",
+          "folder": null,
+          "sort": 800000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Mão na Boca",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O mestre assassino recebe +2 em testes de agarrar (modificador total +27). Quando faz um ataque furtivo contra uma criatura desprevenida, ele pode fazer um teste de agarrar como uma ação livre. A criatura não poderá falar enquanto estiver agarrada dessa forma.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "SEDlul3JA5O9hOUn",
+          "folder": null,
+          "sort": 800000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Veneno",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 30 reduz a duração para 1 rodada).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 10,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "c70W5UcYIV6NIf0D",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -12316,7 +12446,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por cena, o bando de mestres assassinos se dissipa e se movimenta com tanta velocidade que desaparece da visão antes de se reagrupar. Fica invisível por 1d4+1 rodadas. Mão na Boca O bando de mestres assassinos recebe +2 em testes de agarrar (modificador total +39). Quando faz um ataque furtivo contra uma criatura desprevenida, ele pode fazer um teste de agarrar como uma ação livre. A criatura não poderá falar enquanto estiver agarrada desta forma. Veneno Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 40 reduz a duração para 1 rodada).</p>",
+              "value": "<p>Uma vez por cena, o bando de mestres assassinos se dissipa e se movimenta com tanta velocidade que desaparece da visão antes de se reagrupar. Fica invisível por 1d4+1 rodadas.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -12369,6 +12499,136 @@
             "exportSource": null
           },
           "_id": "11xekLiwO1o46Umm",
+          "folder": null,
+          "sort": 800000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Mão na Boca",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O bando de mestres assassinos recebe +2 em testes de agarrar (modificador total +39). Quando faz um ataque furtivo contra uma criatura desprevenida, ele pode fazer um teste de agarrar como uma ação livre. A criatura não poderá falar enquanto estiver agarrada desta forma.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "KYpnhb9WFpxpSDiQ",
+          "folder": null,
+          "sort": 800000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Veneno",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 40 reduz a duração para 1 rodada).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 20,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "XOaeVlwRhGTsEoWA",
           "folder": null,
           "sort": 800000,
           "ownership": {
@@ -14037,8 +14297,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 22,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -14167,7 +14427,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": 22,
               "txt": "Reflexos Metade"
             },
             "rolls": [
@@ -14307,8 +14567,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 22,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",

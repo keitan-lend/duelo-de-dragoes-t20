@@ -4179,8 +4179,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -6,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -4244,8 +4244,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -6,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",

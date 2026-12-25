@@ -2856,7 +2856,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Criaturas escolhidas em alcance curto sofrem 4d8 pontos de dano de O Rei, A Rainha e O Intruso riaturas trevas no início de cada um de seus turnos. O alto clérigo cura metade de todo dano causado pela magia.</p>",
+              "value": "<p>Criaturas escolhidas em alcance curto sofrem 4d8 pontos de dano de trevas no início de cada um de seus turnos. O alto clérigo cura metade de todo dano causado pela magia.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 197",
@@ -8946,7 +8946,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Vontade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -9146,7 +9146,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -9184,7 +9184,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>Todas as criaturas em um cone de 15m sofrem 16d12 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição).</p>",
+              "value": "<p>Todas as criaturas em um cone de 15m sofrem 16d12 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -9314,71 +9314,6 @@
           "_id": "6oCo5S4glxdINGaU",
           "folder": null,
           "sort": 600000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>. O Rei, A Rainha e O Intruso</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "move",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "QEckXdU2gkf2tlb1",
-          "folder": null,
-          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -10724,7 +10659,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>O dragão venerável do gelo escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. Devotos mais Interessantes Em embates anteriores com os devotos de Kallya dranoch, os aventureiros encontraram clérigos e dracomantes com seus próprios nomes, personalida de e história. Cerise, Uriel e Jozzo Xazz são apenas alguns exemplos de servos do Deus dos Dragões que perturbaram os heróis do seu jeitinho especial. Aqui, porém, alguns dos mais poderosos conjuradores a serviço de Edauros atacam o grupo e são listados ape nas como alto clérigo e dracomante superior. Por que? Nesta aventura, o grupo encontra Edauros pessoal mente. Pode se tratar de uma cópia de gelo eter no, mas a personalidade do sumo-sacerdote está intacta. Ao longo de toda a aventura, Edauros era uma sombra, movimentando as peças que causaram praticamente todos os problemas do grupo. Este confronto requer um foco pessoal, então os outros antagonistas dessa aventura não carregam o mesmo peso narrativo. Esse é o momento de Edauros! Ainda assim, caso deseje dar um pouco mais de cor aos altos clérigos e dracomantes, use as se guintes descrições: Cassian e Xanthia, irmãos kallyanach. Desde pequeno, Cassian sabia que existia algo de especial nele. Se sentia poderoso, majestoso, diante das outras crianças de Tiberus. Havia algo ardendo sob sua pele, sempre ansiando sair. Quando sua irmã Xanthia nasceu, ficou evidente como eles eram diferentes. O pai, senador de destaque, dava acesso a todo o luxo e educação possíveis, além de encobrir eventuais crimes causados por suas crueldades. Quando Tiberus caiu, o minotauro senador se revelou na verdade um dragão venerável disfarçado, vivendo entre os mortais como um experimento. Cansou da situação quando se tornou difícil, abandonando os filhos e servos para morrer. Depois O Rei, A Rainha e O Intruso</p>",
+              "value": "<p>O dragão venerável do gelo escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 191",
@@ -13124,7 +13059,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Vontade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -14668,7 +14603,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Edauros causa 15d6+6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). O Rei, A Rainha e O Intruso</p>",
+              "value": "<p>Edauros causa 15d6+6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
@@ -18240,8 +18175,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 24,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -18370,8 +18305,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 24,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -18545,8 +18480,8 @@
         "flags": {},
         "name": "Gigantes do Gelo",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -18772,7 +18707,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "mon",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "redução de dano 10; vulnerabilidade a fogo",
@@ -19671,8 +19606,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 18,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -19775,7 +19710,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>No início de cada um de seus turnos, o lyuba causa 4d12+30 pontos de dano de impacto na criatura que estiver agarrando com a tromba. Definhamento Uma criatura atingida pela tromba do lyuba é exposta à doença podridão da múmia. Desespero Uma criatura que comece seu turno vendo o lyuba fica apavorada (Von CD 38 evita e a criatura não pode ser apavorada por esta habilidade até o fim da cena). Presas As presas do lyuba contam como armas mágicas e afetam criaturas incorpóreas. Uma criatura atingida pelas presas fica fraca (Fort CD 38 evita). Cada vez que deixa uma criatura fraca com esta habilidade, o lyuba recebe 30 PV temporários cumulativos.</p>",
+              "value": "<p>No início de cada um de seus turnos, o lyuba causa 4d12+30 pontos de dano de impacto na criatura que estiver agarrando com a tromba.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -19828,6 +19763,201 @@
             "exportSource": null
           },
           "_id": "UjsMso6LbAyci1IS",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Definhamento",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Uma criatura atingida pela tromba do lyuba é exposta à doença podridão da múmia.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "hN2k6xCoX1XlwiCw",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Desespero",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>Uma criatura que comece seu turno vendo o lyuba fica apavorada (Von CD 38 evita e a criatura não pode ser apavorada por esta habilidade até o fim da cena).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 18,
+              "txt": "Vontade"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "dunTYr6KMzIZyRz9",
+          "folder": null,
+          "sort": 500000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Presas",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>As presas do lyuba contam como armas mágicas e afetam criaturas incorpóreas. Uma criatura atingida pelas presas fica fraca (Fort CD 38 evita). Cada vez que deixa uma criatura fraca com esta habilidade, o lyuba recebe 30 PV temporários cumulativos.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 18,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "QQD9n6uA9EvFOSfa",
           "folder": null,
           "sort": 500000,
           "ownership": {
@@ -21146,8 +21276,8 @@
         "flags": {},
         "name": "Manada de Minotauros",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -22527,7 +22657,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -23781,7 +23911,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Vitrúvio pode transformar suas mãos em instrumentos para usar a perícia Ofício (vidreiro), sem precisar de uma oficina ou um kit de ofícios. Além disso, pode transformá-las em espadas para lutas. Quando usa Ofício (vidreiro) para fazer itens de vidro selentino, Vitrúvio pode fazer todas as categorias de itens, com até quatro melhorias. O Rei, A Rainha e O Intruso</p>",
+              "value": "<p>Vitrúvio pode transformar suas mãos em instrumentos para usar a perícia Ofício (vidreiro), sem precisar de uma oficina ou um kit de ofícios. Além disso, pode transformá-las em espadas para lutas. Quando usa Ofício (vidreiro) para fazer itens de vidro selentino, Vitrúvio pode fazer todas as categorias de itens, com até quatro melhorias.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -26728,7 +26858,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Thalassa pode criar uma arma simples ou marcial de uma mão com uma melhoria, feita de gelo. A arma dura até o final da cena, conta como uma arma mágica e causa 2d10 pontos de dano adicionais de frio, além de seu dano normal. Ela costuma optar por um tridente certeiro. O Rei, A Rainha e O Intruso</p>",
+              "value": "<p>Thalassa pode criar uma arma simples ou marcial de uma mão com uma melhoria, feita de gelo. A arma dura até o final da cena, conta como uma arma mágica e causa 2d10 pontos de dano adicionais de frio, além de seu dano normal. Ela costuma optar por um tridente certeiro.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -28309,8 +28439,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 10,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -28374,8 +28504,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 10,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",

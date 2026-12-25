@@ -4347,7 +4347,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>O bando de rebeldes pode sacar ou guardar itens e recarregar sua besta leve como uma ação livre. Bruma Ardente</p>",
+              "value": "<p>O bando de rebeldes pode sacar ou guardar itens e recarregar sua besta leve como uma ação livre.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 129",
@@ -12111,8 +12111,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 8,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -13191,8 +13191,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -3,
+              "txt": "Reflexos"
             },
             "rolls": [
               {
@@ -13333,8 +13333,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": -3,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -14413,8 +14413,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "sab",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Reflexos"
             },
             "rolls": [
               {
@@ -14555,8 +14555,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -15788,8 +15788,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -15853,8 +15853,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -15918,8 +15918,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -16082,7 +16082,72 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Quando um kallyagrai do veneno é reduzido a 0 pontos de vida, seu corpo explode em uma nuvem vene nosa. Criaturas em um raio de 9m ao redor dele perdem 8d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz a perda de vida à metade e evita a condição). Bruma Ardente TRAIÇOEIRO O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com a cauda.</p>",
+              "value": "<p>Quando um kallyagrai do veneno é reduzido a 0 pontos de vida, seu corpo explode em uma nuvem vene nosa. Criaturas em um raio de 9m ao redor dele perdem 8d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz a perda de vida à metade e evita a condição).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 2,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "qcn5mCyntWqzeJKm",
+          "folder": null,
+          "sort": 700000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Traiçoeiro",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com a cauda.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -16134,7 +16199,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "qcn5mCyntWqzeJKm",
+          "_id": "FN0zHarIg8HYVL0W",
           "folder": null,
           "sort": 700000,
           "ownership": {
@@ -20040,8 +20105,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 6,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -22087,7 +22152,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": 8,
               "txt": "Fortitude Varia"
             },
             "rolls": [

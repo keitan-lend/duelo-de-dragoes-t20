@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 1.0.3
+- Removidos das fichas trechos da narrativa, quadros do mestre, legendas e cabeçalhos de página.
+- Habilidades fundidas separadas; itens "Recarga" soltos juntados à habilidade certa.
+- CD das habilidades e magias conforme o texto da ficha, com o teste de resistência preenchido.
+- Criaturas mortas-vivas com o tipo correto; Colossais com token 6×6.
+- Limpeza: cópia antiga do projeto e pack de fontes obsoleto removidos.
+- Script `scripts/dev/fix_correcoes.py` (idempotente) para repetir depois de reconstruir as aventuras.
+
 ## 1.0.2
 - **Fichas dos dragões e de Stridnix refeitas** a partir dos blocos das revistas: Stridnix (14, 16), Sckhar (16, 20), Benthos (18), Zadbblein (19), as três Beluhga e Edauros (20). Atributos, perícias, sentidos, imunidades, redução de dano, tesouro, habilidades (incluindo Aura Aterradora e as que faltavam) e magias com custo de PM e execução corretos.
 - **Nova ficha:** Beluhga, a Dragoa-Rainha do Gelo (20).

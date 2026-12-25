@@ -1094,8 +1094,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 8,
+              "txt": "Fortitude"
             },
             "rolls": [
               {
@@ -6268,8 +6268,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -6470,8 +6470,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -6535,8 +6535,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Vontade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -11355,7 +11355,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Criaturas em um cone de 6m sofrem 12d12 pontos de dano de frio e ficam ofuscadas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição).</p>",
+              "value": "<p>Criaturas em um cone de 6m sofrem 12d12 pontos de dano de frio e ficam ofuscadas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -11381,8 +11381,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 15,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -11410,71 +11410,6 @@
           "_id": "chb0r56OYZz2sX0D",
           "folder": null,
           "sort": 600000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "move",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "DKeXEJb06szrv51L",
-          "folder": null,
-          "sort": 700000,
           "ownership": {
             "default": 0
           }
@@ -14167,8 +14102,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 15,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -15654,8 +15589,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -17229,7 +17164,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Caso Daran se rebaixe ao nível dos covardes, se beneficiando do bônus de flanquear ou Sir Daran Jamak montado em uma serpe de fogo Contos de Durtras atacando um inimigo caído, desprevenido ou incapaz de lutar, ele perde todos os seus PM e só pode recuperá-los a partir do próximo dia. Danificar as Asas Quando faz um ataque, Daran pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.</p>",
+              "value": "<p>Caso Daran se rebaixe ao nível dos covardes, se beneficiando do bônus de flanquear ou atacando um inimigo caído, desprevenido ou incapaz de lutar, ele perde todos os seus PM e só pode recuperá-los a partir do próximo dia.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 53",
@@ -17255,6 +17190,71 @@
             "resistencia": {
               "pericia": "",
               "atributo": "sab",
+              "bonus": 0,
+              "txt": ""
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "Cavaleiro",
+            "chatFlavor": "",
+            "origin": "",
+            "tags": [],
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "ownership": {
+            "default": 0
+          },
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          }
+        },
+        {
+          "_id": "ZHBetqpJyjvz3AYB",
+          "name": "Danificar as Asas",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/classes/combatentes/codigo-honra.webp",
+          "effects": [],
+          "folder": null,
+          "sort": 600000,
+          "flags": {},
+          "system": {
+            "description": {
+              "value": "<p>Quando faz um ataque, Daran pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
               "bonus": 0,
               "txt": ""
             },
@@ -17598,8 +17598,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 18,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -19003,8 +19003,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 6,
+              "txt": "Reflexos"
             },
             "rolls": [
               {
@@ -20493,7 +20493,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
           "system": {
             "description": {
-              "value": "<p>Criaturas em uma linha de 9m perdem 6d12 pontos de vida por ve neno e ficam envenenadas (perde 2d12 PV) por 1d4 rodadas (Fort CD 37 reduz a perda de vida à metade e evita a condição). Recar ga (movimento). Contos de Durtras Veneno Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 37 reduz para 1 rodada).</p>",
+              "value": "<p>Criaturas em uma linha de 9m perdem 6d12 pontos de vida por ve neno e ficam envenenadas (perde 2d12 PV) por 1d4 rodadas (Fort CD 37 reduz a perda de vida à metade e evita a condição). Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -20621,6 +20621,71 @@
             "exportSource": null
           },
           "_id": "zXGxRZ1jfFKFWBYe",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Veneno",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/ameacas/sopro-gas.webp",
+          "system": {
+            "description": {
+              "value": "<p>Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 37 reduz para 1 rodada).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "cubo 3m de lado",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "racial",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "FbLlvF1sfIz7IcEx",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -22985,8 +23050,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 10,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",

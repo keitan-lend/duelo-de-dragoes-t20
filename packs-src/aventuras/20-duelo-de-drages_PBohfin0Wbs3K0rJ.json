@@ -3940,7 +3940,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos"
             },
             "rolls": [
               {
@@ -4025,7 +4025,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos"
             },
             "rolls": [
               {
@@ -6666,8 +6666,8 @@
         "flags": {},
         "name": "Beluhga, Dragoa-Rainha do Gelo e da Luz",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -17810,8 +17810,8 @@
         "flags": {},
         "name": "Sckhar, o Dragão-Rei do Fogo",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -21538,8 +21538,8 @@
         "flags": {},
         "name": "Beluhga, a Dragoa-Rainha do Gelo",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,

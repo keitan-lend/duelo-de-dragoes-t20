@@ -4198,7 +4198,7 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
+              "bonus": 13,
               "txt": "Reflexos Metade"
             },
             "rolls": [
@@ -7842,7 +7842,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>No início do seu próximo turno, duas criaturas em alcance curto ficam caídas e não podem levantar-se até o início do seu turno seguinte (Von evita). A Casa Oculta</p>",
+              "value": "<p>No início do seu próximo turno, duas criaturas em alcance curto ficam caídas e não podem levantar-se até o início do seu turno seguinte (Von evita).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 184",
@@ -10803,7 +10803,7 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Todas as criaturas em uma linha de 9m a partir do kallyagrai sofrem 8d8 pontos de dano de ácido e, se estiverem usando armadura e/ou escudo, um dos itens também sofre dano (Ref CD 24 reduz à metade).</p>",
+              "value": "<p>Todas as criaturas em uma linha de 9m a partir do kallyagrai sofrem 8d8 pontos de dano de ácido e, se estiverem usando armadura e/ou escudo, um dos itens também sofre dano (Ref CD 24 reduz à metade). Recarga (condição a conferir na revista).</p>",
               "unidentified": ""
             },
             "source": "",
@@ -10829,8 +10829,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -10858,71 +10858,6 @@
           "_id": "QEckXdU2gkf2tlb1",
           "folder": null,
           "sort": 300000,
-          "ownership": {
-            "default": 0
-          }
-        },
-        {
-          "name": "Recarga",
-          "type": "poder",
-          "img": "systems/tormenta20/icons/poderes/combate.webp",
-          "system": {
-            "description": {
-              "value": "<p>.</p>",
-              "unidentified": ""
-            },
-            "source": "",
-            "ativacao": {
-              "execucao": "",
-              "custo": 0,
-              "qtd": "",
-              "condicao": "",
-              "special": ""
-            },
-            "duracao": {
-              "value": 0,
-              "units": "inst",
-              "special": ""
-            },
-            "range": {
-              "value": null,
-              "units": ""
-            },
-            "efeito": "",
-            "alcance": "none",
-            "area": "",
-            "resistencia": {
-              "pericia": "",
-              "atributo": "",
-              "bonus": 0,
-              "txt": ""
-            },
-            "rolls": [],
-            "tipo": "ability",
-            "subtipo": "",
-            "origin": "",
-            "tags": [],
-            "chatFlavor": "",
-            "chatGif": "",
-            "rolltags": [],
-            "automationtags": []
-          },
-          "effects": [],
-          "flags": {},
-          "_stats": {
-            "coreVersion": "14.370",
-            "systemId": "tormenta20",
-            "systemVersion": "1.6.7",
-            "createdTime": null,
-            "modifiedTime": null,
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_id": "VTVupToWkHGklohs",
-          "folder": null,
-          "sort": 400000,
           "ownership": {
             "default": 0
           }
@@ -11966,8 +11901,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -13134,8 +13069,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -13199,8 +13134,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -13363,7 +13298,72 @@
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>Quando um kallyagrai do veneno é reduzido a 0 pontos de vida, seu corpo explode em uma nuvem vene nosa. Criaturas em um raio de 9m ao redor dele perdem 8d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição). Traiçoeiro O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com a cauda.</p>",
+              "value": "<p>Quando um kallyagrai do veneno é reduzido a 0 pontos de vida, seu corpo explode em uma nuvem vene nosa. Criaturas em um raio de 9m ao redor dele perdem 8d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição).</p>",
+              "unidentified": ""
+            },
+            "source": "",
+            "ativacao": {
+              "execucao": "",
+              "custo": 0,
+              "qtd": "",
+              "condicao": "",
+              "special": ""
+            },
+            "duracao": {
+              "value": 0,
+              "units": "inst",
+              "special": ""
+            },
+            "range": {
+              "value": null,
+              "units": ""
+            },
+            "efeito": "",
+            "alcance": "none",
+            "area": "",
+            "resistencia": {
+              "pericia": "",
+              "atributo": "",
+              "bonus": 2,
+              "txt": "Fortitude"
+            },
+            "rolls": [],
+            "tipo": "ability",
+            "subtipo": "",
+            "origin": "",
+            "tags": [],
+            "chatFlavor": "",
+            "chatGif": "",
+            "rolltags": [],
+            "automationtags": []
+          },
+          "effects": [],
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.370",
+            "systemId": "tormenta20",
+            "systemVersion": "1.6.7",
+            "createdTime": null,
+            "modifiedTime": null,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "_id": "aBTtISUdDlZZfrxb",
+          "folder": null,
+          "sort": 600000,
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Traiçoeiro",
+          "type": "poder",
+          "img": "systems/tormenta20/icons/poderes/combate.webp",
+          "system": {
+            "description": {
+              "value": "<p>O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com a cauda.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -13415,7 +13415,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "aBTtISUdDlZZfrxb",
+          "_id": "Oe6AkP4XcATpEycA",
           "folder": null,
           "sort": 600000,
           "ownership": {
@@ -16984,7 +16984,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Criaturas em um cone de 9m sofrem 10d6+10 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). Pedaço de Língua Glândulas que podem ser usadas como um catalisa dor que fornece +1 na CD dos testes de Fortitude para resistir a suas magias. Catalisador, T$30. A Casa Oculta</p>",
+              "value": "<p>Criaturas em um cone de 9m sofrem 10d6+10 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). Pedaço de Língua Glândulas que podem ser usadas como um catalisa dor que fornece +1 na CD dos testes de Fortitude para resistir a suas magias. Catalisador, T$30.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 207",
@@ -18312,8 +18312,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 2,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",

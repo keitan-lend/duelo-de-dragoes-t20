@@ -131,7 +131,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "mon",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "imunidade a atordo-ado e medo, incorpóreo; resistência a magia +5",
@@ -1558,7 +1558,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>O alzeras escolhe uma cria-tura, objeto ou esfera de 3m em alcance médio e faz um Ninho Cálido riaturas teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</p>",
+              "value": "<p>O alzeras escolhe uma cria-tura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 191",
@@ -4413,12 +4413,12 @@
           "_id": "6fQVDI6801L6YEDj"
         },
         {
-          "name": "Imunidade",
+          "name": "Imunidade a Magia",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>A MAGIA O golem de bronze é imune a efeitos mágicos, com as seguintes exceções. Efeitos mágicos de eletricidade o deixam lento por 1d6 rodadas. Efeitos mágicos de fogo removem a condição lento e curam PV em quantidade igual à metade do dano que causariam. Soar os Sinos (Padrão) O golem bate em seu peito e emite um som alto e retumbante. Todas as criaturas em alcance curto perdem 6d6+10 pontos de vida, ficam surdas por 1d4 rodadas e atordoadas por 1 rodada (Fort CD 28 reduz a perda à metade e evita as condições). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.</p>",
+              "value": "<p>O golem de bronze é imune a efeitos mágicos, com as seguintes exceções. Efeitos mágicos de eletricidade o deixam lento por 1d6 rodadas. Efeitos mágicos de fogo removem a condição lento e curam PV em quantidade igual à metade do dano que causariam.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -4478,17 +4478,17 @@
           }
         },
         {
-          "name": "Recarga",
+          "name": "Soar os Sinos",
           "type": "poder",
           "img": "systems/tormenta20/icons/poderes/combate.webp",
           "system": {
             "description": {
-              "value": "<p>.</p>",
+              "value": "<p>(Padrão) O golem bate em seu peito e emite um som alto e retumbante. Todas as criaturas em alcance curto perdem 6d6+10 pontos de vida, ficam surdas por 1d4 rodadas e atordoadas por 1 rodada (Fort CD 28 reduz a perda à metade e evita as condições). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena. Recarga (movimento).</p>",
               "unidentified": ""
             },
             "source": "",
             "ativacao": {
-              "execucao": "move",
+              "execucao": "action",
               "custo": 0,
               "qtd": "",
               "condicao": "",
@@ -4509,8 +4509,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 8,
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -4535,9 +4535,9 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "_id": "h9Pt5gf9aikkd1sX",
+          "_id": "lwoo5h1bLOBjcHwl",
           "folder": null,
-          "sort": 300000,
+          "sort": 200000,
           "ownership": {
             "default": 0
           }
@@ -6830,8 +6830,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -6960,8 +6960,8 @@
             "resistencia": {
               "pericia": "",
               "atributo": "",
-              "bonus": 0,
-              "txt": ""
+              "bonus": 4,
+              "txt": "Reflexos"
             },
             "rolls": [],
             "tipo": "ability",
@@ -8148,7 +8148,7 @@
           "img": "systems/tormenta20/icons/poderes/ameacas/ataque-furtivo.webp",
           "system": {
             "description": {
-              "value": "<p>Uma vez por rodada, Khirollandra causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando. Ninho Cálido</p>",
+              "value": "<p>Uma vez por rodada, Khirollandra causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.</p>",
               "unidentified": ""
             },
             "source": "",
@@ -12072,7 +12072,7 @@
           "flags": {},
           "system": {
             "description": {
-              "value": "<p>Mojo vasculha os pensamen-tos de um alvo em alcance curto para extrair informações (Von anula). Ninho Cálido</p>",
+              "value": "<p>Mojo vasculha os pensamen-tos de um alvo em alcance curto para extrair informações (Von anula).</p>",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 184",
