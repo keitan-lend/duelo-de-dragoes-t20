@@ -1,108 +1,168 @@
-# Duelo de Dragões (Revista Tormenta20) para Foundry VTT
+# Duelo de Dragões — Tormenta20 para Foundry VTT
 
-![Foundry v14](https://img.shields.io/badge/foundry-v14-green)
+**A jornada heroica completa de Duelo de Dragões, preparada para suas mesas no Foundry VTT!**
 
-Módulo para o sistema [Tormenta20](https://gitlab.com/vizael/Tormenta20/) no [Foundry Virtual Tabletop](https://foundryvtt.com/) com o material de apoio da campanha **Duelo de Dragões**, publicada na Revista Tormenta20: atores (NPCs e criaturas), tokens, cenas (mapas) e handouts, organizados por aventura.
+As 20 aventuras publicadas na Revista Tormenta20 ganham espaço no Foundry VTT com fichas de NPCs e criaturas, tokens, mapas e handouts organizados por aventura.
 
-> [!IMPORTANT]
-> **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
-> Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
-> Este módulo não substitui as revistas — seja um apoiador em https://site.jamboeditora.com.br/dragao-brasil/.
->
-> **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
+O módulo reúne o material de apoio da campanha em compêndios prontos para importar, ajudando o Mestre a preparar encontros, organizar cenas e conduzir os jogadores por essa jornada.
 
-## Versão
-Versão atual: **1.0.0** (veja o `CHANGELOG.md`).
+> **Importante:** este módulo não contém o texto das aventuras. É necessário possuir as revistas de Duelo de Dragões e o Livro Básico de Tormenta20 para conduzir a campanha.
 
-## Instalação
+## 🐉 O que está incluído?
 
-1. Na tela inicial do Foundry, abra **Add-on Modules** e clique em **Install Module**.
-2. Cole a URL do manifesto no campo **Manifest URL**:
+O módulo disponibiliza três compêndios, organizados na pasta **Duelo de Dragões**.
 
-   ```
-   https://github.com/keitan-lend/duelo-de-dragoes-t20/releases/latest/download/module.json
-   ```
+### 📖 Duelo de Dragões — Aventuras
 
-3. Clique em **Install**, abra o seu mundo de Tormenta20 e ative o módulo em **Manage Modules**.
+As 20 aventuras da campanha estão reunidas em um compêndio do tipo Adventure, cada uma com seus próprios atores, cenas e handouts.
 
-Instalação manual: baixe o `module.zip` da [última release](https://github.com/keitan-lend/duelo-de-dragoes-t20/releases/latest) e descompacte em `Data/modules/duelo-de-dragoes-t20/`.
+| # | Aventura | Atores | Cenas | Handouts |
+|---:|---|---:|---:|---:|
+| 01 | Inverno Inesperado | 9 | 3 | 0 |
+| 02 | Uma Chama na Escarcha | 6 | 3 | 5 |
+| 03 | Maldição Álgida | 9 | 3 | 6 |
+| 04 | Resposta Fria | 7 | 3 | 6 |
+| 05 | Víbora Enjaulada | 9 | 3 | 7 |
+| 06 | Promessas Sopradas na Brisa | 9 | 3 | 6 |
+| 07 | Sombra do Deus Dragão | 14 | 2 | 6 |
+| 08 | Águas Turvas | 9 | 3 | 7 |
+| 09 | O Último Sorriso | 13 | 3 | 3 |
+| 10 | Castelo Escarlate | 11 | 3 | 5 |
+| 11 | Bruma Ardente | 13 | 3 | 4 |
+| 12 | A Casa Oculta | 9 | 3 | 5 |
+| 13 | Ninho Cálido | 9 | 3 | 4 |
+| 14 | Contos de Durtras | 13 | 3 | 5 |
+| 15 | Fortaleza Sanguinária | 12 | 3 | 6 |
+| 16 | Coroa de Fogo | 7 | 3 | 4 |
+| 17 | O Rei, a Rainha e o Intruso | 12 | 3 | 4 |
+| 18 | Das Nuvens para o Mar | 9 | 3 | 3 |
+| 19 | As Trevas Jazem Além da Floresta | 8 | 3 | 4 |
+| 20 | Duelo de Dragões | 4 | 3 | 3 |
 
-## Compatibilidade
+Cada aventura possui sua própria estrutura de pastas, mantendo os documentos organizados:
 
-- Foundry VTT: v14.
-- Sistema: Tormenta20 1.6.7 (que também só roda no Foundry v14).
+- **Atores:** fichas de NPCs e criaturas.
+- **Cenas:** mapas preparados para utilização no Foundry.
+- **Diários:** handouts de apoio à aventura.
 
-## O que tem aqui
+Os tokens utilizados pelas fichas acompanham o módulo e são armazenados localmente.
 
-O módulo traz três compêndios, agrupados na pasta **Duelo de Dragões** da barra de compêndios:
+### ⚔️ Extras para outras campanhas
 
-| Compêndio | Tipo | Conteúdo |
-|---|---|---|
-| Duelo de Dragões - Aventuras | Adventure | uma entrada por aventura, com atores, cenas e handouts |
-| Extras: Raças, Distinções, Poderes, Itens, Magias e Parceiros | Item | o que as revistas trazem para os jogadores usarem |
-| Extras: Melhorias e Materiais | Efeito | melhorias de arma e materiais especiais das revistas |
+O módulo também oferece dois compêndios independentes das aventuras, permitindo aproveitar parte do conteúdo das revistas em qualquer campanha de Tormenta20.
 
-### Como fica depois de importar uma aventura
+**Extras: Raças, Distinções, Poderes, Itens, Magias e Parceiros**
 
-As pastas do Foundry são separadas por tipo de documento, então a mesma árvore aparece em cada aba:
+- Raças e conteúdos adicionais, incluindo Naidora.
+- Distinções, incluindo Cavaleiros Cerúleos.
+- Poderes.
+- Armas e artefatos.
+- Magias.
+- Parceiros e montarias nomeados.
 
-- **Atores:** Duelo de Dragões / 01 - Inverno Inesperado / *(fichas)*
-- **Cenas:** Duelo de Dragões / 01 - Inverno Inesperado / *(mapas)*
-- **Diários:** Duelo de Dragões / 01 - Inverno Inesperado / *(handouts)*
+**Extras: Melhorias e Materiais**
 
-Os tokens ficam nos arquivos do módulo (`assets/aventura-NN/tokens/`) e são usados pelas fichas.
+- Melhorias de armas: Guarda e Tesoura.
+- Material especial: Quitina Razza.
 
-### Extras para quem mestra outras aventuras
+Você pode importar somente os extras desejados, sem precisar importar nenhuma das aventuras.
 
-Os Extras são compêndios independentes das aventuras. Para usar só eles, abra o compêndio, arraste o que quiser para a ficha ou use **Importar tudo**, e não importe nenhuma aventura. Subpastas: Raças, Distinções, Poderes, Itens, Magias e Parceiros.
+## 🗺️ Mapas e cenas
 
-### Aventuras
+As cenas foram preparadas no formato do Foundry VTT 14, com mapas ajustados para utilização da grade do próprio Foundry.
 
-| # | Aventura | Situação |
-|---|---|---|
-| 01 | Inverno Inesperado | 9 atores, 3 cenas, 0 handouts |
-| 02 | Uma Chama na Escarcha | 6 atores, 3 cenas, 5 handouts |
-| 03 | Maldição Álgida | 9 atores, 3 cenas, 6 handouts |
-| 04 | Resposta Fria | 7 atores, 3 cenas, 6 handouts |
-| 05 | Víbora Enjaulada | 9 atores, 3 cenas, 7 handouts |
-| 06 | Promessas Sopradas na Brisa | 9 atores, 3 cenas, 6 handouts |
-| 07 | Sombra do Deus Dragão | 14 atores, 2 cenas, 6 handouts |
-| 08 | Águas Turvas | 9 atores, 3 cenas, 7 handouts |
-| 09 | O Último Sorriso | 13 atores, 3 cenas, 3 handouts |
-| 10 | Castelo Escarlate | 11 atores, 3 cenas, 5 handouts |
-| 11 | Bruma Ardente | 13 atores, 3 cenas, 4 handouts |
-| 12 | A Casa Oculta | 9 atores, 3 cenas, 5 handouts |
-| 13 | Ninho Cálido | 9 atores, 3 cenas, 4 handouts |
-| 14 | Contos de Durtras | 13 atores, 3 cenas, 5 handouts |
-| 15 | Fortaleza Sanguinária | 12 atores, 3 cenas, 6 handouts |
-| 16 | Coroa de Fogo | 7 atores, 3 cenas, 4 handouts |
-| 17 | O Rei, a Rainha e o Intruso | 12 atores, 3 cenas, 4 handouts |
-| 18 | Das Nuvens para o Mar | 9 atores, 3 cenas, 3 handouts |
-| 19 | As Trevas Jazem Além da Floresta | 8 atores, 3 cenas, 4 handouts |
-| 20 | Duelo de Dragões | 4 atores, 3 cenas, 3 handouts |
+Nos mapas em que foi possível remover a grade impressa, a grade nativa do Foundry fica sobreposta, permitindo utilizar os recursos de movimentação e posicionamento de tokens.
 
-## O que NÃO tem aqui
+A configuração de referência utiliza aproximadamente **300 pixels por quadrado de 1,5 m**.
 
-O texto das aventuras. Este módulo é só o apoio de VTT: **é necessário ter as revistas** para mestrar a campanha. Considere apoiar a [Jambô Editora](https://jamboeditora.com.br/), e é preciso ter o Livro Básico de Tormenta20.
+## 🧙 Fichas e automações
 
-<!-- Ajuste este parágrafo conforme a comunicação da Jambô sobre o uso de mapas, tokens e handouts. -->
-Mapas, tokens e handouts são usados conforme autorização da Jambô Editora. Este é um projeto independente de fãs, não afiliado à Jambô nem à equipe do sistema Tormenta20 para Foundry.
+As fichas foram preparadas para o sistema Tormenta20 1.6.7, com atenção aos dados de criaturas, NPCs e habilidades.
 
-## Créditos
+As versões mais recentes também trouxeram revisões importantes:
 
-Continuação do módulo [Revista-T20-Duelo-de-Dragoes](https://github.com/mobguilherme/Revista-T20-Duelo-de-Dragoes), de mobguilherme, que cobriu as aventuras 01 a 10.
+- Fichas dos principais dragões e de Stridnix refeitas a partir dos blocos das revistas.
+- Correção de atributos, perícias, sentidos, imunidades, redução de dano, ataques e tesouros.
+- Habilidades e magias com custos de PM e execuções revisados.
+- Magias específicas da campanha cadastradas como itens completos.
+- Correção de criaturas mortas-vivas e tokens de criaturas Colossais.
 
-## Desenvolvimento
+## 📥 Instalação
 
-```bash
-python scripts/build-packs.py   # packs-src/  ->  packs/   (compila os compêndios; sem Node)
-# alternativa com a CLI oficial:  npm install && npm run pack
-python scripts/check-assets.py   # confere se todas as imagens usadas pelas aventuras existem em assets/
-npm run unpack    # packs/      ->  packs-src/   (extrai depois de editar no Foundry)
-python scripts/convert-images.py originais --out assets [--only 11] [--dry-run] [--keep-grid]   # requer: pip install pillow numpy
-```
+### Pelo manifesto
 
-- `packs-src/` guarda o compêndio em JSON, para o Git mostrar o que mudou.
-- `assets/` guarda tokens, handouts e mapas em WebP.
-- `originais/` é para o material das revistas (PDFs etc.) e está no `.gitignore`: **não deve ir para o Git**.
-- Para publicar: `git tag v0.1.0 && git push --tags`. O GitHub Actions compila o compêndio e cria a release com `module.json` e `module.zip`.
+1. Abra o Foundry VTT.
+2. Acesse **Add-on Modules → Install Module**.
+3. No campo **Manifest URL**, cole:
+
+   `https://github.com/keitan-lend/duelo-de-dragoes-t20/releases/latest/download/module.json`
+
+4. Clique em **Install**.
+5. Entre em um mundo com o sistema Tormenta20.
+6. Acesse **Manage Modules** e habilite o módulo.
+
+### Instalação manual
+
+Baixe o pacote da última versão e extraia a pasta do módulo em:
+
+`Data/modules/duelo-de-dragoes-t20/`
+
+Reinicie o Foundry e habilite o módulo no mundo desejado.
+
+## 📚 Como utilizar
+
+Depois de habilitado, os compêndios estarão disponíveis na barra de **Compêndios**, dentro da pasta **Duelo de Dragões**.
+
+### Importando uma aventura
+
+1. Abra o compêndio **Duelo de Dragões - Aventuras**.
+2. Localize a aventura desejada.
+3. Importe a aventura para o mundo.
+4. Os atores, cenas e diários serão organizados nas respectivas pastas do Foundry.
+
+### Utilizando os extras
+
+Os compêndios de extras são independentes das aventuras.
+
+Abra o compêndio desejado e arraste os conteúdos para as fichas ou utilize a opção de importar tudo. Assim, você pode aproveitar raças, distinções, poderes, itens, magias e parceiros em outras campanhas.
+
+## ⚠️ Limitações e observações
+
+- O texto narrativo das aventuras não está incluído. É necessário possuir as revistas originais.
+- Nem todas as criaturas e NPCs possuem token próprio; algumas fichas utilizam o ícone padrão ou reaproveitam imagens de outras aventuras.
+- Algumas fichas ainda precisam de conferência dos valores de rolagem diretamente no Foundry.
+- Algumas magias específicas da campanha tiveram círculo, escola ou alcance estimados quando esses dados não estavam disponíveis de forma clara.
+- Algumas cenas utilizam mapas em resolução reduzida ou possuem alinhamento de grade que merece conferência.
+- Nem todas as referências a personagens mencionados nas revistas possuem fichas próprias no módulo.
+
+O projeto mantém uma lista detalhada de pendências e observações técnicas no arquivo [docs/REVISAR.md](https://github.com/keitan-lend/duelo-de-dragoes-t20/blob/main/docs/REVISAR.md).
+
+## ⚙️ Compatibilidade
+
+- **Foundry VTT:** versão 14.
+- **Sistema:** Tormenta20 1.6.7.
+- **Dependências:** nenhuma obrigatória declarada.
+
+## 📜 Aviso importante
+
+Este é um projeto de fã, sem fins lucrativos e sem vínculo com a Jambô Editora.
+
+O módulo disponibiliza material de apoio para utilização no Foundry VTT, mas **não substitui as revistas da campanha**. É necessário possuir as publicações originais e o Livro Básico de Tormenta20.
+
+Mapas, tokens e handouts são utilizados conforme autorização da Jambô Editora. Caso solicitado pela editora, o módulo será retirado do ar imediatamente.
+
+Apoie os criadores e adquira as publicações oficiais:
+
+- [Jambô Editora](https://jamboeditora.com.br/)
+- [Dragão Brasil](https://site.jamboeditora.com.br/dragao-brasil/)
+
+## ❤️ Créditos
+
+Este projeto dá continuidade ao trabalho de **mobguilherme**, autor do módulo [Revista-T20-Duelo-de-Dragoes](https://github.com/mobguilherme/Revista-T20-Duelo-de-Dragoes), que disponibilizou o material das aventuras 01 a 10.
+
+O projeto atual ampliou e refez o conteúdo para contemplar as 20 aventuras, com fichas, cenas, tokens e handouts preparados para o Foundry VTT 14.
+
+Desenvolvido por **keitan-lend**.
+
+- [Repositório no GitHub](https://github.com/keitan-lend/duelo-de-dragoes-t20)
+- [Histórico de versões](https://github.com/keitan-lend/duelo-de-dragoes-t20/blob/main/CHANGELOG.md)
